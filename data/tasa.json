@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-11-29T01:43:17+00:00",
-  "actualizado_ve": "2026-11-28T21:43:17-04:00",
+  "actualizado_utc": "2026-11-29T09:33:45+00:00",
+  "actualizado_ve": "2026-11-29T05:33:45-04:00",
   "bcv": {
     "usd": 928.5454,
     "eur": 1016.30222575,
@@ -10,27 +10,13 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1094.62,
+    "referencia": 1087.5682,
     "venta": {
-      "promedio": 1094.62,
-      "minimo": 1090.0,
-      "maximo": 1110.0,
+      "promedio": 1087.5682,
+      "minimo": 1086.001,
+      "maximo": 1091.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1110.0,
-          "comerciante": "CAMBIOBEMOVIL",
-          "min": "1000",
-          "max": "20000",
-          "disponible": "29786.36"
-        },
-        {
-          "precio": 1092.0,
-          "comerciante": "Rufus542",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "80000.00"
-        },
         {
           "precio": 1091.0,
           "comerciante": "KaterinaB_76",
@@ -39,64 +25,78 @@
           "disponible": "100.00"
         },
         {
-          "precio": 1090.1,
-          "comerciante": "BRANDAR-XAU",
-          "min": "15000000",
-          "max": "36450000",
-          "disponible": "65000.06"
+          "precio": 1088.0,
+          "comerciante": "Ansamen",
+          "min": "400000",
+          "max": "4000000",
+          "disponible": "3932.36"
         },
         {
-          "precio": 1090.0,
-          "comerciante": "GAMBINO-",
-          "min": "10000000",
+          "precio": 1086.5,
+          "comerciante": "NNcambios",
+          "min": "600000",
+          "max": "5600000",
+          "disponible": "5163.00"
+        },
+        {
+          "precio": 1086.34,
+          "comerciante": "NitroClash",
+          "min": "1000000",
           "max": "36450000",
-          "disponible": "38634.62"
+          "disponible": "80000.00"
+        },
+        {
+          "precio": 1086.001,
+          "comerciante": "NewtScamander",
+          "min": "50000",
+          "max": "36000000",
+          "disponible": "8227.43"
         }
       ]
     },
     "compra": {
-      "promedio": 1088.9198,
-      "minimo": 1088.3,
-      "maximo": 1089.299,
+      "promedio": 1089.7694,
+      "minimo": 1089.0,
+      "maximo": 1090.997,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1088.3,
-          "comerciante": "Wil-Master",
-          "min": "500000",
-          "max": "600000",
-          "disponible": "645.70"
-        },
-        {
           "precio": 1089.0,
-          "comerciante": "Servicios-Criptos-27",
-          "min": "2000000",
+          "comerciante": "ElMuSa30",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "2072.64"
+          "disponible": "11399.42"
         },
         {
-          "precio": 1089.0,
-          "comerciante": "SanchezJ01",
-          "min": "108500",
-          "max": "108900",
-          "disponible": "99.75"
+          "precio": 1089.4,
+          "comerciante": "THEBOSSTRADER",
+          "min": "3000000",
+          "max": "30000000",
+          "disponible": "3049.56"
         },
         {
-          "precio": 1089.0,
-          "comerciante": "REMESALEAL",
-          "min": "5000",
-          "max": "4000000",
-          "disponible": "18.50"
+          "precio": 1089.45,
+          "comerciante": "FMP-INVESTMENTS",
+          "min": "7000000",
+          "max": "20000000",
+          "disponible": "16976.96"
         },
         {
-          "precio": 1089.299,
-          "comerciante": "Cdrn19",
-          "min": "2000",
-          "max": "80000",
-          "disponible": "3.74"
+          "precio": 1090.0,
+          "comerciante": "SSGGPP",
+          "min": "1000000",
+          "max": "5300000",
+          "disponible": "4797.06"
+        },
+        {
+          "precio": 1090.997,
+          "comerciante": "inverciones-nv",
+          "min": "900000",
+          "max": "5000000",
+          "disponible": "2477.74"
         }
       ]
     }
   },
-  "brecha_pct": 17.89
+  "brecha_pct": 17.13
 }
