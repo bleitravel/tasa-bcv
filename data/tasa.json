@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-11-29T09:33:45+00:00",
-  "actualizado_ve": "2026-11-29T05:33:45-04:00",
+  "actualizado_utc": "2026-11-29T18:21:17+00:00",
+  "actualizado_ve": "2026-11-29T14:21:17-04:00",
   "bcv": {
     "usd": 928.5454,
     "eur": 1016.30222575,
@@ -10,13 +10,20 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1087.5682,
+    "referencia": 1093.3,
     "venta": {
-      "promedio": 1087.5682,
-      "minimo": 1086.001,
-      "maximo": 1091.0,
+      "promedio": 1093.3,
+      "minimo": 1088.0,
+      "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
+        {
+          "precio": 1110.0,
+          "comerciante": "CAMBIOBEMOVIL",
+          "min": "1000",
+          "max": "20000",
+          "disponible": "29784.56"
+        },
         {
           "precio": 1091.0,
           "comerciante": "KaterinaB_76",
@@ -25,78 +32,71 @@
           "disponible": "100.00"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "Ansamen",
-          "min": "400000",
-          "max": "4000000",
-          "disponible": "3932.36"
+          "precio": 1089.0,
+          "comerciante": "活着的价值",
+          "min": "22490000",
+          "max": "22490001",
+          "disponible": "20652.00"
         },
         {
-          "precio": 1086.5,
-          "comerciante": "NNcambios",
-          "min": "600000",
-          "max": "5600000",
-          "disponible": "5163.00"
-        },
-        {
-          "precio": 1086.34,
-          "comerciante": "NitroClash",
-          "min": "1000000",
+          "precio": 1088.5,
+          "comerciante": "TheOchoa",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "80000.00"
+          "disponible": "31031.23"
         },
         {
-          "precio": 1086.001,
-          "comerciante": "NewtScamander",
-          "min": "50000",
-          "max": "36000000",
-          "disponible": "8227.43"
+          "precio": 1088.0,
+          "comerciante": "Inverko",
+          "min": "300000",
+          "max": "343000",
+          "disponible": "315.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1089.7694,
-      "minimo": 1089.0,
-      "maximo": 1090.997,
+      "promedio": 1086.22,
+      "minimo": 1084.2,
+      "maximo": 1087.9,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1089.0,
-          "comerciante": "ElMuSa30",
-          "min": "5000000",
+          "precio": 1084.2,
+          "comerciante": "Gee Wong",
+          "min": "3000",
+          "max": "30000",
+          "disponible": "24.24"
+        },
+        {
+          "precio": 1086.0,
+          "comerciante": "Aaron201",
+          "min": "4300000",
           "max": "36450000",
-          "disponible": "11399.42"
+          "disponible": "3992.01"
         },
         {
-          "precio": 1089.4,
-          "comerciante": "THEBOSSTRADER",
-          "min": "3000000",
-          "max": "30000000",
-          "disponible": "3049.56"
-        },
-        {
-          "precio": 1089.45,
-          "comerciante": "FMP-INVESTMENTS",
-          "min": "7000000",
-          "max": "20000000",
-          "disponible": "16976.96"
-        },
-        {
-          "precio": 1090.0,
-          "comerciante": "SSGGPP",
+          "precio": 1086.0,
+          "comerciante": "P2P-4376f1cd",
           "min": "1000000",
-          "max": "5300000",
-          "disponible": "4797.06"
+          "max": "4000000",
+          "disponible": "18111.07"
         },
         {
-          "precio": 1090.997,
-          "comerciante": "inverciones-nv",
-          "min": "900000",
-          "max": "5000000",
-          "disponible": "2477.74"
+          "precio": 1087.0,
+          "comerciante": "imp2p",
+          "min": "4000000",
+          "max": "30000000",
+          "disponible": "4308.38"
+        },
+        {
+          "precio": 1087.9,
+          "comerciante": "B-P2P",
+          "min": "100000",
+          "max": "8000000",
+          "disponible": "885.27"
         }
       ]
     }
   },
-  "brecha_pct": 17.13
+  "brecha_pct": 17.74
 }
