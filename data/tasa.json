@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-11-28T20:38:16+00:00",
-  "actualizado_ve": "2026-11-28T16:38:16-04:00",
+  "actualizado_utc": "2026-11-29T01:43:17+00:00",
+  "actualizado_ve": "2026-11-28T21:43:17-04:00",
   "bcv": {
     "usd": 928.5454,
     "eur": 1016.30222575,
@@ -10,9 +10,9 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1094.242,
+    "referencia": 1094.62,
     "venta": {
-      "promedio": 1094.242,
+      "promedio": 1094.62,
       "minimo": 1090.0,
       "maximo": 1110.0,
       "anuncios_usados": 5,
@@ -22,7 +22,14 @@
           "comerciante": "CAMBIOBEMOVIL",
           "min": "1000",
           "max": "20000",
-          "disponible": "29788.16"
+          "disponible": "29786.36"
+        },
+        {
+          "precio": 1092.0,
+          "comerciante": "Rufus542",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "80000.00"
         },
         {
           "precio": 1091.0,
@@ -32,71 +39,64 @@
           "disponible": "100.00"
         },
         {
-          "precio": 1090.21,
-          "comerciante": "breintrader",
-          "min": "1000",
-          "max": "1263",
-          "disponible": "101.09"
+          "precio": 1090.1,
+          "comerciante": "BRANDAR-XAU",
+          "min": "15000000",
+          "max": "36450000",
+          "disponible": "65000.06"
         },
         {
           "precio": 1090.0,
-          "comerciante": "User-91419",
-          "min": "4900",
-          "max": "4901",
-          "disponible": "95.51"
-        },
-        {
-          "precio": 1090.0,
-          "comerciante": "P2P-6b40f0qz",
-          "min": "5000",
-          "max": "220000",
-          "disponible": "4.86"
+          "comerciante": "GAMBINO-",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "38634.62"
         }
       ]
     },
     "compra": {
-      "promedio": 1082.5154,
-      "minimo": 1081.999,
-      "maximo": 1082.908,
+      "promedio": 1088.9198,
+      "minimo": 1088.3,
+      "maximo": 1089.299,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1081.999,
-          "comerciante": "AyV_Finance",
-          "min": "400000",
+          "precio": 1088.3,
+          "comerciante": "Wil-Master",
+          "min": "500000",
+          "max": "600000",
+          "disponible": "645.70"
+        },
+        {
+          "precio": 1089.0,
+          "comerciante": "Servicios-Criptos-27",
+          "min": "2000000",
           "max": "36450000",
-          "disponible": "489.79"
+          "disponible": "2072.64"
         },
         {
-          "precio": 1082.0,
-          "comerciante": "JP2PJ06",
-          "min": "400000",
-          "max": "3000000",
-          "disponible": "421.73"
+          "precio": 1089.0,
+          "comerciante": "SanchezJ01",
+          "min": "108500",
+          "max": "108900",
+          "disponible": "99.75"
         },
         {
-          "precio": 1082.77,
-          "comerciante": "majog",
-          "min": "1000000",
-          "max": "9000000",
-          "disponible": "1187.75"
+          "precio": 1089.0,
+          "comerciante": "REMESALEAL",
+          "min": "5000",
+          "max": "4000000",
+          "disponible": "18.50"
         },
         {
-          "precio": 1082.9,
-          "comerciante": "Kyoyo",
-          "min": "400000",
-          "max": "436000",
-          "disponible": "399.20"
-        },
-        {
-          "precio": 1082.908,
-          "comerciante": "Gotoxy",
-          "min": "600000",
-          "max": "6000000",
-          "disponible": "1973.08"
+          "precio": 1089.299,
+          "comerciante": "Cdrn19",
+          "min": "2000",
+          "max": "80000",
+          "disponible": "3.74"
         }
       ]
     }
   },
-  "brecha_pct": 17.84
+  "brecha_pct": 17.89
 }
