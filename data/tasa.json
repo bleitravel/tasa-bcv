@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-11-29T18:21:17+00:00",
-  "actualizado_ve": "2026-11-29T14:21:17-04:00",
+  "actualizado_utc": "2026-11-30T00:32:00+00:00",
+  "actualizado_ve": "2026-11-29T20:32:00-04:00",
   "bcv": {
     "usd": 928.5454,
     "eur": 1016.30222575,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1093.3,
+    "referencia": 1091.1,
     "venta": {
-      "promedio": 1093.3,
-      "minimo": 1088.0,
+      "promedio": 1091.1,
+      "minimo": 1084.0,
       "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -22,7 +22,7 @@
           "comerciante": "CAMBIOBEMOVIL",
           "min": "1000",
           "max": "20000",
-          "disponible": "29784.56"
+          "disponible": "29771.46"
         },
         {
           "precio": 1091.0,
@@ -32,71 +32,71 @@
           "disponible": "100.00"
         },
         {
-          "precio": 1089.0,
-          "comerciante": "活着的价值",
-          "min": "22490000",
-          "max": "22490001",
-          "disponible": "20652.00"
+          "precio": 1086.0,
+          "comerciante": "diamoncool",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "1421.73"
         },
         {
-          "precio": 1088.5,
-          "comerciante": "TheOchoa",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "31031.23"
+          "precio": 1084.5,
+          "comerciante": "P2P-cbc28een",
+          "min": "400000",
+          "max": "1000000",
+          "disponible": "386.31"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "Inverko",
-          "min": "300000",
-          "max": "343000",
-          "disponible": "315.00"
+          "precio": 1084.0,
+          "comerciante": "Miguelb12",
+          "min": "500000",
+          "max": "5000000",
+          "disponible": "1211.80"
         }
       ]
     },
     "compra": {
-      "promedio": 1086.22,
-      "minimo": 1084.2,
-      "maximo": 1087.9,
+      "promedio": 1085.45,
+      "minimo": 1084.0,
+      "maximo": 1086.25,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1084.2,
-          "comerciante": "Gee Wong",
-          "min": "3000",
-          "max": "30000",
-          "disponible": "24.24"
-        },
-        {
-          "precio": 1086.0,
+          "precio": 1084.0,
           "comerciante": "Aaron201",
           "min": "4300000",
           "max": "36450000",
           "disponible": "3992.01"
         },
         {
+          "precio": 1085.0,
+          "comerciante": "rosniyissel",
+          "min": "450000",
+          "max": "500000",
+          "disponible": "498.75"
+        },
+        {
           "precio": 1086.0,
-          "comerciante": "P2P-4376f1cd",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "18111.07"
+          "comerciante": "NexusPremiun",
+          "min": "400000",
+          "max": "36000000",
+          "disponible": "699.13"
         },
         {
-          "precio": 1087.0,
-          "comerciante": "imp2p",
-          "min": "4000000",
-          "max": "30000000",
-          "disponible": "4308.38"
+          "precio": 1086.0,
+          "comerciante": "baristaj",
+          "min": "200000",
+          "max": "600000",
+          "disponible": "551.38"
         },
         {
-          "precio": 1087.9,
-          "comerciante": "B-P2P",
-          "min": "100000",
-          "max": "8000000",
-          "disponible": "885.27"
+          "precio": 1086.25,
+          "comerciante": "chusalazar",
+          "min": "928000",
+          "max": "930000",
+          "disponible": "857.94"
         }
       ]
     }
   },
-  "brecha_pct": 17.74
+  "brecha_pct": 17.51
 }
