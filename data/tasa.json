@@ -1,22 +1,29 @@
 {
-  "actualizado_utc": "2026-12-01T11:17:57+00:00",
-  "actualizado_ve": "2026-12-01T07:17:57-04:00",
+  "actualizado_utc": "2026-12-02T09:11:28+00:00",
+  "actualizado_ve": "2026-12-02T05:11:28-04:00",
   "bcv": {
-    "usd": 930.0032,
-    "eur": 1012.5130839,
-    "fecha_valor": "2026-12-01T00:00:00-04:00"
+    "usd": 932.0864,
+    "eur": 1012.29243472,
+    "fecha_valor": "2026-12-02T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1068.0002,
+    "referencia": 1077.6002,
     "venta": {
-      "promedio": 1068.0002,
-      "minimo": 1058.001,
-      "maximo": 1091.0,
+      "promedio": 1077.6002,
+      "minimo": 1066.0,
+      "maximo": 1092.0,
       "anuncios_usados": 5,
       "anuncios": [
+        {
+          "precio": 1092.0,
+          "comerciante": "Tecnomaker",
+          "min": "500",
+          "max": "109200",
+          "disponible": "100.00"
+        },
         {
           "precio": 1091.0,
           "comerciante": "KaterinaB_76",
@@ -32,71 +39,64 @@
           "disponible": "180.00"
         },
         {
-          "precio": 1061.0,
-          "comerciante": "GXcambiosx",
-          "min": "174200",
-          "max": "174230",
-          "disponible": "250.00"
+          "precio": 1068.001,
+          "comerciante": "Ducati86",
+          "min": "1800000",
+          "max": "1850000",
+          "disponible": "1730.00"
         },
         {
-          "precio": 1059.0,
-          "comerciante": "EliezerSan_01",
-          "min": "550000",
-          "max": "4000000",
-          "disponible": "2500.00"
-        },
-        {
-          "precio": 1058.001,
-          "comerciante": "TheOchoa",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "12237.30"
+          "precio": 1066.0,
+          "comerciante": "Apolo2121",
+          "min": "159000",
+          "max": "159900",
+          "disponible": "150.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1058.0752,
-      "minimo": 1057.777,
-      "maximo": 1058.6,
+      "promedio": 1067.4598,
+      "minimo": 1067.0,
+      "maximo": 1067.999,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1057.777,
-          "comerciante": "Moneymoneymoneyyy",
-          "min": "1000000",
-          "max": "14170000",
-          "disponible": "3598.54"
-        },
-        {
-          "precio": 1057.999,
-          "comerciante": "Elnegrop2p",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "12074.39"
-        },
-        {
-          "precio": 1058.0,
+          "precio": 1067.0,
           "comerciante": "los100cien",
           "min": "10000000",
           "max": "36000000",
-          "disponible": "37114.21"
+          "disponible": "37332.72"
         },
         {
-          "precio": 1058.0,
-          "comerciante": "OPABIANCHI",
+          "precio": 1067.0,
+          "comerciante": "andry0212",
+          "min": "320952",
+          "max": "320953",
+          "disponible": "300.84"
+        },
+        {
+          "precio": 1067.5,
+          "comerciante": "Cambios_Murp",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "6426.30"
+        },
+        {
+          "precio": 1067.8,
+          "comerciante": " Blessed ",
+          "min": "36450000",
+          "max": "1000000000",
+          "disponible": "70000.00"
+        },
+        {
+          "precio": 1067.999,
+          "comerciante": "卡哈塞克尼奧",
           "min": "4000000",
-          "max": "17000000",
-          "disponible": "7425.34"
-        },
-        {
-          "precio": 1058.6,
-          "comerciante": "CambioRapido13",
-          "min": "2700000",
-          "max": "3494437",
-          "disponible": "3286.02"
+          "max": "25000000",
+          "disponible": "15326.64"
         }
       ]
     }
   },
-  "brecha_pct": 14.84
+  "brecha_pct": 15.61
 }
