@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-03T11:48:44+00:00",
-  "actualizado_ve": "2026-12-03T07:48:44-04:00",
+  "actualizado_utc": "2026-12-04T07:26:25+00:00",
+  "actualizado_ve": "2026-12-04T03:26:25-04:00",
   "bcv": {
-    "usd": 934.2954,
-    "eur": 1014.6634903,
-    "fecha_valor": "2026-12-03T00:00:00-04:00"
+    "usd": 935.4819,
+    "eur": 1012.06980315,
+    "fecha_valor": "2026-12-04T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1077.836,
+    "referencia": 1083.0016,
     "venta": {
-      "promedio": 1077.836,
-      "minimo": 1077.4,
-      "maximo": 1079.0,
+      "promedio": 1083.0016,
+      "minimo": 1082.408,
+      "maximo": 1083.6,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1079.0,
-          "comerciante": "贝DonnaPaulsen贝",
-          "min": "1000000",
-          "max": "36000000",
-          "disponible": "24199.90"
+          "precio": 1083.6,
+          "comerciante": "inverck",
+          "min": "180000",
+          "max": "10000000",
+          "disponible": "168.04"
         },
         {
-          "precio": 1077.777,
-          "comerciante": "masterbtc",
-          "min": "300000",
-          "max": "2000000",
-          "disponible": "2982.48"
-        },
-        {
-          "precio": 1077.503,
-          "comerciante": "panchofranco1",
+          "precio": 1083.0,
+          "comerciante": "GGoitia_",
           "min": "500000",
-          "max": "36000000",
-          "disponible": "1843.28"
+          "max": "1160000",
+          "disponible": "612.32"
         },
         {
-          "precio": 1077.5,
-          "comerciante": "贝DonnaPaulsen贝",
+          "precio": 1083.0,
+          "comerciante": "EKExpress",
+          "min": "500000",
+          "max": "36450000",
+          "disponible": "1612.85"
+        },
+        {
+          "precio": 1083.0,
+          "comerciante": "SinTenedor1",
           "min": "100000",
-          "max": "36000000",
-          "disponible": "8062.73"
+          "max": "216400",
+          "disponible": "200.00"
         },
         {
-          "precio": 1077.4,
-          "comerciante": "Mecanico10",
-          "min": "38010",
-          "max": "38011",
-          "disponible": "100.20"
+          "precio": 1082.408,
+          "comerciante": "Akadz",
+          "min": "1000000",
+          "max": "36400000",
+          "disponible": "17700.06"
         }
       ]
     },
     "compra": {
-      "promedio": 1077.9808,
-      "minimo": 1075.54,
-      "maximo": 1078.799,
+      "promedio": 1086.4926,
+      "minimo": 1085.7,
+      "maximo": 1086.999,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1075.54,
-          "comerciante": "P2P-ElMejorCambio",
+          "precio": 1085.7,
+          "comerciante": "HunterxTrade",
+          "min": "472602",
+          "max": "472650",
+          "disponible": "499.00"
+        },
+        {
+          "precio": 1086.0,
+          "comerciante": "Rascabuch",
+          "min": "969300",
+          "max": "969500",
+          "disponible": "892.77"
+        },
+        {
+          "precio": 1086.782,
+          "comerciante": "DM-PAY",
+          "min": "300000",
+          "max": "1000000",
+          "disponible": "998.00"
+        },
+        {
+          "precio": 1086.982,
+          "comerciante": "Molyflash777",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "33770.51"
+        },
+        {
+          "precio": 1086.999,
+          "comerciante": "joe_traderp2p",
           "min": "300",
-          "max": "301",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1078.0,
-          "comerciante": "Trading_professional",
-          "min": "6000000",
-          "max": "36450000",
-          "disponible": "22174.61"
-        },
-        {
-          "precio": 1078.777,
-          "comerciante": "Tachyon_P2P",
-          "min": "1900000",
-          "max": "36450000",
-          "disponible": "19992.85"
-        },
-        {
-          "precio": 1078.788,
-          "comerciante": "__TraderFocus__",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "13676.99"
-        },
-        {
-          "precio": 1078.799,
-          "comerciante": "Jossynt-Fast",
-          "min": "4000000",
-          "max": "36450000",
-          "disponible": "24968.78"
+          "max": "4000000",
+          "disponible": "3.72"
         }
       ]
     }
   },
-  "brecha_pct": 15.36
+  "brecha_pct": 15.77
 }
