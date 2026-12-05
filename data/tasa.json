@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-05T04:32:20+00:00",
-  "actualizado_ve": "2026-12-05T00:32:20-04:00",
+  "actualizado_utc": "2026-12-05T13:53:55+00:00",
+  "actualizado_ve": "2026-12-05T09:53:55-04:00",
   "bcv": {
     "usd": 936.3518,
     "eur": 1013.25437333,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1102.1582,
+    "referencia": 1102.3026,
     "venta": {
-      "promedio": 1102.1582,
-      "minimo": 1098.791,
-      "maximo": 1105.0,
+      "promedio": 1102.3026,
+      "minimo": 1099.513,
+      "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1105.0,
-          "comerciante": " Blessed ",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "27150.23"
-        },
-        {
-          "precio": 1105.0,
-          "comerciante": "CHENVIOS",
-          "min": "5525",
-          "max": "5530",
-          "disponible": "100.00"
-        },
-        {
-          "precio": 1102.0,
-          "comerciante": "Amaev_cripto",
-          "min": "1000000",
-          "max": "36000000",
-          "disponible": "10018.22"
-        },
-        {
-          "precio": 1100.0,
+          "precio": 1110.0,
           "comerciante": "CAMBIOBEMOVIL",
           "min": "1000",
           "max": "10000",
           "disponible": "29724.59"
         },
         {
-          "precio": 1098.791,
-          "comerciante": "RuthRodrí7",
-          "min": "500000",
-          "max": "5443395",
-          "disponible": "3043.68"
+          "precio": 1102.0,
+          "comerciante": "Blackcode16",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "39809.05"
+        },
+        {
+          "precio": 1100.0,
+          "comerciante": "EleguaOshun",
+          "min": "3479999",
+          "max": "3480000",
+          "disponible": "3200.00"
+        },
+        {
+          "precio": 1100.0,
+          "comerciante": "Rufus542",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "76770.06"
+        },
+        {
+          "precio": 1099.513,
+          "comerciante": "CriptoseguroAyM",
+          "min": "700000",
+          "max": "34000000",
+          "disponible": "67821.69"
         }
       ]
     },
     "compra": {
-      "promedio": 1097.5998,
-      "minimo": 1092.0,
-      "maximo": 1101.999,
+      "promedio": 1088.398,
+      "minimo": 1045.0,
+      "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1092.0,
-          "comerciante": "Kalevv",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "11363.30"
+          "precio": 1045.0,
+          "comerciante": "User-8b234",
+          "min": "1000",
+          "max": "2000",
+          "disponible": "299.57"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "Carrillo1701",
-          "min": "137000",
-          "max": "273750",
-          "disponible": "249.37"
+          "precio": 1098.0,
+          "comerciante": "Aaron201",
+          "min": "4300000",
+          "max": "36450000",
+          "disponible": "3992.01"
         },
         {
           "precio": 1099.0,
-          "comerciante": "User-b8c0f",
-          "min": "10000",
-          "max": "900000",
-          "disponible": "14.16"
+          "comerciante": "Victorup8",
+          "min": "37450",
+          "max": "37451",
+          "disponible": "99.75"
+        },
+        {
+          "precio": 1099.99,
+          "comerciante": "LoreanaM18",
+          "min": "40000",
+          "max": "275300",
+          "disponible": "249.37"
         },
         {
           "precio": 1100.0,
-          "comerciante": "CriptoCambiosWA",
-          "min": "150000",
-          "max": "152000",
-          "disponible": "137.68"
-        },
-        {
-          "precio": 1101.999,
-          "comerciante": "蒙神祝福者",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "14970.05"
+          "comerciante": "P2P-17a56d5j",
+          "min": "15000",
+          "max": "18000",
+          "disponible": "53.80"
         }
       ]
     }
   },
-  "brecha_pct": 17.71
+  "brecha_pct": 17.72
 }
