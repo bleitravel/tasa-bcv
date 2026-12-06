@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-05T21:37:06+00:00",
-  "actualizado_ve": "2026-12-05T17:37:06-04:00",
+  "actualizado_utc": "2026-12-06T02:50:11+00:00",
+  "actualizado_ve": "2026-12-05T22:50:11-04:00",
   "bcv": {
     "usd": 936.3518,
     "eur": 1013.25437333,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1095.64,
+    "referencia": 1096.6006,
     "venta": {
-      "promedio": 1095.64,
-      "minimo": 1090.2,
+      "promedio": 1096.6006,
+      "minimo": 1092.0,
       "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,78 +25,78 @@
           "disponible": "29713.79"
         },
         {
+          "precio": 1095.0,
+          "comerciante": "Estoico100",
+          "min": "5000",
+          "max": "300000",
+          "disponible": "194.56"
+        },
+        {
           "precio": 1094.0,
           "comerciante": "IntiWatana",
           "min": "3000000",
           "max": "36000000",
-          "disponible": "42683.00"
+          "disponible": "8412.00"
         },
         {
-          "precio": 1093.0,
+          "precio": 1092.003,
           "comerciante": "CriptoseguroAyM",
-          "min": "2000000",
+          "min": "5000000",
           "max": "34000000",
-          "disponible": "46683.43"
+          "disponible": "50000.00"
         },
         {
-          "precio": 1091.0,
-          "comerciante": "TheOchoa",
-          "min": "400000",
-          "max": "36450000",
-          "disponible": "73803.28"
-        },
-        {
-          "precio": 1090.2,
-          "comerciante": "pingpong baq",
-          "min": "700000",
-          "max": "1950000",
-          "disponible": "1828.85"
+          "precio": 1092.0,
+          "comerciante": "被放逐的狐狸",
+          "min": "4649000",
+          "max": "4649001",
+          "disponible": "5000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1090.2998,
-      "minimo": 1089.5,
-      "maximo": 1091.0,
+      "promedio": 1091.9938,
+      "minimo": 1089.0,
+      "maximo": 1093.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1089.5,
-          "comerciante": "IlesP4lm4",
-          "min": "10000",
-          "max": "30000",
-          "disponible": "462.22"
+          "precio": 1089.0,
+          "comerciante": "VasieTrading",
+          "min": "300",
+          "max": "4500",
+          "disponible": "99.75"
         },
         {
-          "precio": 1090.0,
-          "comerciante": "Josman_05",
-          "min": "10900",
-          "max": "10901",
-          "disponible": "91.60"
-        },
-        {
-          "precio": 1090.0,
-          "comerciante": "gonzbrh",
-          "min": "9500000",
-          "max": "36450000",
-          "disponible": "8807.86"
-        },
-        {
-          "precio": 1090.999,
-          "comerciante": "Minato21",
-          "min": "300000",
-          "max": "36450000",
-          "disponible": "1166.36"
-        },
-        {
-          "precio": 1091.0,
-          "comerciante": "ReinaggaGoldPzo",
-          "min": "100000",
+          "precio": 1092.0,
+          "comerciante": "Arturo0396",
+          "min": "300",
           "max": "4000000",
-          "disponible": "168.81"
+          "disponible": "0.27"
+        },
+        {
+          "precio": 1092.97,
+          "comerciante": "Eduardop2p1",
+          "min": "10000",
+          "max": "100000",
+          "disponible": "46.51"
+        },
+        {
+          "precio": 1092.999,
+          "comerciante": "F-Rondon",
+          "min": "300",
+          "max": "500000",
+          "disponible": "0.69"
+        },
+        {
+          "precio": 1093.0,
+          "comerciante": "daycamb",
+          "min": "30000",
+          "max": "4000000",
+          "disponible": "30.19"
         }
       ]
     }
   },
-  "brecha_pct": 17.01
+  "brecha_pct": 17.11
 }
