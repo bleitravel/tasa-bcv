@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-06T11:01:47+00:00",
-  "actualizado_ve": "2026-12-06T07:01:47-04:00",
+  "actualizado_utc": "2026-12-06T19:24:43+00:00",
+  "actualizado_ve": "2026-12-06T15:24:43-04:00",
   "bcv": {
     "usd": 936.3518,
     "eur": 1013.25437333,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1089.22,
+    "referencia": 1093.6504,
     "venta": {
-      "promedio": 1089.22,
-      "minimo": 1087.2,
-      "maximo": 1094.0,
+      "promedio": 1093.6504,
+      "minimo": 1088.702,
+      "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1094.0,
-          "comerciante": "IntiWatana",
-          "min": "3000000",
-          "max": "36000000",
-          "disponible": "8412.00"
+          "precio": 1110.0,
+          "comerciante": "CAMBIOBEMOVIL",
+          "min": "1000",
+          "max": "10000",
+          "disponible": "29707.85"
         },
         {
-          "precio": 1088.9,
+          "precio": 1092.0,
+          "comerciante": " El moreno ",
+          "min": "300",
+          "max": "11000",
+          "disponible": "200.00"
+        },
+        {
+          "precio": 1088.8,
           "comerciante": "Deiby oliveros ",
           "min": "600000",
           "max": "4000000",
-          "disponible": "3000.00"
+          "disponible": "1273.03"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "OsaMeyi",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "52784.58"
-        },
-        {
-          "precio": 1088.0,
-          "comerciante": "WillyWonka-",
-          "min": "4000000",
-          "max": "36450000",
-          "disponible": "15788.44"
-        },
-        {
-          "precio": 1087.2,
-          "comerciante": "criptomaster",
-          "min": "80000",
+          "precio": 1088.75,
+          "comerciante": "Cambio_Ganador",
+          "min": "1000000",
           "max": "4000000",
-          "disponible": "100.06"
+          "disponible": "17300.12"
+        },
+        {
+          "precio": 1088.702,
+          "comerciante": "tradiven",
+          "min": "1200000",
+          "max": "4000000",
+          "disponible": "20266.76"
         }
       ]
     },
     "compra": {
-      "promedio": 1091.1558,
-      "minimo": 1089.9,
-      "maximo": 1091.969,
+      "promedio": 1088.3716,
+      "minimo": 1088.0,
+      "maximo": 1088.486,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1089.9,
-          "comerciante": "桃子內斯蒂亞",
-          "min": "5000000",
+          "precio": 1088.0,
+          "comerciante": "Hsanchez82",
+          "min": "20000",
+          "max": "42000",
+          "disponible": "35.91"
+        },
+        {
+          "precio": 1088.4,
+          "comerciante": "BRATZX",
+          "min": "1000000",
+          "max": "1288000",
+          "disponible": "1095.86"
+        },
+        {
+          "precio": 1088.486,
+          "comerciante": "Blocksource",
+          "min": "1000000",
+          "max": "4400000",
+          "disponible": "4133.71"
+        },
+        {
+          "precio": 1088.486,
+          "comerciante": "CHATGPTT",
+          "min": "6000000",
           "max": "36450000",
-          "disponible": "5538.99"
+          "disponible": "21266.89"
         },
         {
-          "precio": 1090.0,
-          "comerciante": "VasieTrading",
-          "min": "300",
-          "max": "6000",
-          "disponible": "90.22"
-        },
-        {
-          "precio": 1091.95,
-          "comerciante": "cambiosmistesoros",
+          "precio": 1088.486,
+          "comerciante": "jaro23",
           "min": "3000000",
           "max": "36450000",
-          "disponible": "3655.60"
-        },
-        {
-          "precio": 1091.96,
-          "comerciante": "BestCriptoExchange",
-          "min": "700000",
-          "max": "9500000",
-          "disponible": "4980.27"
-        },
-        {
-          "precio": 1091.969,
-          "comerciante": "JpersonalC",
-          "min": "1000000",
-          "max": "7950826",
-          "disponible": "5641.11"
+          "disponible": "8825.70"
         }
       ]
     }
   },
-  "brecha_pct": 16.33
+  "brecha_pct": 16.8
 }
