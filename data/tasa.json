@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-06T19:24:43+00:00",
-  "actualizado_ve": "2026-12-06T15:24:43-04:00",
+  "actualizado_utc": "2026-12-07T01:20:19+00:00",
+  "actualizado_ve": "2026-12-06T21:20:19-04:00",
   "bcv": {
     "usd": 936.3518,
     "eur": 1013.25437333,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1093.6504,
+    "referencia": 1087.6002,
     "venta": {
-      "promedio": 1093.6504,
-      "minimo": 1088.702,
+      "promedio": 1087.6002,
+      "minimo": 1082.0,
       "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -22,81 +22,81 @@
           "comerciante": "CAMBIOBEMOVIL",
           "min": "1000",
           "max": "10000",
-          "disponible": "29707.85"
+          "disponible": "29697.31"
         },
         {
-          "precio": 1092.0,
-          "comerciante": " El moreno ",
-          "min": "300",
-          "max": "11000",
-          "disponible": "200.00"
+          "precio": 1082.001,
+          "comerciante": "贝HarveySpecter贝",
+          "min": "8000000",
+          "max": "36000000",
+          "disponible": "71974.91"
         },
         {
-          "precio": 1088.8,
-          "comerciante": "Deiby oliveros ",
-          "min": "600000",
-          "max": "4000000",
-          "disponible": "1273.03"
+          "precio": 1082.0,
+          "comerciante": "Trust-Broker",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "34724.08"
         },
         {
-          "precio": 1088.75,
-          "comerciante": "Cambio_Ganador",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "17300.12"
+          "precio": 1082.0,
+          "comerciante": "Seungmin06",
+          "min": "1500000",
+          "max": "36450000",
+          "disponible": "32604.44"
         },
         {
-          "precio": 1088.702,
-          "comerciante": "tradiven",
-          "min": "1200000",
-          "max": "4000000",
-          "disponible": "20266.76"
+          "precio": 1082.0,
+          "comerciante": "-XLR8-",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "80000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1088.3716,
-      "minimo": 1088.0,
-      "maximo": 1088.486,
+      "promedio": 1080.3,
+      "minimo": 1080.0,
+      "maximo": 1081.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1088.0,
-          "comerciante": "Hsanchez82",
-          "min": "20000",
-          "max": "42000",
-          "disponible": "35.91"
+          "precio": 1080.0,
+          "comerciante": "User-881a0",
+          "min": "100000",
+          "max": "400000",
+          "disponible": "972.43"
         },
         {
-          "precio": 1088.4,
-          "comerciante": "BRATZX",
-          "min": "1000000",
-          "max": "1288000",
-          "disponible": "1095.86"
+          "precio": 1080.0,
+          "comerciante": "GuaribeX",
+          "min": "300",
+          "max": "550000",
+          "disponible": "0.35"
         },
         {
-          "precio": 1088.486,
-          "comerciante": "Blocksource",
-          "min": "1000000",
-          "max": "4400000",
-          "disponible": "4133.71"
+          "precio": 1080.0,
+          "comerciante": "GlovalValoresCambios",
+          "min": "1000",
+          "max": "400000",
+          "disponible": "7.85"
         },
         {
-          "precio": 1088.486,
-          "comerciante": "CHATGPTT",
-          "min": "6000000",
-          "max": "36450000",
-          "disponible": "21266.89"
+          "precio": 1080.5,
+          "comerciante": "YN2002",
+          "min": "232000",
+          "max": "232500",
+          "disponible": "215.16"
         },
         {
-          "precio": 1088.486,
-          "comerciante": "jaro23",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "8825.70"
+          "precio": 1081.0,
+          "comerciante": "RemesasCV",
+          "min": "100000",
+          "max": "324900",
+          "disponible": "299.25"
         }
       ]
     }
   },
-  "brecha_pct": 16.8
+  "brecha_pct": 16.15
 }
