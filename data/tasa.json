@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-07T23:54:00+00:00",
-  "actualizado_ve": "2026-12-07T19:54:00-04:00",
+  "actualizado_utc": "2026-12-08T08:49:05+00:00",
+  "actualizado_ve": "2026-12-08T04:49:05-04:00",
   "bcv": {
     "usd": 936.9604,
     "eur": 1017.39845034,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1089.82,
+    "referencia": 1099.8702,
     "venta": {
-      "promedio": 1089.82,
-      "minimo": 1084.5,
-      "maximo": 1110.0,
+      "promedio": 1099.8702,
+      "minimo": 1087.8,
+      "maximo": 1130.55,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1110.0,
-          "comerciante": "CAMBIOBEMOVIL",
-          "min": "1000",
-          "max": "10000",
-          "disponible": "29672.14"
+          "precio": 1130.55,
+          "comerciante": "User-da7f9fc1",
+          "min": "800000",
+          "max": "4000000",
+          "disponible": "7200.18"
         },
         {
-          "precio": 1085.0,
-          "comerciante": "DOCTOR_CAMBIO",
-          "min": "36450000",
-          "max": "1400000000",
-          "disponible": "200000.00"
+          "precio": 1100.0,
+          "comerciante": "User-38522fca",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "10000.00"
         },
         {
-          "precio": 1085.0,
-          "comerciante": "IngCryptos",
-          "min": "5175204",
-          "max": "5175205",
-          "disponible": "4800.06"
+          "precio": 1093.0,
+          "comerciante": "MGT9",
+          "min": "200000",
+          "max": "12810000",
+          "disponible": "10922.09"
         },
         {
-          "precio": 1084.6,
-          "comerciante": "Pepeelpollo_",
-          "min": "1000000",
-          "max": "3900000",
-          "disponible": "3595.00"
+          "precio": 1088.001,
+          "comerciante": "jfjaraaa89",
+          "min": "100000",
+          "max": "7500000",
+          "disponible": "7630.87"
         },
         {
-          "precio": 1084.5,
-          "comerciante": "LosSsoul",
-          "min": "5000000",
+          "precio": 1087.8,
+          "comerciante": "_Vortex12_",
+          "min": "4000000",
           "max": "36450000",
-          "disponible": "23639.71"
+          "disponible": "20185.44"
         }
       ]
     },
     "compra": {
-      "promedio": 1081.3318,
-      "minimo": 1080.0,
-      "maximo": 1081.93,
+      "promedio": 1085.4458,
+      "minimo": 1082.999,
+      "maximo": 1087.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1080.0,
-          "comerciante": "MoneyExchangebit",
-          "min": "3000",
-          "max": "50000",
-          "disponible": "3.64"
+          "precio": 1082.999,
+          "comerciante": "riverjom",
+          "min": "300",
+          "max": "110000",
+          "disponible": "0.31"
         },
         {
-          "precio": 1081.0,
-          "comerciante": "trader-jade",
-          "min": "161000",
-          "max": "162100",
-          "disponible": "149.57"
-        },
-        {
-          "precio": 1081.8,
-          "comerciante": "pysdfun",
-          "min": "105000",
-          "max": "108180",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1081.929,
-          "comerciante": "Gusigusi",
-          "min": "50000",
-          "max": "245000",
-          "disponible": "123.77"
-        },
-        {
-          "precio": 1081.93,
-          "comerciante": "PatriciaKG",
-          "min": "100000",
+          "precio": 1085.0,
+          "comerciante": "P2P-66a403zo",
+          "min": "300",
           "max": "4000000",
-          "disponible": "97.83"
+          "disponible": "0.32"
+        },
+        {
+          "precio": 1085.23,
+          "comerciante": "Yil12",
+          "min": "1000",
+          "max": "542615",
+          "disponible": "2.24"
+        },
+        {
+          "precio": 1087.0,
+          "comerciante": "robix25",
+          "min": "300",
+          "max": "943100",
+          "disponible": "0.56"
+        },
+        {
+          "precio": 1087.0,
+          "comerciante": "andry0212",
+          "min": "272640",
+          "max": "272641",
+          "disponible": "250.89"
         }
       ]
     }
   },
-  "brecha_pct": 16.31
+  "brecha_pct": 17.39
 }
