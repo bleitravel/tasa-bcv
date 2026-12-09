@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-09T05:17:50+00:00",
-  "actualizado_ve": "2026-12-09T01:17:50-04:00",
+  "actualizado_utc": "2026-12-09T19:10:43+00:00",
+  "actualizado_ve": "2026-12-09T15:10:43-04:00",
   "bcv": {
     "usd": 937.3539,
     "eur": 1017.33830828,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1099.8,
+    "referencia": 1107.0402,
     "venta": {
-      "promedio": 1099.8,
-      "minimo": 1099.0,
-      "maximo": 1100.0,
+      "promedio": 1107.0402,
+      "minimo": 1101.001,
+      "maximo": 1120.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1100.0,
-          "comerciante": "InfinityCorp",
-          "min": "220000",
-          "max": "225000",
-          "disponible": "205.00"
+          "precio": 1120.0,
+          "comerciante": "PradaCripto2343",
+          "min": "760000",
+          "max": "4000000",
+          "disponible": "6690.00"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "Yipc",
-          "min": "1031050",
-          "max": "1031085",
-          "disponible": "937.35"
+          "precio": 1110.0,
+          "comerciante": "CAMBIOBEMOVIL",
+          "min": "1000",
+          "max": "10000",
+          "disponible": "29617.00"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "User-69f021es",
-          "min": "300",
-          "max": "1000",
-          "disponible": "20000.00"
+          "precio": 1103.0,
+          "comerciante": "-ROMA-",
+          "min": "6000000",
+          "max": "36450000",
+          "disponible": "80000.00"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "victoriousplusve",
-          "min": "11000",
-          "max": "220000",
-          "disponible": "276.14"
+          "precio": 1101.2,
+          "comerciante": "IngCryptos",
+          "min": "2212428",
+          "max": "2212429",
+          "disponible": "2200.00"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "贝HarveySpecter贝",
-          "min": "36450000",
-          "max": "1400000000",
-          "disponible": "500000.00"
+          "precio": 1101.001,
+          "comerciante": "Rufus542",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "80000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1100.3788,
-      "minimo": 1099.895,
-      "maximo": 1101.0,
+      "promedio": 1098.6,
+      "minimo": 1098.0,
+      "maximo": 1099.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1099.895,
-          "comerciante": "GuapotoriDex",
-          "min": "5000",
-          "max": "6000",
-          "disponible": "99.75"
+          "precio": 1098.0,
+          "comerciante": "KAIROS333",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "5249.34"
         },
         {
-          "precio": 1099.999,
-          "comerciante": "Armonymx",
-          "min": "110999",
-          "max": "111000",
-          "disponible": "101.24"
+          "precio": 1098.0,
+          "comerciante": "P2P-f81bdale",
+          "min": "10000",
+          "max": "60000",
+          "disponible": "13.53"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "JrMontes69",
-          "min": "100000",
-          "max": "1700000",
-          "disponible": "361.30"
+          "precio": 1098.5,
+          "comerciante": "Dieguiz",
+          "min": "93736",
+          "max": "93737",
+          "disponible": "163.82"
         },
         {
-          "precio": 1101.0,
-          "comerciante": "elira321",
-          "min": "300",
+          "precio": 1099.0,
+          "comerciante": "cryptoyes16",
+          "min": "30000",
+          "max": "215600",
+          "disponible": "35.45"
+        },
+        {
+          "precio": 1099.5,
+          "comerciante": "Yule94",
+          "min": "12000",
           "max": "4000000",
-          "disponible": "1.09"
-        },
-        {
-          "precio": 1101.0,
-          "comerciante": "Diegoalexandergarcia",
-          "min": "105000",
-          "max": "4000000",
-          "disponible": "102.27"
+          "disponible": "56.28"
         }
       ]
     }
   },
-  "brecha_pct": 17.33
+  "brecha_pct": 18.1
 }
