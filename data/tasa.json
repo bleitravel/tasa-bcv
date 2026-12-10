@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-09T19:10:43+00:00",
-  "actualizado_ve": "2026-12-09T15:10:43-04:00",
+  "actualizado_utc": "2026-12-10T08:25:09+00:00",
+  "actualizado_ve": "2026-12-10T04:25:09-04:00",
   "bcv": {
-    "usd": 937.3539,
-    "eur": 1017.33830828,
-    "fecha_valor": "2026-12-09T00:00:00-04:00"
+    "usd": 938.4037,
+    "eur": 1021.45242745,
+    "fecha_valor": "2026-12-10T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1107.0402,
+    "referencia": 1105.12,
     "venta": {
-      "promedio": 1107.0402,
-      "minimo": 1101.001,
-      "maximo": 1120.0,
+      "promedio": 1105.12,
+      "minimo": 1104.0,
+      "maximo": 1106.1,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1120.0,
-          "comerciante": "PradaCripto2343",
-          "min": "760000",
+          "precio": 1106.1,
+          "comerciante": "-BRITO-",
+          "min": "50000",
+          "max": "152000",
+          "disponible": "66.06"
+        },
+        {
+          "precio": 1105.5,
+          "comerciante": "Cambioseguroccss",
+          "min": "200000",
+          "max": "500000",
+          "disponible": "2500.00"
+        },
+        {
+          "precio": 1105.0,
+          "comerciante": "majura20",
+          "min": "1000000",
           "max": "4000000",
-          "disponible": "6690.00"
+          "disponible": "1266.00"
         },
         {
-          "precio": 1110.0,
-          "comerciante": "CAMBIOBEMOVIL",
-          "min": "1000",
-          "max": "10000",
-          "disponible": "29617.00"
+          "precio": 1105.0,
+          "comerciante": "Pagoorapido",
+          "min": "300000",
+          "max": "4000000",
+          "disponible": "4700.00"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "-ROMA-",
-          "min": "6000000",
-          "max": "36450000",
-          "disponible": "80000.00"
-        },
-        {
-          "precio": 1101.2,
-          "comerciante": "IngCryptos",
-          "min": "2212428",
-          "max": "2212429",
-          "disponible": "2200.00"
-        },
-        {
-          "precio": 1101.001,
-          "comerciante": "Rufus542",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "80000.00"
+          "precio": 1104.0,
+          "comerciante": "VamosPArriba_",
+          "min": "706000",
+          "max": "707000",
+          "disponible": "1109.55"
         }
       ]
     },
     "compra": {
-      "promedio": 1098.6,
-      "minimo": 1098.0,
-      "maximo": 1099.5,
+      "promedio": 1103.6318,
+      "minimo": 1088.0,
+      "maximo": 1107.86,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1098.0,
-          "comerciante": "KAIROS333",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "5249.34"
+          "precio": 1088.0,
+          "comerciante": "TradingZul",
+          "min": "300",
+          "max": "500",
+          "disponible": "119.70"
         },
         {
-          "precio": 1098.0,
-          "comerciante": "P2P-f81bdale",
-          "min": "10000",
-          "max": "60000",
-          "disponible": "13.53"
+          "precio": 1107.0,
+          "comerciante": "GlobalTrade_",
+          "min": "500000",
+          "max": "1000000",
+          "disponible": "998.25"
         },
         {
-          "precio": 1098.5,
-          "comerciante": "Dieguiz",
-          "min": "93736",
-          "max": "93737",
-          "disponible": "163.82"
+          "precio": 1107.5,
+          "comerciante": "Henyerling",
+          "min": "8000",
+          "max": "400000",
+          "disponible": "40.76"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "cryptoyes16",
-          "min": "30000",
-          "max": "215600",
-          "disponible": "35.45"
+          "precio": 1107.799,
+          "comerciante": "Chemavia",
+          "min": "188000",
+          "max": "1000000",
+          "disponible": "180.54"
         },
         {
-          "precio": 1099.5,
-          "comerciante": "Yule94",
-          "min": "12000",
+          "precio": 1107.86,
+          "comerciante": "Edwin",
+          "min": "75000",
           "max": "4000000",
-          "disponible": "56.28"
+          "disponible": "105.86"
         }
       ]
     }
   },
-  "brecha_pct": 18.1
+  "brecha_pct": 17.77
 }
