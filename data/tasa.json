@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-10T08:25:09+00:00",
-  "actualizado_ve": "2026-12-10T04:25:09-04:00",
+  "actualizado_utc": "2026-12-11T01:43:51+00:00",
+  "actualizado_ve": "2026-12-10T21:43:51-04:00",
   "bcv": {
-    "usd": 938.4037,
-    "eur": 1021.45242745,
-    "fecha_valor": "2026-12-10T00:00:00-04:00"
+    "usd": 939.3233,
+    "eur": 1014.03707528,
+    "fecha_valor": "2026-12-11T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1105.12,
+    "referencia": 1103.5864,
     "venta": {
-      "promedio": 1105.12,
-      "minimo": 1104.0,
-      "maximo": 1106.1,
+      "promedio": 1103.5864,
+      "minimo": 1102.0,
+      "maximo": 1106.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1106.1,
-          "comerciante": "-BRITO-",
-          "min": "50000",
-          "max": "152000",
-          "disponible": "66.06"
-        },
-        {
-          "precio": 1105.5,
-          "comerciante": "Cambioseguroccss",
+          "precio": 1106.0,
+          "comerciante": "Globalcambio",
           "min": "200000",
-          "max": "500000",
-          "disponible": "2500.00"
+          "max": "1720000",
+          "disponible": "405.22"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "majura20",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "1266.00"
+          "precio": 1105.732,
+          "comerciante": "Yorman melendez",
+          "min": "100000",
+          "max": "1000000",
+          "disponible": "95.69"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "Pagoorapido",
-          "min": "300000",
-          "max": "4000000",
-          "disponible": "4700.00"
+          "precio": 1102.2,
+          "comerciante": "Bianchiplus",
+          "min": "8000000",
+          "max": "36000000",
+          "disponible": "24000.00"
         },
         {
-          "precio": 1104.0,
-          "comerciante": "VamosPArriba_",
-          "min": "706000",
-          "max": "707000",
-          "disponible": "1109.55"
+          "precio": 1102.0,
+          "comerciante": "TekaTrade",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "4000.00"
+        },
+        {
+          "precio": 1102.0,
+          "comerciante": "TuPesadilla008",
+          "min": "68000",
+          "max": "68400",
+          "disponible": "100.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1103.6318,
-      "minimo": 1088.0,
-      "maximo": 1107.86,
+      "promedio": 1100.0932,
+      "minimo": 1099.997,
+      "maximo": 1100.47,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1088.0,
-          "comerciante": "TradingZul",
-          "min": "300",
-          "max": "500",
-          "disponible": "119.70"
+          "precio": 1099.997,
+          "comerciante": "JDVR_05",
+          "min": "7000000",
+          "max": "36450000",
+          "disponible": "10555.25"
         },
         {
-          "precio": 1107.0,
-          "comerciante": "GlobalTrade_",
-          "min": "500000",
-          "max": "1000000",
-          "disponible": "998.25"
+          "precio": 1099.999,
+          "comerciante": "Jossynt-Fast",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "24968.78"
         },
         {
-          "precio": 1107.5,
-          "comerciante": "Henyerling",
-          "min": "8000",
-          "max": "400000",
-          "disponible": "40.76"
+          "precio": 1100.0,
+          "comerciante": "ReadyToTrade_",
+          "min": "36450000",
+          "max": "166000000",
+          "disponible": "60984.70"
         },
         {
-          "precio": 1107.799,
-          "comerciante": "Chemavia",
-          "min": "188000",
-          "max": "1000000",
-          "disponible": "180.54"
+          "precio": 1100.0,
+          "comerciante": "-CASA_MONEY-",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "63645.59"
         },
         {
-          "precio": 1107.86,
-          "comerciante": "Edwin",
-          "min": "75000",
-          "max": "4000000",
-          "disponible": "105.86"
+          "precio": 1100.47,
+          "comerciante": "圣父圣子圣灵-1",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "14928.28"
         }
       ]
     }
   },
-  "brecha_pct": 17.77
+  "brecha_pct": 17.49
 }
