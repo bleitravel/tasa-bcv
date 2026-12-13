@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-12T08:52:38+00:00",
-  "actualizado_ve": "2026-12-12T04:52:38-04:00",
+  "actualizado_utc": "2026-12-13T00:41:10+00:00",
+  "actualizado_ve": "2026-12-12T20:41:10-04:00",
   "bcv": {
     "usd": 939.5581,
     "eur": 1013.58588269,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1098.58,
+    "referencia": 1100.06,
     "venta": {
-      "promedio": 1098.58,
-      "minimo": 1096.5,
-      "maximo": 1102.0,
+      "promedio": 1100.06,
+      "minimo": 1096.0,
+      "maximo": 1115.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1102.0,
-          "comerciante": "involympo",
-          "min": "3000000",
+          "precio": 1115.0,
+          "comerciante": "User-415aefmg",
+          "min": "300",
           "max": "4000000",
-          "disponible": "30000.00"
-        },
-        {
-          "precio": 1098.85,
-          "comerciante": "Bull_Rrun_Trading",
-          "min": "1010000",
-          "max": "36000000",
-          "disponible": "20296.18"
-        },
-        {
-          "precio": 1098.55,
-          "comerciante": "YAMISENSEI",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "30000.00"
+          "disponible": "1000.00"
         },
         {
           "precio": 1097.0,
-          "comerciante": "adiaz1406",
-          "min": "40000",
-          "max": "50000",
-          "disponible": "100.00"
+          "comerciante": "Brawcoins",
+          "min": "36450000",
+          "max": "300000000",
+          "disponible": "150000.06"
         },
         {
-          "precio": 1096.5,
-          "comerciante": "User-4d8f2d4u",
-          "min": "2000000",
-          "max": "4000000",
-          "disponible": "5927.39"
+          "precio": 1096.2,
+          "comerciante": "Inversiones-ADSC",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "52525.43"
+        },
+        {
+          "precio": 1096.1,
+          "comerciante": "MileGuerrero24",
+          "min": "7000000",
+          "max": "36000000",
+          "disponible": "72118.22"
+        },
+        {
+          "precio": 1096.0,
+          "comerciante": "QueRapido",
+          "min": "5000000",
+          "max": "7205000",
+          "disponible": "6573.91"
         }
       ]
     },
     "compra": {
-      "promedio": 1098.296,
-      "minimo": 1090.0,
-      "maximo": 1102.0,
+      "promedio": 1095.0,
+      "minimo": 1095.0,
+      "maximo": 1095.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1090.0,
-          "comerciante": "zruiz",
-          "min": "300",
-          "max": "1100",
-          "disponible": "95.14"
+          "precio": 1095.0,
+          "comerciante": "whisky5",
+          "min": "20000",
+          "max": "4000000",
+          "disponible": "19.59"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "AryelisC",
-          "min": "447830",
-          "max": "447830",
-          "disponible": "407.49"
+          "precio": 1095.0,
+          "comerciante": "Mag96",
+          "min": "5000",
+          "max": "55000",
+          "disponible": "44.43"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "SPAICER",
-          "min": "320",
-          "max": "877000",
-          "disponible": "0.71"
+          "precio": 1095.0,
+          "comerciante": "Roixnetpay",
+          "min": "76000",
+          "max": "76001",
+          "disponible": "99.75"
         },
         {
-          "precio": 1100.48,
-          "comerciante": "Carlitoswayyy",
-          "min": "5000000",
-          "max": "15000000",
-          "disponible": "16679.15"
+          "precio": 1095.0,
+          "comerciante": "Change_AM",
+          "min": "109000",
+          "max": "109100",
+          "disponible": "99.75"
         },
         {
-          "precio": 1102.0,
+          "precio": 1095.0,
           "comerciante": "ElMuSa30",
-          "min": "5000000",
+          "min": "1000000",
           "max": "36450000",
-          "disponible": "13729.24"
+          "disponible": "9977.58"
         }
       ]
     }
   },
-  "brecha_pct": 16.93
+  "brecha_pct": 17.08
 }
