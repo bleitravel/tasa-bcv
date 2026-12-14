@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-14T04:46:00+00:00",
-  "actualizado_ve": "2026-12-14T00:46:00-04:00",
+  "actualizado_utc": "2026-12-14T21:46:49+00:00",
+  "actualizado_ve": "2026-12-14T17:46:49-04:00",
   "bcv": {
     "usd": 939.5581,
     "eur": 1013.58588269,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1088.607,
+    "referencia": 1081.16,
     "venta": {
-      "promedio": 1088.607,
-      "minimo": 1088.005,
-      "maximo": 1090.0,
+      "promedio": 1081.16,
+      "minimo": 1079.6,
+      "maximo": 1083.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1090.0,
-          "comerciante": "ArepaConCafe",
-          "min": "36450000",
-          "max": "800000000",
-          "disponible": "200000.00"
+          "precio": 1083.0,
+          "comerciante": "OSWALDO2211",
+          "min": "700000",
+          "max": "4000000",
+          "disponible": "20613.30"
         },
         {
-          "precio": 1089.0,
-          "comerciante": "P2P-92aedckt",
+          "precio": 1083.0,
+          "comerciante": "INNOVA_EXCHANGE",
           "min": "1000000",
-          "max": "1200000",
-          "disponible": "1000.00"
+          "max": "4000000",
+          "disponible": "15000.00"
         },
         {
-          "precio": 1088.02,
-          "comerciante": "CryptosVIP",
-          "min": "20000",
-          "max": "36450000",
-          "disponible": "76.37"
+          "precio": 1080.5,
+          "comerciante": "User-0b057erx",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "8796.86"
         },
         {
-          "precio": 1088.01,
-          "comerciante": "hess182",
-          "min": "300000",
-          "max": "3000000",
-          "disponible": "2254.40"
+          "precio": 1079.7,
+          "comerciante": "Krolaix",
+          "min": "790000",
+          "max": "4000000",
+          "disponible": "7500.00"
         },
         {
-          "precio": 1088.005,
-          "comerciante": "AnaAlmanza",
-          "min": "20000",
-          "max": "40000",
-          "disponible": "100.25"
+          "precio": 1079.6,
+          "comerciante": "José Moisés tavera",
+          "min": "300",
+          "max": "214494",
+          "disponible": "0.55"
         }
       ]
     },
     "compra": {
-      "promedio": 1090.22,
-      "minimo": 1090.0,
-      "maximo": 1090.8,
+      "promedio": 1079.1156,
+      "minimo": 1076.0,
+      "maximo": 1079.939,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1090.0,
-          "comerciante": "MasterCripto2",
-          "min": "300",
-          "max": "728790",
-          "disponible": "0.57"
+          "precio": 1076.0,
+          "comerciante": "Cryptoleno",
+          "min": "11000",
+          "max": "25000",
+          "disponible": "76.52"
         },
         {
-          "precio": 1090.0,
-          "comerciante": "AndyOquen2",
-          "min": "108000",
-          "max": "108500",
-          "disponible": "99.75"
+          "precio": 1079.8,
+          "comerciante": "Luimerarias",
+          "min": "25000",
+          "max": "330000",
+          "disponible": "42.09"
         },
         {
-          "precio": 1090.0,
-          "comerciante": "YOSOYNINGUNO",
-          "min": "10000",
-          "max": "11000",
-          "disponible": "99.75"
+          "precio": 1079.9,
+          "comerciante": "Snayderk",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "17132.98"
         },
         {
-          "precio": 1090.3,
-          "comerciante": "CoorporacionRose",
-          "min": "203000",
-          "max": "4000000",
-          "disponible": "186.44"
+          "precio": 1079.939,
+          "comerciante": "CHATGPTT",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "46803.29"
         },
         {
-          "precio": 1090.8,
-          "comerciante": "CambiosR-SVzla",
-          "min": "1000",
-          "max": "475500",
-          "disponible": "0.94"
+          "precio": 1079.939,
+          "comerciante": "VIPChanges",
+          "min": "6000000",
+          "max": "36450000",
+          "disponible": "6850.88"
         }
       ]
     }
   },
-  "brecha_pct": 15.86
+  "brecha_pct": 15.07
 }
