@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-14T21:46:49+00:00",
-  "actualizado_ve": "2026-12-14T17:46:49-04:00",
+  "actualizado_utc": "2026-12-15T15:49:11+00:00",
+  "actualizado_ve": "2026-12-15T11:49:11-04:00",
   "bcv": {
     "usd": 939.5581,
     "eur": 1013.58588269,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1081.16,
+    "referencia": 1065.668,
     "venta": {
-      "promedio": 1081.16,
-      "minimo": 1079.6,
-      "maximo": 1083.0,
+      "promedio": 1065.668,
+      "minimo": 1062.9,
+      "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1083.0,
-          "comerciante": "OSWALDO2211",
-          "min": "700000",
+          "precio": 1076.0,
+          "comerciante": "Chambao-trade",
+          "min": "100000",
           "max": "4000000",
-          "disponible": "20613.30"
+          "disponible": "104.00"
         },
         {
-          "precio": 1083.0,
-          "comerciante": "INNOVA_EXCHANGE",
+          "precio": 1063.44,
+          "comerciante": "lexmar1",
+          "min": "300000",
+          "max": "500000",
+          "disponible": "600.00"
+        },
+        {
+          "precio": 1063.0,
+          "comerciante": "Rapiseguri",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "4107.08"
+        },
+        {
+          "precio": 1063.0,
+          "comerciante": "Umbrella2503",
           "min": "1000000",
           "max": "4000000",
           "disponible": "15000.00"
         },
         {
-          "precio": 1080.5,
-          "comerciante": "User-0b057erx",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "8796.86"
-        },
-        {
-          "precio": 1079.7,
-          "comerciante": "Krolaix",
-          "min": "790000",
-          "max": "4000000",
-          "disponible": "7500.00"
-        },
-        {
-          "precio": 1079.6,
-          "comerciante": "José Moisés tavera",
-          "min": "300",
-          "max": "214494",
-          "disponible": "0.55"
+          "precio": 1062.9,
+          "comerciante": "pingpong baq",
+          "min": "700000",
+          "max": "1950000",
+          "disponible": "4658.85"
         }
       ]
     },
     "compra": {
-      "promedio": 1079.1156,
-      "minimo": 1076.0,
-      "maximo": 1079.939,
+      "promedio": 1062.3038,
+      "minimo": 1061.0,
+      "maximo": 1062.844,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1076.0,
-          "comerciante": "Cryptoleno",
-          "min": "11000",
-          "max": "25000",
-          "disponible": "76.52"
-        },
-        {
-          "precio": 1079.8,
-          "comerciante": "Luimerarias",
-          "min": "25000",
-          "max": "330000",
-          "disponible": "42.09"
-        },
-        {
-          "precio": 1079.9,
-          "comerciante": "Snayderk",
-          "min": "10000000",
+          "precio": 1061.0,
+          "comerciante": "CRIPTOMAINN",
+          "min": "500000",
           "max": "36450000",
-          "disponible": "17132.98"
+          "disponible": "1401.37"
         },
         {
-          "precio": 1079.939,
-          "comerciante": "CHATGPTT",
-          "min": "5000000",
+          "precio": 1062.0,
+          "comerciante": "MAGNAVOXx",
+          "min": "500000",
+          "max": "3000000",
+          "disponible": "1016.49"
+        },
+        {
+          "precio": 1062.837,
+          "comerciante": "蒙神祝福者",
+          "min": "2000000",
           "max": "36450000",
-          "disponible": "46803.29"
+          "disponible": "41535.71"
         },
         {
-          "precio": 1079.939,
-          "comerciante": "VIPChanges",
+          "precio": 1062.838,
+          "comerciante": "JDVR_05",
           "min": "6000000",
           "max": "36450000",
-          "disponible": "6850.88"
+          "disponible": "51393.20"
+        },
+        {
+          "precio": 1062.844,
+          "comerciante": "TioRico699",
+          "min": "9000000",
+          "max": "36450000",
+          "disponible": "31208.55"
         }
       ]
     }
   },
-  "brecha_pct": 15.07
+  "brecha_pct": 13.42
 }
