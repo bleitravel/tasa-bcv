@@ -1,19 +1,19 @@
 {
-  "actualizado_utc": "2026-12-15T15:49:11+00:00",
-  "actualizado_ve": "2026-12-15T11:49:11-04:00",
+  "actualizado_utc": "2026-12-16T07:32:34+00:00",
+  "actualizado_ve": "2026-12-16T03:32:34-04:00",
   "bcv": {
-    "usd": 939.5581,
-    "eur": 1013.58588269,
-    "fecha_valor": "2026-12-15T00:00:00-04:00"
+    "usd": 939.7554,
+    "eur": 1009.71079197,
+    "fecha_valor": "2026-12-16T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1065.668,
+    "referencia": 1060.72,
     "venta": {
-      "promedio": 1065.668,
-      "minimo": 1062.9,
+      "promedio": 1060.72,
+      "minimo": 1054.6,
       "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,78 +25,78 @@
           "disponible": "104.00"
         },
         {
-          "precio": 1063.44,
-          "comerciante": "lexmar1",
-          "min": "300000",
-          "max": "500000",
-          "disponible": "600.00"
+          "precio": 1059.0,
+          "comerciante": "User-b8c3f0ij",
+          "min": "100000",
+          "max": "220000",
+          "disponible": "220.00"
         },
         {
-          "precio": 1063.0,
-          "comerciante": "Rapiseguri",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "4107.08"
+          "precio": 1059.0,
+          "comerciante": "MultiNJ",
+          "min": "300",
+          "max": "272931",
+          "disponible": "0.45"
         },
         {
-          "precio": 1063.0,
-          "comerciante": "Umbrella2503",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "15000.00"
+          "precio": 1055.0,
+          "comerciante": "ShadoWM01",
+          "min": "5625000",
+          "max": "5625001",
+          "disponible": "5353.00"
         },
         {
-          "precio": 1062.9,
-          "comerciante": "pingpong baq",
-          "min": "700000",
-          "max": "1950000",
-          "disponible": "4658.85"
+          "precio": 1054.6,
+          "comerciante": "-HashiramaSenju",
+          "min": "100000",
+          "max": "36000000",
+          "disponible": "1674.21"
         }
       ]
     },
     "compra": {
-      "promedio": 1062.3038,
-      "minimo": 1061.0,
-      "maximo": 1062.844,
+      "promedio": 1058.193,
+      "minimo": 1057.0,
+      "maximo": 1059.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1061.0,
-          "comerciante": "CRIPTOMAINN",
-          "min": "500000",
-          "max": "36450000",
-          "disponible": "1401.37"
+          "precio": 1057.0,
+          "comerciante": "_carsanch17",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "1111.16"
         },
         {
-          "precio": 1062.0,
-          "comerciante": "MAGNAVOXx",
-          "min": "500000",
-          "max": "3000000",
-          "disponible": "1016.49"
+          "precio": 1057.985,
+          "comerciante": "GoldCoin",
+          "min": "100000",
+          "max": "2215400",
+          "disponible": "2084.78"
         },
         {
-          "precio": 1062.837,
-          "comerciante": "蒙神祝福者",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "41535.71"
+          "precio": 1058.0,
+          "comerciante": "andry0212",
+          "min": "203452",
+          "max": "203453",
+          "disponible": "192.32"
         },
         {
-          "precio": 1062.838,
-          "comerciante": "JDVR_05",
-          "min": "6000000",
-          "max": "36450000",
-          "disponible": "51393.20"
+          "precio": 1058.98,
+          "comerciante": "aguillen007",
+          "min": "100000",
+          "max": "3305610",
+          "disponible": "2307.73"
         },
         {
-          "precio": 1062.844,
-          "comerciante": "TioRico699",
-          "min": "9000000",
-          "max": "36450000",
-          "disponible": "31208.55"
+          "precio": 1059.0,
+          "comerciante": "Henyerling",
+          "min": "8000",
+          "max": "400000",
+          "disponible": "8.27"
         }
       ]
     }
   },
-  "brecha_pct": 13.42
+  "brecha_pct": 12.87
 }
