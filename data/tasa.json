@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-17T06:21:43+00:00",
-  "actualizado_ve": "2026-12-17T02:21:43-04:00",
+  "actualizado_utc": "2026-12-17T13:33:34+00:00",
+  "actualizado_ve": "2026-12-17T09:33:34-04:00",
   "bcv": {
     "usd": 939.9151,
     "eur": 1005.04181727,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1060.6002,
+    "referencia": 1066.02,
     "venta": {
-      "promedio": 1060.6002,
-      "minimo": 1055.0,
+      "promedio": 1066.02,
+      "minimo": 1063.099,
       "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,39 +25,39 @@
           "disponible": "104.00"
         },
         {
-          "precio": 1059.0,
-          "comerciante": "安全与信任",
-          "min": "36450000",
-          "max": "500000000",
-          "disponible": "40135.00"
+          "precio": 1064.4,
+          "comerciante": "DAJExchange",
+          "min": "30000",
+          "max": "150000",
+          "disponible": "150.00"
         },
         {
-          "precio": 1058.0,
-          "comerciante": "Casmar84",
-          "min": "60000",
-          "max": "189000",
-          "disponible": "84.49"
+          "precio": 1063.501,
+          "comerciante": "Trader_Harol",
+          "min": "82000",
+          "max": "82000",
+          "disponible": "100.00"
         },
         {
-          "precio": 1055.001,
-          "comerciante": "fabri_04_08",
-          "min": "5000",
-          "max": "500000",
-          "disponible": "14.61"
+          "precio": 1063.1,
+          "comerciante": "FormulaPay",
+          "min": "20000",
+          "max": "280000",
+          "disponible": "49.49"
         },
         {
-          "precio": 1055.0,
-          "comerciante": "ArepaConCafe",
-          "min": "36450000",
-          "max": "800000000",
-          "disponible": "140000.00"
+          "precio": 1063.099,
+          "comerciante": "CAMBIOSBREINER10",
+          "min": "230000",
+          "max": "4000000",
+          "disponible": "220.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1060.384,
+      "promedio": 1061.2994,
       "minimo": 1060.0,
-      "maximo": 1061.0,
+      "maximo": 1061.899,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "1706.73"
         },
         {
-          "precio": 1060.0,
-          "comerciante": "User-20a18",
-          "min": "110000",
-          "max": "4000000",
-          "disponible": "465.94"
+          "precio": 1061.3,
+          "comerciante": "Axe-Holdings",
+          "min": "530000",
+          "max": "530001",
+          "disponible": "508.98"
         },
         {
-          "precio": 1060.0,
-          "comerciante": "rapid00",
-          "min": "50000",
-          "max": "4000000",
-          "disponible": "82.87"
+          "precio": 1061.4,
+          "comerciante": "卡哈塞克尼奧",
+          "min": "4000000",
+          "max": "35000000",
+          "disponible": "6669.00"
         },
         {
-          "precio": 1060.92,
-          "comerciante": "yenni_colombo",
-          "min": "20000",
-          "max": "530000",
-          "disponible": "355.41"
-        },
-        {
-          "precio": 1061.0,
-          "comerciante": "ElMuSa30",
-          "min": "10000000",
+          "precio": 1061.898,
+          "comerciante": "CHATGPTT",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "12129.07"
+          "disponible": "10928.15"
+        },
+        {
+          "precio": 1061.899,
+          "comerciante": "_BRUCE_WAYNE_",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "48427.58"
         }
       ]
     }
   },
-  "brecha_pct": 12.84
+  "brecha_pct": 13.42
 }
