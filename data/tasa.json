@@ -1,19 +1,19 @@
 {
-  "actualizado_utc": "2026-12-16T18:29:09+00:00",
-  "actualizado_ve": "2026-12-16T14:29:09-04:00",
+  "actualizado_utc": "2026-12-17T00:29:23+00:00",
+  "actualizado_ve": "2026-12-16T20:29:23-04:00",
   "bcv": {
-    "usd": 939.7554,
-    "eur": 1009.71079197,
-    "fecha_valor": "2026-12-16T00:00:00-04:00"
+    "usd": 939.9151,
+    "eur": 1005.04181727,
+    "fecha_valor": "2026-12-17T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1061.2002,
+    "referencia": 1062.401,
     "venta": {
-      "promedio": 1061.2002,
-      "minimo": 1057.0,
+      "promedio": 1062.401,
+      "minimo": 1058.0,
       "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,78 +25,78 @@
           "disponible": "104.00"
         },
         {
-          "precio": 1058.001,
-          "comerciante": "TrustyRetriever",
-          "min": "500000",
+          "precio": 1061.0,
+          "comerciante": "Danielo_10",
+          "min": "300",
+          "max": "50000",
+          "disponible": "0.71"
+        },
+        {
+          "precio": 1059.0,
+          "comerciante": "criptomaster",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "369.04"
+        },
+        {
+          "precio": 1058.005,
+          "comerciante": "Trust-Broker",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "20600.00"
+          "disponible": "45225.17"
         },
         {
           "precio": 1058.0,
-          "comerciante": "Burdyn",
-          "min": "1000000",
-          "max": "12000000",
-          "disponible": "11370.00"
-        },
-        {
-          "precio": 1057.0,
-          "comerciante": "SEGUROS_LLC",
-          "min": "500000",
-          "max": "20384400",
-          "disponible": "2618.06"
-        },
-        {
-          "precio": 1057.0,
-          "comerciante": "CarlosAldana_",
-          "min": "200000",
-          "max": "4000000",
-          "disponible": "1941.00"
+          "comerciante": "-ROMA-",
+          "min": "36450000",
+          "max": "80000000",
+          "disponible": "75700.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1051.3878,
-      "minimo": 1050.99,
-      "maximo": 1051.999,
+      "promedio": 1059.03,
+      "minimo": 1058.0,
+      "maximo": 1059.8,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1050.99,
-          "comerciante": "martin bermudez",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.35"
-        },
-        {
-          "precio": 1050.99,
-          "comerciante": "你就变得更强",
-          "min": "36450000",
-          "max": "83646401",
-          "disponible": "79064.98"
-        },
-        {
-          "precio": 1051.0,
+          "precio": 1058.0,
           "comerciante": "-TSxRV-",
           "min": "36450000",
           "max": "920000000",
-          "disponible": "204148.96"
+          "disponible": "293311.94"
         },
         {
-          "precio": 1051.96,
-          "comerciante": "Hortense Venhorst l9TA",
-          "min": "300",
-          "max": "214400",
-          "disponible": "0.90"
+          "precio": 1058.85,
+          "comerciante": "Kingjvl",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "15734.94"
         },
         {
-          "precio": 1051.999,
-          "comerciante": "AlexanderGtrz",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "1.02"
+          "precio": 1059.2,
+          "comerciante": "Sr_____Trader",
+          "min": "2500000",
+          "max": "30000000",
+          "disponible": "7805.55"
+        },
+        {
+          "precio": 1059.3,
+          "comerciante": "ArepaSinCafe",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "11235.77"
+        },
+        {
+          "precio": 1059.8,
+          "comerciante": "Osca26",
+          "min": "1000001",
+          "max": "24000000",
+          "disponible": "3759.10"
         }
       ]
     }
   },
-  "brecha_pct": 12.92
+  "brecha_pct": 13.03
 }
