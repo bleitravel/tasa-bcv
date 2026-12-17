@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-17T00:29:23+00:00",
-  "actualizado_ve": "2026-12-16T20:29:23-04:00",
+  "actualizado_utc": "2026-12-17T06:21:43+00:00",
+  "actualizado_ve": "2026-12-17T02:21:43-04:00",
   "bcv": {
     "usd": 939.9151,
     "eur": 1005.04181727,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1062.401,
+    "referencia": 1060.6002,
     "venta": {
-      "promedio": 1062.401,
-      "minimo": 1058.0,
+      "promedio": 1060.6002,
+      "minimo": 1055.0,
       "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,78 +25,78 @@
           "disponible": "104.00"
         },
         {
-          "precio": 1061.0,
-          "comerciante": "Danielo_10",
-          "min": "300",
-          "max": "50000",
-          "disponible": "0.71"
-        },
-        {
           "precio": 1059.0,
-          "comerciante": "criptomaster",
-          "min": "100000",
-          "max": "4000000",
-          "disponible": "369.04"
-        },
-        {
-          "precio": 1058.005,
-          "comerciante": "Trust-Broker",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "45225.17"
+          "comerciante": "安全与信任",
+          "min": "36450000",
+          "max": "500000000",
+          "disponible": "40135.00"
         },
         {
           "precio": 1058.0,
-          "comerciante": "-ROMA-",
+          "comerciante": "Casmar84",
+          "min": "60000",
+          "max": "189000",
+          "disponible": "84.49"
+        },
+        {
+          "precio": 1055.001,
+          "comerciante": "fabri_04_08",
+          "min": "5000",
+          "max": "500000",
+          "disponible": "14.61"
+        },
+        {
+          "precio": 1055.0,
+          "comerciante": "ArepaConCafe",
           "min": "36450000",
-          "max": "80000000",
-          "disponible": "75700.00"
+          "max": "800000000",
+          "disponible": "140000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1059.03,
-      "minimo": 1058.0,
-      "maximo": 1059.8,
+      "promedio": 1060.384,
+      "minimo": 1060.0,
+      "maximo": 1061.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1058.0,
-          "comerciante": "-TSxRV-",
-          "min": "36450000",
-          "max": "920000000",
-          "disponible": "293311.94"
+          "precio": 1060.0,
+          "comerciante": "P2P-769a51or",
+          "min": "1800000",
+          "max": "1900000",
+          "disponible": "1706.73"
         },
         {
-          "precio": 1058.85,
-          "comerciante": "Kingjvl",
-          "min": "5000000",
+          "precio": 1060.0,
+          "comerciante": "User-20a18",
+          "min": "110000",
+          "max": "4000000",
+          "disponible": "465.94"
+        },
+        {
+          "precio": 1060.0,
+          "comerciante": "rapid00",
+          "min": "50000",
+          "max": "4000000",
+          "disponible": "82.87"
+        },
+        {
+          "precio": 1060.92,
+          "comerciante": "yenni_colombo",
+          "min": "20000",
+          "max": "530000",
+          "disponible": "355.41"
+        },
+        {
+          "precio": 1061.0,
+          "comerciante": "ElMuSa30",
+          "min": "10000000",
           "max": "36450000",
-          "disponible": "15734.94"
-        },
-        {
-          "precio": 1059.2,
-          "comerciante": "Sr_____Trader",
-          "min": "2500000",
-          "max": "30000000",
-          "disponible": "7805.55"
-        },
-        {
-          "precio": 1059.3,
-          "comerciante": "ArepaSinCafe",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "11235.77"
-        },
-        {
-          "precio": 1059.8,
-          "comerciante": "Osca26",
-          "min": "1000001",
-          "max": "24000000",
-          "disponible": "3759.10"
+          "disponible": "12129.07"
         }
       ]
     }
   },
-  "brecha_pct": 13.03
+  "brecha_pct": 12.84
 }
