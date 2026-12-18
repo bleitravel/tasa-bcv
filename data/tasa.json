@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-18T19:05:16+00:00",
-  "actualizado_ve": "2026-12-18T15:05:16-04:00",
+  "actualizado_utc": "2026-12-18T22:55:27+00:00",
+  "actualizado_ve": "2026-12-18T18:55:27-04:00",
   "bcv": {
-    "usd": 940.7704,
-    "eur": 1006.78425896,
-    "fecha_valor": "2026-12-18T00:00:00-04:00"
+    "usd": 947.4028,
+    "eur": 1011.44722928,
+    "fecha_valor": "2026-12-21T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1075.28,
+    "referencia": 1095.0,
     "venta": {
-      "promedio": 1075.28,
-      "minimo": 1074.8,
-      "maximo": 1076.0,
+      "promedio": 1095.0,
+      "minimo": 1095.0,
+      "maximo": 1095.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1076.0,
-          "comerciante": "Chambao-trade",
-          "min": "100000",
+          "precio": 1095.0,
+          "comerciante": "AACCS",
+          "min": "330000",
           "max": "4000000",
-          "disponible": "104.00"
+          "disponible": "6466.80"
         },
         {
-          "precio": 1075.5,
-          "comerciante": "Fast-Pay-Crypto-Fast",
-          "min": "12000000",
-          "max": "36450000",
-          "disponible": "79827.25"
+          "precio": 1095.0,
+          "comerciante": "LadyCapitalP2P",
+          "min": "5000000",
+          "max": "9105600",
+          "disponible": "7900.06"
         },
         {
-          "precio": 1075.1,
-          "comerciante": "Rufus542",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "45346.20"
-        },
-        {
-          "precio": 1075.0,
-          "comerciante": "User-8d9ac",
-          "min": "80000",
-          "max": "500000",
-          "disponible": "285.63"
-        },
-        {
-          "precio": 1074.8,
-          "comerciante": "Eudis_Moreno",
-          "min": "20000",
+          "precio": 1095.0,
+          "comerciante": "yunexpress",
+          "min": "300000",
           "max": "4000000",
-          "disponible": "245.99"
+          "disponible": "5547.61"
+        },
+        {
+          "precio": 1095.0,
+          "comerciante": "P2P-13cbd5rd",
+          "min": "220000",
+          "max": "437600",
+          "disponible": "400.00"
+        },
+        {
+          "precio": 1095.0,
+          "comerciante": "RemesasDani",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "2180.06"
         }
       ]
     },
     "compra": {
-      "promedio": 1069.1118,
-      "minimo": 1045.0,
-      "maximo": 1075.899,
+      "promedio": 1094.8954,
+      "minimo": 1094.5,
+      "maximo": 1094.999,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1045.0,
-          "comerciante": "TecnoUsaGroup",
-          "min": "300",
-          "max": "700",
-          "disponible": "92.61"
-        },
-        {
-          "precio": 1073.78,
-          "comerciante": "laflak21",
-          "min": "32100",
-          "max": "32101",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1075.0,
-          "comerciante": "gonzbrh",
-          "min": "5000000",
+          "precio": 1094.5,
+          "comerciante": "Alejandromagno2",
+          "min": "7000000",
           "max": "36450000",
-          "disponible": "6881.97"
+          "disponible": "40002.34"
         },
         {
-          "precio": 1075.88,
-          "comerciante": "Armonymx",
-          "min": "466449",
-          "max": "466450",
-          "disponible": "433.91"
-        },
-        {
-          "precio": 1075.899,
-          "comerciante": "TuCambioYa_",
-          "min": "3000000",
+          "precio": 1094.989,
+          "comerciante": "Vicsuscambios",
+          "min": "1100000",
           "max": "36450000",
-          "disponible": "16365.25"
+          "disponible": "3341.66"
+        },
+        {
+          "precio": 1094.99,
+          "comerciante": "HALAAMADRID",
+          "min": "2000000",
+          "max": "12000000",
+          "disponible": "5836.49"
+        },
+        {
+          "precio": 1094.999,
+          "comerciante": "-TOPBOY27-",
+          "min": "36450000",
+          "max": "600000000",
+          "disponible": "34473.06"
+        },
+        {
+          "precio": 1094.999,
+          "comerciante": "蒙神祝福者",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "46058.90"
         }
       ]
     }
   },
-  "brecha_pct": 14.3
+  "brecha_pct": 15.58
 }
