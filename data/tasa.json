@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-18T01:50:27+00:00",
-  "actualizado_ve": "2026-12-17T21:50:27-04:00",
+  "actualizado_utc": "2026-12-18T07:26:07+00:00",
+  "actualizado_ve": "2026-12-18T03:26:07-04:00",
   "bcv": {
     "usd": 940.7704,
     "eur": 1006.78425896,
@@ -10,20 +10,13 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1075.324,
+    "referencia": 1074.52,
     "venta": {
-      "promedio": 1075.324,
-      "minimo": 1074.4,
-      "maximo": 1076.91,
+      "promedio": 1074.52,
+      "minimo": 1073.8,
+      "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1076.91,
-          "comerciante": "GalaxyRose",
-          "min": "1800",
-          "max": "2000",
-          "disponible": "198.67"
-        },
         {
           "precio": 1076.0,
           "comerciante": "Chambao-trade",
@@ -32,71 +25,78 @@
           "disponible": "104.00"
         },
         {
-          "precio": 1074.8,
-          "comerciante": "Agropalm",
+          "precio": 1075.0,
+          "comerciante": "Cristal",
           "min": "500000",
           "max": "4000000",
-          "disponible": "1078.66"
+          "disponible": "680.00"
         },
         {
-          "precio": 1074.51,
-          "comerciante": "AnaP2PFast",
-          "min": "20000",
-          "max": "56380",
-          "disponible": "81.39"
+          "precio": 1074.0,
+          "comerciante": "P2P-bf6589fx",
+          "min": "536000",
+          "max": "700000",
+          "disponible": "500.00"
         },
         {
-          "precio": 1074.4,
-          "comerciante": "CyberBult",
-          "min": "800000",
-          "max": "801000",
-          "disponible": "746.00"
+          "precio": 1073.8,
+          "comerciante": "DogsonTrade2405",
+          "min": "90000",
+          "max": "4000000",
+          "disponible": "194.22"
+        },
+        {
+          "precio": 1073.8,
+          "comerciante": "TU_CAMBIO_SEGURO03",
+          "min": "400000",
+          "max": "2897100",
+          "disponible": "1699.06"
         }
       ]
     },
     "compra": {
-      "promedio": 1074.12,
-      "minimo": 1070.0,
-      "maximo": 1075.3,
+      "promedio": 1079.3914,
+      "minimo": 1078.0,
+      "maximo": 1079.997,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1070.0,
-          "comerciante": "Joseangelch",
-          "min": "1038983",
-          "max": "1041581",
-          "disponible": "971.01"
+          "precio": 1078.0,
+          "comerciante": "CarlosV611",
+          "min": "100000",
+          "max": "445000",
+          "disponible": "256.03"
         },
         {
-          "precio": 1075.0,
-          "comerciante": "User-14f1c091",
+          "precio": 1079.47,
+          "comerciante": "Alejandromagno2",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "4320.29"
+        },
+        {
+          "precio": 1079.5,
+          "comerciante": "zoecambios_21",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "42658.84"
+        },
+        {
+          "precio": 1079.99,
+          "comerciante": "Doskyto",
+          "min": "300",
+          "max": "430000",
+          "disponible": "0.27"
+        },
+        {
+          "precio": 1079.997,
+          "comerciante": "L D V M",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.34"
-        },
-        {
-          "precio": 1075.0,
-          "comerciante": "Theira",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.45"
-        },
-        {
-          "precio": 1075.3,
-          "comerciante": "P2P-96fedbgk",
-          "min": "5000",
-          "max": "600000",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1075.3,
-          "comerciante": "CoorporacionRose",
-          "min": "478000",
-          "max": "4000000",
-          "disponible": "446.55"
+          "disponible": "0.55"
         }
       ]
     }
   },
-  "brecha_pct": 14.3
+  "brecha_pct": 14.22
 }
