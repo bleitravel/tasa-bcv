@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-18T14:10:12+00:00",
-  "actualizado_ve": "2026-12-18T10:10:12-04:00",
+  "actualizado_utc": "2026-12-18T19:05:16+00:00",
+  "actualizado_ve": "2026-12-18T15:05:16-04:00",
   "bcv": {
     "usd": 940.7704,
     "eur": 1006.78425896,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1079.906,
+    "referencia": 1075.28,
     "venta": {
-      "promedio": 1079.906,
-      "minimo": 1077.95,
-      "maximo": 1082.0,
+      "promedio": 1075.28,
+      "minimo": 1074.8,
+      "maximo": 1076.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1082.0,
-          "comerciante": "User-9c642",
-          "min": "260000",
-          "max": "261000",
-          "disponible": "241.00"
-        },
-        {
-          "precio": 1080.0,
-          "comerciante": "Yusaby24",
-          "min": "300",
+          "precio": 1076.0,
+          "comerciante": "Chambao-trade",
+          "min": "100000",
           "max": "4000000",
-          "disponible": "0.42"
+          "disponible": "104.00"
         },
         {
-          "precio": 1080.0,
-          "comerciante": "P2P-5d8aa0vm",
-          "min": "300",
+          "precio": 1075.5,
+          "comerciante": "Fast-Pay-Crypto-Fast",
+          "min": "12000000",
+          "max": "36450000",
+          "disponible": "79827.25"
+        },
+        {
+          "precio": 1075.1,
+          "comerciante": "Rufus542",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "45346.20"
+        },
+        {
+          "precio": 1075.0,
+          "comerciante": "User-8d9ac",
+          "min": "80000",
+          "max": "500000",
+          "disponible": "285.63"
+        },
+        {
+          "precio": 1074.8,
+          "comerciante": "Eudis_Moreno",
+          "min": "20000",
           "max": "4000000",
-          "disponible": "0.52"
-        },
-        {
-          "precio": 1079.58,
-          "comerciante": "EnyerberthGutiz",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "600.00"
-        },
-        {
-          "precio": 1077.95,
-          "comerciante": "cfrancisc",
-          "min": "35000",
-          "max": "350000",
-          "disponible": "110.00"
+          "disponible": "245.99"
         }
       ]
     },
     "compra": {
-      "promedio": 1078.0772,
-      "minimo": 1078.0,
-      "maximo": 1078.133,
+      "promedio": 1069.1118,
+      "minimo": 1045.0,
+      "maximo": 1075.899,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1078.0,
-          "comerciante": "ArepaConCafe",
-          "min": "15000000",
+          "precio": 1045.0,
+          "comerciante": "TecnoUsaGroup",
+          "min": "300",
+          "max": "700",
+          "disponible": "92.61"
+        },
+        {
+          "precio": 1073.78,
+          "comerciante": "laflak21",
+          "min": "32100",
+          "max": "32101",
+          "disponible": "99.75"
+        },
+        {
+          "precio": 1075.0,
+          "comerciante": "gonzbrh",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "31699.50"
+          "disponible": "6881.97"
         },
         {
-          "precio": 1078.0,
-          "comerciante": " Blessed ",
-          "min": "36450000",
-          "max": "1000000000",
-          "disponible": "100000.00"
+          "precio": 1075.88,
+          "comerciante": "Armonymx",
+          "min": "466449",
+          "max": "466450",
+          "disponible": "433.91"
         },
         {
-          "precio": 1078.12,
-          "comerciante": "圣父圣子圣灵-1",
+          "precio": 1075.899,
+          "comerciante": "TuCambioYa_",
           "min": "3000000",
           "max": "36450000",
-          "disponible": "7320.16"
-        },
-        {
-          "precio": 1078.133,
-          "comerciante": "Fxcashexpress",
-          "min": "1100000",
-          "max": "6000000",
-          "disponible": "3893.70"
-        },
-        {
-          "precio": 1078.133,
-          "comerciante": "Vicsuscambios",
-          "min": "1100000",
-          "max": "36450000",
-          "disponible": "6782.42"
+          "disponible": "16365.25"
         }
       ]
     }
   },
-  "brecha_pct": 14.79
+  "brecha_pct": 14.3
 }
