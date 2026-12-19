@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-19T20:38:51+00:00",
-  "actualizado_ve": "2026-12-19T16:38:51-04:00",
+  "actualizado_utc": "2026-12-19T23:37:15+00:00",
+  "actualizado_ve": "2026-12-19T19:37:15-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1097.318,
+    "referencia": 1097.0002,
     "venta": {
-      "promedio": 1097.318,
-      "minimo": 1096.6,
+      "promedio": 1097.0002,
+      "minimo": 1096.5,
       "maximo": 1098.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
           "precio": 1098.0,
-          "comerciante": "User-f073e",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "4.28"
-        },
-        {
-          "precio": 1097.99,
-          "comerciante": "CambiosDKNY",
-          "min": "250000",
-          "max": "1000000",
-          "disponible": "8357.06"
+          "comerciante": "Hanwul鸡",
+          "min": "100000",
+          "max": "639000",
+          "disponible": "119.06"
         },
         {
           "precio": 1097.0,
-          "comerciante": "RemesasDani",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "5926.44"
+          "comerciante": "YORDANO011",
+          "min": "1528000",
+          "max": "1529000",
+          "disponible": "1394.00"
         },
         {
           "precio": 1097.0,
-          "comerciante": "User-8b272",
-          "min": "3000",
-          "max": "110000",
-          "disponible": "5.32"
+          "comerciante": "inverck",
+          "min": "456000",
+          "max": "10000000",
+          "disponible": "415.93"
         },
         {
-          "precio": 1096.6,
+          "precio": 1096.501,
+          "comerciante": "LadyCapitalP2P",
+          "min": "3000000",
+          "max": "9337250",
+          "disponible": "5730.06"
+        },
+        {
+          "precio": 1096.5,
           "comerciante": "pingpong baq",
           "min": "900000",
           "max": "1950000",
-          "disponible": "6378.48"
+          "disponible": "6000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1096.6376,
-      "minimo": 1090.0,
-      "maximo": 1098.439,
+      "promedio": 1098.3546,
+      "minimo": 1097.48,
+      "maximo": 1099.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1090.0,
-          "comerciante": "maricelarivas",
-          "min": "300",
-          "max": "22000",
-          "disponible": "166.50"
+          "precio": 1097.48,
+          "comerciante": "sam21-nel21",
+          "min": "55000",
+          "max": "55001",
+          "disponible": "99.75"
         },
         {
-          "precio": 1098.0,
-          "comerciante": "alexma_yollin",
-          "min": "25000",
-          "max": "178000",
-          "disponible": "60.23"
-        },
-        {
-          "precio": 1098.349,
-          "comerciante": "GlobalBusinessmx",
-          "min": "372400",
-          "max": "372401",
-          "disponible": "407.66"
+          "precio": 1098.393,
+          "comerciante": "NEEMESIS",
+          "min": "3000000",
+          "max": "30079568",
+          "disponible": "17829.01"
         },
         {
           "precio": 1098.4,
-          "comerciante": "Nerio Gonzalez",
-          "min": "120000",
-          "max": "444946",
-          "disponible": "311.93"
+          "comerciante": "CHATGPTT",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "48847.21"
         },
         {
-          "precio": 1098.439,
-          "comerciante": "NEEMESIS",
-          "min": "4000000",
-          "max": "16965602",
-          "disponible": "8993.34"
+          "precio": 1098.5,
+          "comerciante": "Lucky--Luciano",
+          "min": "6000000",
+          "max": "36450000",
+          "disponible": "38141.38"
+        },
+        {
+          "precio": 1099.0,
+          "comerciante": "Vtp2p",
+          "min": "300",
+          "max": "478318",
+          "disponible": "7.40"
         }
       ]
     }
   },
-  "brecha_pct": 15.82
+  "brecha_pct": 15.79
 }
