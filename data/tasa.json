@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-18T22:55:27+00:00",
-  "actualizado_ve": "2026-12-18T18:55:27-04:00",
+  "actualizado_utc": "2026-12-19T01:46:00+00:00",
+  "actualizado_ve": "2026-12-18T21:46:00-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1095.0,
+    "referencia": 1096.9088,
     "venta": {
-      "promedio": 1095.0,
-      "minimo": 1095.0,
-      "maximo": 1095.0,
+      "promedio": 1096.9088,
+      "minimo": 1096.001,
+      "maximo": 1100.24,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1095.0,
-          "comerciante": "AACCS",
-          "min": "330000",
+          "precio": 1100.24,
+          "comerciante": "Lunamagic",
+          "min": "1000000",
           "max": "4000000",
-          "disponible": "6466.80"
+          "disponible": "8000.00"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "LadyCapitalP2P",
-          "min": "5000000",
-          "max": "9105600",
-          "disponible": "7900.06"
+          "precio": 1096.2,
+          "comerciante": "TuCambioSeguro2000",
+          "min": "150000",
+          "max": "297000",
+          "disponible": "1948.80"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "yunexpress",
-          "min": "300000",
-          "max": "4000000",
-          "disponible": "5547.61"
+          "precio": 1096.1,
+          "comerciante": "zoecambios_21",
+          "min": "1500000",
+          "max": "35000000",
+          "disponible": "12406.72"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "P2P-13cbd5rd",
-          "min": "220000",
-          "max": "437600",
-          "disponible": "400.00"
+          "precio": 1096.003,
+          "comerciante": "JDVR_05",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "34000.00"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "RemesasDani",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "2180.06"
+          "precio": 1096.001,
+          "comerciante": "JDAVID_Trader",
+          "min": "600000",
+          "max": "25000000",
+          "disponible": "15452.03"
         }
       ]
     },
     "compra": {
-      "promedio": 1094.8954,
-      "minimo": 1094.5,
-      "maximo": 1094.999,
+      "promedio": 1099.1918,
+      "minimo": 1099.0,
+      "maximo": 1099.499,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1094.5,
-          "comerciante": "Alejandromagno2",
-          "min": "7000000",
-          "max": "36450000",
-          "disponible": "40002.34"
+          "precio": 1099.0,
+          "comerciante": "jmmorillo",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.85"
         },
         {
-          "precio": 1094.989,
-          "comerciante": "Vicsuscambios",
-          "min": "1100000",
-          "max": "36450000",
-          "disponible": "3341.66"
+          "precio": 1099.0,
+          "comerciante": "Freddie-Mercury",
+          "min": "117461",
+          "max": "117465",
+          "disponible": "109.72"
         },
         {
-          "precio": 1094.99,
-          "comerciante": "HALAAMADRID",
-          "min": "2000000",
-          "max": "12000000",
-          "disponible": "5836.49"
+          "precio": 1099.0,
+          "comerciante": "SamuraiYJR21",
+          "min": "9999",
+          "max": "10000",
+          "disponible": "99.80"
         },
         {
-          "precio": 1094.999,
-          "comerciante": "-TOPBOY27-",
-          "min": "36450000",
-          "max": "600000000",
-          "disponible": "34473.06"
+          "precio": 1099.46,
+          "comerciante": "Nelsonal25",
+          "min": "110331",
+          "max": "110500",
+          "disponible": "102.79"
         },
         {
-          "precio": 1094.999,
-          "comerciante": "蒙神祝福者",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "46058.90"
+          "precio": 1099.499,
+          "comerciante": "OLDCARTO",
+          "min": "5000000",
+          "max": "30000000",
+          "disponible": "8958.88"
         }
       ]
     }
   },
-  "brecha_pct": 15.58
+  "brecha_pct": 15.78
 }
