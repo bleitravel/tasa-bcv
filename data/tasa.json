@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-19T13:25:31+00:00",
-  "actualizado_ve": "2026-12-19T09:25:31-04:00",
+  "actualizado_utc": "2026-12-19T17:44:15+00:00",
+  "actualizado_ve": "2026-12-19T13:44:15-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1104.8,
+    "referencia": 1104.03,
     "venta": {
-      "promedio": 1104.8,
-      "minimo": 1104.0,
-      "maximo": 1107.0,
+      "promedio": 1104.03,
+      "minimo": 1102.8,
+      "maximo": 1108.15,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1107.0,
-          "comerciante": "LeonBlanco11",
-          "min": "500000",
+          "precio": 1108.15,
+          "comerciante": "User-da7f9fc1",
+          "min": "800000",
+          "max": "1053000",
+          "disponible": "950.00"
+        },
+        {
+          "precio": 1103.2,
+          "comerciante": "LAZER1406",
+          "min": "900000",
           "max": "4000000",
-          "disponible": "2400.00"
+          "disponible": "3505.09"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "TOPlevelS",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "80000.00"
+          "precio": 1103.0,
+          "comerciante": "JJC18",
+          "min": "1000000",
+          "max": "3800000",
+          "disponible": "2093.51"
         },
         {
-          "precio": 1104.0,
-          "comerciante": "NLZG",
-          "min": "299000",
-          "max": "300000",
-          "disponible": "271.74"
+          "precio": 1103.0,
+          "comerciante": "蒙福的",
+          "min": "700000",
+          "max": "733000",
+          "disponible": "665.00"
         },
         {
-          "precio": 1104.0,
-          "comerciante": "NexusGlobalTradeP2P",
-          "min": "5000000",
-          "max": "9577000",
-          "disponible": "8674.81"
-        },
-        {
-          "precio": 1104.0,
-          "comerciante": "NewtScamander",
-          "min": "500000",
-          "max": "36000000",
-          "disponible": "3966.86"
+          "precio": 1102.8,
+          "comerciante": "Usersc029",
+          "min": "300000",
+          "max": "4000000",
+          "disponible": "5727.97"
         }
       ]
     },
     "compra": {
-      "promedio": 1104.6,
-      "minimo": 1103.0,
-      "maximo": 1106.0,
+      "promedio": 1103.2776,
+      "minimo": 1102.0,
+      "maximo": 1103.9,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1103.0,
-          "comerciante": "HORUS",
-          "min": "20000",
-          "max": "500000",
-          "disponible": "838.79"
-        },
-        {
-          "precio": 1104.0,
-          "comerciante": "Juancito1515",
-          "min": "60000",
-          "max": "61000",
-          "disponible": "100.76"
-        },
-        {
-          "precio": 1105.0,
-          "comerciante": "JoseMuji",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "16.37"
-        },
-        {
-          "precio": 1105.0,
-          "comerciante": "V1ctor_07",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.46"
-        },
-        {
-          "precio": 1106.0,
-          "comerciante": "criptopay2",
+          "precio": 1102.0,
+          "comerciante": "Krypto_CCS",
           "min": "1000",
-          "max": "157000",
-          "disponible": "8.34"
+          "max": "3000",
+          "disponible": "306.24"
+        },
+        {
+          "precio": 1103.489,
+          "comerciante": "JDCAPITAL-HOLDING",
+          "min": "300000",
+          "max": "7000000",
+          "disponible": "983.76"
+        },
+        {
+          "precio": 1103.499,
+          "comerciante": "YisusCambios",
+          "min": "4000000",
+          "max": "36400000",
+          "disponible": "22093.21"
+        },
+        {
+          "precio": 1103.5,
+          "comerciante": "LGD04",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "30727.13"
+        },
+        {
+          "precio": 1103.9,
+          "comerciante": "Diego",
+          "min": "4000000",
+          "max": "7000000",
+          "disponible": "5909.94"
         }
       ]
     }
   },
-  "brecha_pct": 16.61
+  "brecha_pct": 16.53
 }
