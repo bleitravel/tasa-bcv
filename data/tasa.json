@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-19T01:46:00+00:00",
-  "actualizado_ve": "2026-12-18T21:46:00-04:00",
+  "actualizado_utc": "2026-12-19T07:07:38+00:00",
+  "actualizado_ve": "2026-12-19T03:07:38-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1096.9088,
+    "referencia": 1098.848,
     "venta": {
-      "promedio": 1096.9088,
-      "minimo": 1096.001,
+      "promedio": 1098.848,
+      "minimo": 1098.0,
       "maximo": 1100.24,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,78 +25,78 @@
           "disponible": "8000.00"
         },
         {
-          "precio": 1096.2,
-          "comerciante": "TuCambioSeguro2000",
-          "min": "150000",
-          "max": "297000",
-          "disponible": "1948.80"
+          "precio": 1099.0,
+          "comerciante": "P2P-e4d11evu",
+          "min": "200000",
+          "max": "4000000",
+          "disponible": "477.48"
         },
         {
-          "precio": 1096.1,
-          "comerciante": "zoecambios_21",
-          "min": "1500000",
-          "max": "35000000",
-          "disponible": "12406.72"
+          "precio": 1099.0,
+          "comerciante": "Maro1310",
+          "min": "500000",
+          "max": "6805230",
+          "disponible": "3923.57"
         },
         {
-          "precio": 1096.003,
-          "comerciante": "JDVR_05",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "34000.00"
+          "precio": 1098.0,
+          "comerciante": "BenjaminAparcedo",
+          "min": "261000",
+          "max": "263000",
+          "disponible": "250.00"
         },
         {
-          "precio": 1096.001,
-          "comerciante": "JDAVID_Trader",
-          "min": "600000",
-          "max": "25000000",
-          "disponible": "15452.03"
+          "precio": 1098.0,
+          "comerciante": "InsazPro77",
+          "min": "120000",
+          "max": "4758581",
+          "disponible": "2624.71"
         }
       ]
     },
     "compra": {
-      "promedio": 1099.1918,
-      "minimo": 1099.0,
-      "maximo": 1099.499,
+      "promedio": 1103.1794,
+      "minimo": 1102.0,
+      "maximo": 1103.499,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1099.0,
-          "comerciante": "jmmorillo",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.85"
+          "precio": 1102.0,
+          "comerciante": "GlobalTrade_",
+          "min": "500000",
+          "max": "1000000",
+          "disponible": "1497.37"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "Freddie-Mercury",
-          "min": "117461",
-          "max": "117465",
-          "disponible": "109.72"
-        },
-        {
-          "precio": 1099.0,
-          "comerciante": "SamuraiYJR21",
-          "min": "9999",
-          "max": "10000",
-          "disponible": "99.80"
-        },
-        {
-          "precio": 1099.46,
-          "comerciante": "Nelsonal25",
-          "min": "110331",
-          "max": "110500",
-          "disponible": "102.79"
-        },
-        {
-          "precio": 1099.499,
-          "comerciante": "OLDCARTO",
+          "precio": 1103.449,
+          "comerciante": "Alondrita_Coin",
           "min": "5000000",
+          "max": "36450000",
+          "disponible": "12712.93"
+        },
+        {
+          "precio": 1103.45,
+          "comerciante": "不會不會他不會",
+          "min": "3000000",
           "max": "30000000",
-          "disponible": "8958.88"
+          "disponible": "18885.68"
+        },
+        {
+          "precio": 1103.499,
+          "comerciante": "ArepaConCafe",
+          "min": "37000000",
+          "max": "500000000",
+          "disponible": "70472.39"
+        },
+        {
+          "precio": 1103.499,
+          "comerciante": "Newton_TraderFast",
+          "min": "3000000",
+          "max": "25000000",
+          "disponible": "15972.19"
         }
       ]
     }
   },
-  "brecha_pct": 15.78
+  "brecha_pct": 15.99
 }
