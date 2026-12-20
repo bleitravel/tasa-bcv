@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-20T02:36:26+00:00",
-  "actualizado_ve": "2026-12-19T22:36:26-04:00",
+  "actualizado_utc": "2026-12-20T08:48:36+00:00",
+  "actualizado_ve": "2026-12-20T04:48:36-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1097.021,
+    "referencia": 1094.7576,
     "venta": {
-      "promedio": 1097.021,
-      "minimo": 1096.505,
-      "maximo": 1097.7,
+      "promedio": 1094.7576,
+      "minimo": 1094.0,
+      "maximo": 1095.8,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1097.7,
-          "comerciante": "SebasFnK",
-          "min": "350000",
-          "max": "750000",
-          "disponible": "789.62"
+          "precio": 1095.8,
+          "comerciante": "User-6d280",
+          "min": "50000",
+          "max": "900000",
+          "disponible": "55.18"
         },
         {
-          "precio": 1097.2,
-          "comerciante": "margaritaaa",
-          "min": "250000",
-          "max": "3840200",
-          "disponible": "554.62"
+          "precio": 1095.0,
+          "comerciante": "Ramsiv",
+          "min": "3900000",
+          "max": "4000000",
+          "disponible": "20000.00"
         },
         {
-          "precio": 1097.1,
-          "comerciante": "JDSA7",
-          "min": "250000",
-          "max": "298000",
-          "disponible": "317.00"
+          "precio": 1094.5,
+          "comerciante": "PuntoFastUSDT",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "9267.72"
         },
         {
-          "precio": 1096.6,
-          "comerciante": "YGSCAPITALSPA",
-          "min": "1000000",
-          "max": "4500000",
-          "disponible": "2447.21"
-        },
-        {
-          "precio": 1096.505,
-          "comerciante": "JB-INVESTMENTS",
+          "precio": 1094.488,
+          "comerciante": "aviador",
           "min": "400000",
-          "max": "2000000",
-          "disponible": "1110.71"
+          "max": "4000000",
+          "disponible": "1567.58"
+        },
+        {
+          "precio": 1094.0,
+          "comerciante": "Lenrique",
+          "min": "110000",
+          "max": "141900",
+          "disponible": "130.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1099.13,
-      "minimo": 1098.0,
-      "maximo": 1099.75,
+      "promedio": 1100.9598,
+      "minimo": 1100.0,
+      "maximo": 1101.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1098.0,
-          "comerciante": "Raygv",
+          "precio": 1100.0,
+          "comerciante": "User-881a0",
+          "min": "50000",
+          "max": "400000",
+          "disponible": "64.04"
+        },
+        {
+          "precio": 1100.5,
+          "comerciante": "b3nzema9",
           "min": "300",
           "max": "4000000",
-          "disponible": "3.99"
+          "disponible": "0.82"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "Money_Go_",
-          "min": "219000",
-          "max": "219500",
-          "disponible": "199.50"
+          "precio": 1101.399,
+          "comerciante": "ArepaConCafe",
+          "min": "37000000",
+          "max": "500000000",
+          "disponible": "127161.87"
         },
         {
-          "precio": 1099.4,
-          "comerciante": "Cambios-bajocero",
-          "min": "3000000",
-          "max": "36400000",
-          "disponible": "54061.37"
+          "precio": 1101.4,
+          "comerciante": "Holy_Spirit_",
+          "min": "36450000",
+          "max": "500000000",
+          "disponible": "74290.26"
         },
         {
-          "precio": 1099.5,
-          "comerciante": "胡须医生",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "64121.64"
-        },
-        {
-          "precio": 1099.75,
-          "comerciante": "Pikachuuu13",
-          "min": "1500000",
-          "max": "36450000",
-          "disponible": "6526.06"
+          "precio": 1101.5,
+          "comerciante": "Daikokuten-Finance",
+          "min": "36450000",
+          "max": "200000000",
+          "disponible": "162872.59"
         }
       ]
     }
   },
-  "brecha_pct": 15.79
+  "brecha_pct": 15.55
 }
