@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-20T14:55:49+00:00",
-  "actualizado_ve": "2026-12-20T10:55:49-04:00",
+  "actualizado_utc": "2026-12-20T18:57:31+00:00",
+  "actualizado_ve": "2026-12-20T14:57:31-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,56 +10,70 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1100.4,
+    "referencia": 1100.23,
     "venta": {
-      "promedio": 1100.4,
+      "promedio": 1100.23,
       "minimo": 1100.0,
-      "maximo": 1102.0,
+      "maximo": 1101.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1102.0,
-          "comerciante": "LeonBlanco11",
-          "min": "800000",
-          "max": "4000000",
-          "disponible": "6000.00"
+          "precio": 1101.0,
+          "comerciante": "Usuario042",
+          "min": "1500000",
+          "max": "15000000",
+          "disponible": "57933.76"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "Bussneschange",
-          "min": "840000",
-          "max": "848000",
-          "disponible": "800.00"
+          "precio": 1100.1,
+          "comerciante": "FAMCAST",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "6550.00"
+        },
+        {
+          "precio": 1100.05,
+          "comerciante": "Bernaaaaaaa",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "9109.96"
         },
         {
           "precio": 1100.0,
           "comerciante": "caldetrading",
           "min": "1000000",
           "max": "4000000",
-          "disponible": "20366.27"
+          "disponible": "3306.44"
         },
         {
           "precio": 1100.0,
-          "comerciante": "tradecryp11",
-          "min": "1000000",
+          "comerciante": "Crisoseas",
+          "min": "3010",
           "max": "4000000",
-          "disponible": "17990.97"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "Verysafef",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "545.52"
+          "disponible": "6.86"
         }
       ]
     },
     "compra": {
-      "promedio": 1101.2998,
-      "minimo": 1100.0,
-      "maximo": 1102.0,
+      "promedio": 1099.798,
+      "minimo": 1099.0,
+      "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
+        {
+          "precio": 1099.0,
+          "comerciante": "danyCambios",
+          "min": "800",
+          "max": "400000",
+          "disponible": "32.06"
+        },
+        {
+          "precio": 1099.99,
+          "comerciante": "kary_",
+          "min": "20000",
+          "max": "349736",
+          "disponible": "63.23"
+        },
         {
           "precio": 1100.0,
           "comerciante": "P2P-4376f1cd",
@@ -68,35 +82,21 @@
           "disponible": "6338.70"
         },
         {
-          "precio": 1100.5,
-          "comerciante": "b3nzema9",
+          "precio": 1100.0,
+          "comerciante": "Joseal1",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.82"
+          "disponible": "0.50"
         },
         {
-          "precio": 1101.999,
-          "comerciante": "GlobalBusinessmx",
-          "min": "31200",
-          "max": "31201",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1102.0,
-          "comerciante": "Josebat23",
-          "min": "4000000",
-          "max": "36450000",
-          "disponible": "16717.52"
-        },
-        {
-          "precio": 1102.0,
-          "comerciante": "tonnywu",
-          "min": "950000",
-          "max": "1500000",
-          "disponible": "1296.75"
+          "precio": 1100.0,
+          "comerciante": "Yorfred24",
+          "min": "300",
+          "max": "170000",
+          "disponible": "52.93"
         }
       ]
     }
   },
-  "brecha_pct": 16.15
+  "brecha_pct": 16.13
 }
