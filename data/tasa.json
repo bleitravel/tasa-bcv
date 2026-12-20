@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-19T23:37:15+00:00",
-  "actualizado_ve": "2026-12-19T19:37:15-04:00",
+  "actualizado_utc": "2026-12-20T02:36:26+00:00",
+  "actualizado_ve": "2026-12-19T22:36:26-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,90 +10,90 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1097.0002,
+    "referencia": 1097.021,
     "venta": {
-      "promedio": 1097.0002,
-      "minimo": 1096.5,
-      "maximo": 1098.0,
+      "promedio": 1097.021,
+      "minimo": 1096.505,
+      "maximo": 1097.7,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1098.0,
-          "comerciante": "Hanwul鸡",
-          "min": "100000",
-          "max": "639000",
-          "disponible": "119.06"
+          "precio": 1097.7,
+          "comerciante": "SebasFnK",
+          "min": "350000",
+          "max": "750000",
+          "disponible": "789.62"
         },
         {
-          "precio": 1097.0,
-          "comerciante": "YORDANO011",
-          "min": "1528000",
-          "max": "1529000",
-          "disponible": "1394.00"
+          "precio": 1097.2,
+          "comerciante": "margaritaaa",
+          "min": "250000",
+          "max": "3840200",
+          "disponible": "554.62"
         },
         {
-          "precio": 1097.0,
-          "comerciante": "inverck",
-          "min": "456000",
-          "max": "10000000",
-          "disponible": "415.93"
+          "precio": 1097.1,
+          "comerciante": "JDSA7",
+          "min": "250000",
+          "max": "298000",
+          "disponible": "317.00"
         },
         {
-          "precio": 1096.501,
-          "comerciante": "LadyCapitalP2P",
-          "min": "3000000",
-          "max": "9337250",
-          "disponible": "5730.06"
+          "precio": 1096.6,
+          "comerciante": "YGSCAPITALSPA",
+          "min": "1000000",
+          "max": "4500000",
+          "disponible": "2447.21"
         },
         {
-          "precio": 1096.5,
-          "comerciante": "pingpong baq",
-          "min": "900000",
-          "max": "1950000",
-          "disponible": "6000.00"
+          "precio": 1096.505,
+          "comerciante": "JB-INVESTMENTS",
+          "min": "400000",
+          "max": "2000000",
+          "disponible": "1110.71"
         }
       ]
     },
     "compra": {
-      "promedio": 1098.3546,
-      "minimo": 1097.48,
-      "maximo": 1099.0,
+      "promedio": 1099.13,
+      "minimo": 1098.0,
+      "maximo": 1099.75,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1097.48,
-          "comerciante": "sam21-nel21",
-          "min": "55000",
-          "max": "55001",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1098.393,
-          "comerciante": "NEEMESIS",
-          "min": "3000000",
-          "max": "30079568",
-          "disponible": "17829.01"
-        },
-        {
-          "precio": 1098.4,
-          "comerciante": "CHATGPTT",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "48847.21"
-        },
-        {
-          "precio": 1098.5,
-          "comerciante": "Lucky--Luciano",
-          "min": "6000000",
-          "max": "36450000",
-          "disponible": "38141.38"
+          "precio": 1098.0,
+          "comerciante": "Raygv",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "3.99"
         },
         {
           "precio": 1099.0,
-          "comerciante": "Vtp2p",
-          "min": "300",
-          "max": "478318",
-          "disponible": "7.40"
+          "comerciante": "Money_Go_",
+          "min": "219000",
+          "max": "219500",
+          "disponible": "199.50"
+        },
+        {
+          "precio": 1099.4,
+          "comerciante": "Cambios-bajocero",
+          "min": "3000000",
+          "max": "36400000",
+          "disponible": "54061.37"
+        },
+        {
+          "precio": 1099.5,
+          "comerciante": "胡须医生",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "64121.64"
+        },
+        {
+          "precio": 1099.75,
+          "comerciante": "Pikachuuu13",
+          "min": "1500000",
+          "max": "36450000",
+          "disponible": "6526.06"
         }
       ]
     }
