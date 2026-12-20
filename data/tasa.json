@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-20T18:57:31+00:00",
-  "actualizado_ve": "2026-12-20T14:57:31-04:00",
+  "actualizado_utc": "2026-12-20T22:03:26+00:00",
+  "actualizado_ve": "2026-12-20T18:03:26-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,70 +10,56 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1100.23,
+    "referencia": 1099.92,
     "venta": {
-      "promedio": 1100.23,
-      "minimo": 1100.0,
+      "promedio": 1099.92,
+      "minimo": 1099.1,
       "maximo": 1101.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
           "precio": 1101.0,
-          "comerciante": "Usuario042",
-          "min": "1500000",
-          "max": "15000000",
-          "disponible": "57933.76"
-        },
-        {
-          "precio": 1100.1,
-          "comerciante": "FAMCAST",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "6550.00"
-        },
-        {
-          "precio": 1100.05,
-          "comerciante": "Bernaaaaaaa",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "9109.96"
+          "comerciante": "dasainv",
+          "min": "300000",
+          "max": "390000",
+          "disponible": "355.00"
         },
         {
           "precio": 1100.0,
           "comerciante": "caldetrading",
           "min": "1000000",
           "max": "4000000",
-          "disponible": "3306.44"
+          "disponible": "22201.50"
         },
         {
           "precio": 1100.0,
-          "comerciante": "Crisoseas",
-          "min": "3010",
-          "max": "4000000",
-          "disponible": "6.86"
+          "comerciante": "douglaselv",
+          "min": "2205500",
+          "max": "2206000",
+          "disponible": "2005.00"
+        },
+        {
+          "precio": 1099.5,
+          "comerciante": "Bernaaaaaaa",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "13264.77"
+        },
+        {
+          "precio": 1099.1,
+          "comerciante": "caguy",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "35500.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1099.798,
-      "minimo": 1099.0,
-      "maximo": 1100.0,
+      "promedio": 1100.4,
+      "minimo": 1100.0,
+      "maximo": 1101.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1099.0,
-          "comerciante": "danyCambios",
-          "min": "800",
-          "max": "400000",
-          "disponible": "32.06"
-        },
-        {
-          "precio": 1099.99,
-          "comerciante": "kary_",
-          "min": "20000",
-          "max": "349736",
-          "disponible": "63.23"
-        },
         {
           "precio": 1100.0,
           "comerciante": "P2P-4376f1cd",
@@ -90,13 +76,27 @@
         },
         {
           "precio": 1100.0,
-          "comerciante": "Yorfred24",
+          "comerciante": "Grims-_-",
+          "min": "10000",
+          "max": "11000",
+          "disponible": "49.77"
+        },
+        {
+          "precio": 1101.0,
+          "comerciante": "Daniaarilo",
           "min": "300",
-          "max": "170000",
-          "disponible": "52.93"
+          "max": "4000000",
+          "disponible": "8.11"
+        },
+        {
+          "precio": 1101.0,
+          "comerciante": "Nazaxavi",
+          "min": "198900",
+          "max": "198901",
+          "disponible": "199.60"
         }
       ]
     }
   },
-  "brecha_pct": 16.13
+  "brecha_pct": 16.1
 }
