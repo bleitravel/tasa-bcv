@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-20T08:48:36+00:00",
-  "actualizado_ve": "2026-12-20T04:48:36-04:00",
+  "actualizado_utc": "2026-12-20T14:55:49+00:00",
+  "actualizado_ve": "2026-12-20T10:55:49-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,62 +10,62 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1094.7576,
+    "referencia": 1100.4,
     "venta": {
-      "promedio": 1094.7576,
-      "minimo": 1094.0,
-      "maximo": 1095.8,
+      "promedio": 1100.4,
+      "minimo": 1100.0,
+      "maximo": 1102.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1095.8,
-          "comerciante": "User-6d280",
-          "min": "50000",
-          "max": "900000",
-          "disponible": "55.18"
-        },
-        {
-          "precio": 1095.0,
-          "comerciante": "Ramsiv",
-          "min": "3900000",
+          "precio": 1102.0,
+          "comerciante": "LeonBlanco11",
+          "min": "800000",
           "max": "4000000",
-          "disponible": "20000.00"
+          "disponible": "6000.00"
         },
         {
-          "precio": 1094.5,
-          "comerciante": "PuntoFastUSDT",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "9267.72"
+          "precio": 1100.0,
+          "comerciante": "Bussneschange",
+          "min": "840000",
+          "max": "848000",
+          "disponible": "800.00"
         },
         {
-          "precio": 1094.488,
-          "comerciante": "aviador",
-          "min": "400000",
+          "precio": 1100.0,
+          "comerciante": "caldetrading",
+          "min": "1000000",
           "max": "4000000",
-          "disponible": "1567.58"
+          "disponible": "20366.27"
         },
         {
-          "precio": 1094.0,
-          "comerciante": "Lenrique",
-          "min": "110000",
-          "max": "141900",
-          "disponible": "130.00"
+          "precio": 1100.0,
+          "comerciante": "tradecryp11",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "17990.97"
+        },
+        {
+          "precio": 1100.0,
+          "comerciante": "Verysafef",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "545.52"
         }
       ]
     },
     "compra": {
-      "promedio": 1100.9598,
+      "promedio": 1101.2998,
       "minimo": 1100.0,
-      "maximo": 1101.5,
+      "maximo": 1102.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
           "precio": 1100.0,
-          "comerciante": "User-881a0",
-          "min": "50000",
-          "max": "400000",
-          "disponible": "64.04"
+          "comerciante": "P2P-4376f1cd",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "6338.70"
         },
         {
           "precio": 1100.5,
@@ -75,28 +75,28 @@
           "disponible": "0.82"
         },
         {
-          "precio": 1101.399,
-          "comerciante": "ArepaConCafe",
-          "min": "37000000",
-          "max": "500000000",
-          "disponible": "127161.87"
+          "precio": 1101.999,
+          "comerciante": "GlobalBusinessmx",
+          "min": "31200",
+          "max": "31201",
+          "disponible": "99.75"
         },
         {
-          "precio": 1101.4,
-          "comerciante": "Holy_Spirit_",
-          "min": "36450000",
-          "max": "500000000",
-          "disponible": "74290.26"
+          "precio": 1102.0,
+          "comerciante": "Josebat23",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "16717.52"
         },
         {
-          "precio": 1101.5,
-          "comerciante": "Daikokuten-Finance",
-          "min": "36450000",
-          "max": "200000000",
-          "disponible": "162872.59"
+          "precio": 1102.0,
+          "comerciante": "tonnywu",
+          "min": "950000",
+          "max": "1500000",
+          "disponible": "1296.75"
         }
       ]
     }
   },
-  "brecha_pct": 15.55
+  "brecha_pct": 16.15
 }
