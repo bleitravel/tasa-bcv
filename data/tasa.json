@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-21T17:00:52+00:00",
-  "actualizado_ve": "2026-12-21T13:00:52-04:00",
+  "actualizado_utc": "2026-12-21T23:41:55+00:00",
+  "actualizado_ve": "2026-12-21T19:41:55-04:00",
   "bcv": {
-    "usd": 947.4028,
-    "eur": 1011.44722928,
-    "fecha_valor": "2026-12-21T00:00:00-04:00"
+    "usd": 948.4638,
+    "eur": 1015.2071976,
+    "fecha_valor": "2026-12-22T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1083.971,
+    "referencia": 1091.296,
     "venta": {
-      "promedio": 1083.971,
-      "minimo": 1083.55,
-      "maximo": 1084.3,
+      "promedio": 1091.296,
+      "minimo": 1088.0,
+      "maximo": 1099.98,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1084.3,
-          "comerciante": "VL-TuMejorCambioFast",
-          "min": "2000000",
-          "max": "5000000",
-          "disponible": "4291.19"
+          "precio": 1099.98,
+          "comerciante": "CairoP2P",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "100.00"
         },
         {
-          "precio": 1084.005,
-          "comerciante": "BraianMay",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "40000.00"
+          "precio": 1091.0,
+          "comerciante": "User-2d7c49e3",
+          "min": "250000",
+          "max": "252000",
+          "disponible": "300.00"
         },
         {
-          "precio": 1084.0,
-          "comerciante": "RubenNYC",
-          "min": "15000000",
+          "precio": 1089.0,
+          "comerciante": "bigmitchum",
+          "min": "10000000",
           "max": "36000000",
-          "disponible": "16666.73"
+          "disponible": "47630.69"
         },
         {
-          "precio": 1084.0,
-          "comerciante": "Comercializadora_MAC",
-          "min": "4000000",
-          "max": "36450000",
-          "disponible": "10656.51"
+          "precio": 1088.5,
+          "comerciante": "pingpong baq",
+          "min": "900000",
+          "max": "1950000",
+          "disponible": "2620.59"
         },
         {
-          "precio": 1083.55,
-          "comerciante": "Dgca22",
-          "min": "1000001",
-          "max": "36450000",
-          "disponible": "16000.00"
+          "precio": 1088.0,
+          "comerciante": "david75-",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "3108.15"
         }
       ]
     },
     "compra": {
-      "promedio": 1083.7588,
-      "minimo": 1082.9,
-      "maximo": 1084.0,
+      "promedio": 1086.8498,
+      "minimo": 1080.8,
+      "maximo": 1089.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1082.9,
-          "comerciante": "Xyde15",
-          "min": "108000",
-          "max": "108001",
-          "disponible": "99.75"
+          "precio": 1080.8,
+          "comerciante": "Juancho_cripto",
+          "min": "3000",
+          "max": "5000",
+          "disponible": "65.12"
         },
         {
-          "precio": 1083.9,
-          "comerciante": "joffrannys gold 2017",
-          "min": "300",
-          "max": "202220",
-          "disponible": "12.80"
+          "precio": 1086.45,
+          "comerciante": "Ericb",
+          "min": "300000",
+          "max": "4000000",
+          "disponible": "463.62"
         },
         {
-          "precio": 1083.995,
-          "comerciante": "CambiosAPS",
-          "min": "130000",
-          "max": "131000",
-          "disponible": "140.00"
+          "precio": 1088.999,
+          "comerciante": "Armonymx",
+          "min": "158399",
+          "max": "158400",
+          "disponible": "145.63"
         },
         {
-          "precio": 1083.999,
-          "comerciante": "ambarleon",
-          "min": "5000",
-          "max": "132293",
-          "disponible": "6.16"
+          "precio": 1089.0,
+          "comerciante": "el_ poller-obispo",
+          "min": "305000",
+          "max": "308000",
+          "disponible": "283.67"
         },
         {
-          "precio": 1084.0,
-          "comerciante": "__MasielCripto__",
-          "min": "10000",
-          "max": "400000",
-          "disponible": "71.97"
+          "precio": 1089.0,
+          "comerciante": "User-03371",
+          "min": "400000",
+          "max": "4000000",
+          "disponible": "698.25"
         }
       ]
     }
   },
-  "brecha_pct": 14.42
+  "brecha_pct": 15.06
 }
