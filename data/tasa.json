@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-21T01:23:32+00:00",
-  "actualizado_ve": "2026-12-20T21:23:32-04:00",
+  "actualizado_utc": "2026-12-21T07:27:10+00:00",
+  "actualizado_ve": "2026-12-21T03:27:10-04:00",
   "bcv": {
     "usd": 947.4028,
     "eur": 1011.44722928,
@@ -10,27 +10,13 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1099.005,
+    "referencia": 1096.062,
     "venta": {
-      "promedio": 1099.005,
-      "minimo": 1098.015,
-      "maximo": 1100.0,
+      "promedio": 1096.062,
+      "minimo": 1095.0,
+      "maximo": 1098.51,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1100.0,
-          "comerciante": "douglaselv",
-          "min": "2205500",
-          "max": "2206000",
-          "disponible": "2005.00"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "jbilud1092",
-          "min": "5000",
-          "max": "4000000",
-          "disponible": "370.97"
-        },
         {
           "precio": 1098.51,
           "comerciante": "MARACAIBOBTC",
@@ -39,64 +25,78 @@
           "disponible": "2617.74"
         },
         {
-          "precio": 1098.5,
-          "comerciante": "tranfiero-inmediato",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "470.05"
+          "precio": 1096.0,
+          "comerciante": "JJRS_GAGD",
+          "min": "756000",
+          "max": "756700",
+          "disponible": "700.00"
         },
         {
-          "precio": 1098.015,
-          "comerciante": "_Vortex12_",
-          "min": "3000000",
-          "max": "36000000",
-          "disponible": "26348.03"
+          "precio": 1095.8,
+          "comerciante": "Moqueen_Farfan",
+          "min": "300",
+          "max": "3000000",
+          "disponible": "0.29"
+        },
+        {
+          "precio": 1095.0,
+          "comerciante": "Ramsiv",
+          "min": "3900000",
+          "max": "4000000",
+          "disponible": "20000.00"
+        },
+        {
+          "precio": 1095.0,
+          "comerciante": "RemesasDani",
+          "min": "190000",
+          "max": "200000",
+          "disponible": "182.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1099.8994,
-      "minimo": 1099.5,
-      "maximo": 1100.0,
+      "promedio": 1101.0398,
+      "minimo": 1100.0,
+      "maximo": 1101.7,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1099.5,
-          "comerciante": "Gsh26",
-          "min": "10000",
-          "max": "21000",
-          "disponible": "80.60"
-        },
-        {
-          "precio": 1099.997,
-          "comerciante": "JDVR_05",
-          "min": "7000000",
-          "max": "36450000",
-          "disponible": "19893.28"
-        },
-        {
           "precio": 1100.0,
+          "comerciante": "Cambios_Murp",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "4624.70"
+        },
+        {
+          "precio": 1100.5,
           "comerciante": "los100cien",
           "min": "10000000",
           "max": "36450000",
-          "disponible": "13799.12"
+          "disponible": "10607.50"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "Susann Columbo h3Ge",
-          "min": "150000",
-          "max": "800000",
-          "disponible": "149.62"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "BLACK_PHANTER_CRYPTO",
-          "min": "2500000",
+          "precio": 1101.3,
+          "comerciante": "THEBOSSTRADER",
+          "min": "3000000",
           "max": "36450000",
-          "disponible": "6991.26"
+          "disponible": "3117.13"
+        },
+        {
+          "precio": 1101.699,
+          "comerciante": "Wis3Trading",
+          "min": "1000001",
+          "max": "5000000",
+          "disponible": "3761.80"
+        },
+        {
+          "precio": 1101.7,
+          "comerciante": "Servicios-Criptos-27",
+          "min": "1500000",
+          "max": "36450000",
+          "disponible": "4823.65"
         }
       ]
     }
   },
-  "brecha_pct": 16.0
+  "brecha_pct": 15.69
 }
