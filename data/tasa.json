@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-22T04:37:38+00:00",
-  "actualizado_ve": "2026-12-22T00:37:38-04:00",
+  "actualizado_utc": "2026-12-22T12:14:16+00:00",
+  "actualizado_ve": "2026-12-22T08:14:16-04:00",
   "bcv": {
     "usd": 948.4638,
     "eur": 1015.2071976,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1081.56,
+    "referencia": 1079.4204,
     "venta": {
-      "promedio": 1081.56,
-      "minimo": 1080.25,
-      "maximo": 1085.0,
+      "promedio": 1079.4204,
+      "minimo": 1078.501,
+      "maximo": 1081.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1085.0,
-          "comerciante": "CambiosFM1",
-          "min": "530000",
-          "max": "544000",
-          "disponible": "500.00"
+          "precio": 1081.5,
+          "comerciante": "IliaTopuria",
+          "min": "4000000",
+          "max": "27500000",
+          "disponible": "46250.06"
         },
         {
-          "precio": 1081.05,
-          "comerciante": "Anyelo",
-          "min": "250000",
-          "max": "250100",
-          "disponible": "250.00"
-        },
-        {
-          "precio": 1081.0,
-          "comerciante": "Coin_usdt",
-          "min": "800000",
+          "precio": 1079.5,
+          "comerciante": "彡ReinaPepiadaCoin彡",
+          "min": "4000000",
           "max": "36450000",
-          "disponible": "777.87"
+          "disponible": "6393.34"
         },
         {
-          "precio": 1080.5,
-          "comerciante": "Pablorei",
-          "min": "250000",
-          "max": "4000000",
-          "disponible": "342.45"
-        },
-        {
-          "precio": 1080.25,
-          "comerciante": "BuenavibraTrader79",
-          "min": "200000",
+          "precio": 1079.0,
+          "comerciante": "NexusPremiun",
+          "min": "2000000",
           "max": "36000000",
-          "disponible": "4737.42"
+          "disponible": "18600.56"
+        },
+        {
+          "precio": 1078.601,
+          "comerciante": "ENVIO-COMPROBANTE",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "21070.23"
+        },
+        {
+          "precio": 1078.501,
+          "comerciante": "-MEDUSA-",
+          "min": "600000",
+          "max": "36450000",
+          "disponible": "28856.87"
         }
       ]
     },
     "compra": {
-      "promedio": 1080.2076,
-      "minimo": 1077.84,
-      "maximo": 1082.0,
+      "promedio": 1078.7798,
+      "minimo": 1075.0,
+      "maximo": 1080.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1077.84,
-          "comerciante": "Doctora_Pena",
-          "min": "200000",
-          "max": "206000",
-          "disponible": "199.60"
+          "precio": 1075.0,
+          "comerciante": "ElMuSa30",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "5988.02"
         },
         {
-          "precio": 1079.0,
-          "comerciante": "User-1487c",
-          "min": "90000",
-          "max": "92000",
-          "disponible": "99.75"
+          "precio": 1079.499,
+          "comerciante": "NewtScamander",
+          "min": "5000000",
+          "max": "36000000",
+          "disponible": "15518.74"
         },
         {
-          "precio": 1080.199,
-          "comerciante": "enviosglobal1",
-          "min": "250000",
-          "max": "260000",
-          "disponible": "258.06"
+          "precio": 1079.5,
+          "comerciante": "Gtrading18",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "15093.33"
         },
         {
-          "precio": 1081.999,
-          "comerciante": "User-01064",
-          "min": "1079000",
-          "max": "1081999",
-          "disponible": "997.50"
+          "precio": 1079.9,
+          "comerciante": "Elnegrop2p",
+          "min": "7000000",
+          "max": "36450000",
+          "disponible": "22709.82"
         },
         {
-          "precio": 1082.0,
-          "comerciante": "DARA05p2p",
-          "min": "400000",
-          "max": "4000000",
-          "disponible": "402.05"
+          "precio": 1080.0,
+          "comerciante": "Lord23_P2P",
+          "min": "10000",
+          "max": "200000",
+          "disponible": "32.96"
         }
       ]
     }
   },
-  "brecha_pct": 14.03
+  "brecha_pct": 13.81
 }
