@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-22T19:29:31+00:00",
-  "actualizado_ve": "2026-12-22T15:29:31-04:00",
+  "actualizado_utc": "2026-12-22T23:54:59+00:00",
+  "actualizado_ve": "2026-12-22T19:54:59-04:00",
   "bcv": {
-    "usd": 948.4638,
-    "eur": 1015.2071976,
-    "fecha_valor": "2026-12-22T00:00:00-04:00"
+    "usd": 948.9664,
+    "eur": 1015.76414489,
+    "fecha_valor": "2026-12-23T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1090.571,
+    "referencia": 1088.601,
     "venta": {
-      "promedio": 1090.571,
-      "minimo": 1089.8,
-      "maximo": 1093.0,
+      "promedio": 1088.601,
+      "minimo": 1088.0,
+      "maximo": 1090.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1093.0,
-          "comerciante": "Aliimad23",
-          "min": "10000000",
-          "max": "30000000",
-          "disponible": "80000.00"
+          "precio": 1090.0,
+          "comerciante": "AriagnaAleman",
+          "min": "300000",
+          "max": "4000000",
+          "disponible": "400.00"
         },
         {
-          "precio": 1090.05,
-          "comerciante": "Ederi30",
-          "min": "5000000",
-          "max": "36000000",
-          "disponible": "12452.27"
+          "precio": 1089.0,
+          "comerciante": "REDMIYA35",
+          "min": "650000",
+          "max": "4000000",
+          "disponible": "8329.25"
         },
         {
-          "precio": 1090.005,
+          "precio": 1088.005,
           "comerciante": "Trust-Broker",
           "min": "5000000",
           "max": "36450000",
-          "disponible": "20448.49"
+          "disponible": "50000.00"
         },
         {
-          "precio": 1090.0,
-          "comerciante": "_Vortex12_",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "12943.12"
+          "precio": 1088.0,
+          "comerciante": "Brileo",
+          "min": "600000",
+          "max": "600500",
+          "disponible": "553.00"
         },
         {
-          "precio": 1089.8,
-          "comerciante": "彡ReinaPepiadaCoin彡",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "25200.12"
+          "precio": 1088.0,
+          "comerciante": "Simbaybluy",
+          "min": "3500000",
+          "max": "4000000",
+          "disponible": "6000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1087.2,
-      "minimo": 1085.0,
-      "maximo": 1088.0,
+      "promedio": 1086.9594,
+      "minimo": 1086.0,
+      "maximo": 1087.797,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1085.0,
-          "comerciante": "User-db2bb",
-          "min": "56000",
-          "max": "57000",
-          "disponible": "99.75"
+          "precio": 1086.0,
+          "comerciante": "Alivergara7",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "3990.02"
         },
         {
           "precio": 1087.0,
-          "comerciante": "Alvaromoto12",
-          "min": "300",
-          "max": "110000",
-          "disponible": "0.60"
+          "comerciante": "CambiosG7",
+          "min": "2800000",
+          "max": "4000000",
+          "disponible": "2674.06"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "LeivyCastillo",
-          "min": "300",
-          "max": "191955",
-          "disponible": "0.67"
+          "precio": 1087.0,
+          "comerciante": "AdrianaCucchi",
+          "min": "3000000",
+          "max": "3000001",
+          "disponible": "5985.03"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "ElMuSa30",
-          "min": "5000000",
+          "precio": 1087.0,
+          "comerciante": "LALunaCripto",
+          "min": "10000000",
           "max": "36450000",
-          "disponible": "11617.55"
+          "disponible": "17508.48"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "蒙神祝福者",
-          "min": "4000000",
+          "precio": 1087.797,
+          "comerciante": "JDVR_05",
+          "min": "6000000",
           "max": "36450000",
-          "disponible": "64786.98"
+          "disponible": "40000.00"
         }
       ]
     }
   },
-  "brecha_pct": 14.98
+  "brecha_pct": 14.71
 }
