@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-23T18:00:01+00:00",
-  "actualizado_ve": "2026-12-23T14:00:01-04:00",
+  "actualizado_utc": "2026-12-23T22:38:09+00:00",
+  "actualizado_ve": "2026-12-23T18:38:09-04:00",
   "bcv": {
-    "usd": 948.9664,
-    "eur": 1015.76414489,
-    "fecha_valor": "2026-12-23T00:00:00-04:00"
+    "usd": 949.2226,
+    "eur": 1012.83000642,
+    "fecha_valor": "2026-12-28T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1085.4,
+    "referencia": 1093.0,
     "venta": {
-      "promedio": 1085.4,
-      "minimo": 1085.0,
-      "maximo": 1086.0,
+      "promedio": 1093.0,
+      "minimo": 1091.0,
+      "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1086.0,
-          "comerciante": "User-9c642",
-          "min": "302000",
-          "max": "303000",
-          "disponible": "279.00"
-        },
-        {
-          "precio": 1085.5,
-          "comerciante": "BlackVaultt",
-          "min": "500000",
+          "precio": 1100.0,
+          "comerciante": "HALCONCITO",
+          "min": "1000",
           "max": "4000000",
-          "disponible": "1449.16"
+          "disponible": "100.00"
         },
         {
-          "precio": 1085.5,
+          "precio": 1091.5,
           "comerciante": "_Vortex12_",
-          "min": "5000000",
+          "min": "3000000",
           "max": "36450000",
-          "disponible": "62116.23"
+          "disponible": "50478.58"
         },
         {
-          "precio": 1085.0,
-          "comerciante": "-JPMorgan-",
-          "min": "5000000",
-          "max": "36000000",
-          "disponible": "20000.00"
+          "precio": 1091.5,
+          "comerciante": "OLDesk",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "5609.73"
         },
         {
-          "precio": 1085.0,
-          "comerciante": "maisondorada",
+          "precio": 1091.0,
+          "comerciante": "TheOchoa",
           "min": "1000000",
-          "max": "2000000",
-          "disponible": "3650.00"
+          "max": "36450000",
+          "disponible": "60486.12"
+        },
+        {
+          "precio": 1091.0,
+          "comerciante": "Valentinooo2026",
+          "min": "50000",
+          "max": "4000000",
+          "disponible": "68.16"
         }
       ]
     },
     "compra": {
-      "promedio": 1081.8938,
-      "minimo": 1073.54,
-      "maximo": 1084.889,
+      "promedio": 1085.316,
+      "minimo": 1075.0,
+      "maximo": 1088.58,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1073.54,
+          "precio": 1075.0,
           "comerciante": "P2P-ElMejorCambio",
           "min": "300",
           "max": "301",
           "disponible": "99.75"
         },
         {
-          "precio": 1082.24,
-          "comerciante": "inversionLm",
-          "min": "10000",
-          "max": "433000",
-          "disponible": "399.00"
+          "precio": 1087.0,
+          "comerciante": "Dianavzla",
+          "min": "3000",
+          "max": "20000",
+          "disponible": "162.89"
         },
         {
-          "precio": 1084.3,
-          "comerciante": "Vaneandreina7",
-          "min": "698000",
-          "max": "700000",
-          "disponible": "750.94"
+          "precio": 1088.0,
+          "comerciante": "carlosmot1",
+          "min": "300",
+          "max": "1250000",
+          "disponible": "1.18"
         },
         {
-          "precio": 1084.5,
-          "comerciante": "Carlos Haynes ",
-          "min": "3900000",
-          "max": "3905000",
-          "disponible": "3597.00"
+          "precio": 1088.0,
+          "comerciante": "AryelisC",
+          "min": "159818",
+          "max": "159818",
+          "disponible": "146.89"
         },
         {
-          "precio": 1084.889,
-          "comerciante": "Sophia",
-          "min": "20000",
-          "max": "70000",
-          "disponible": "99.75"
+          "precio": 1088.58,
+          "comerciante": "MrFrogs",
+          "min": "200000",
+          "max": "3000000",
+          "disponible": "1002.99"
         }
       ]
     }
   },
-  "brecha_pct": 14.38
+  "brecha_pct": 15.15
 }
