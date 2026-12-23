@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-23T11:00:24+00:00",
-  "actualizado_ve": "2026-12-23T07:00:24-04:00",
+  "actualizado_utc": "2026-12-23T18:00:01+00:00",
+  "actualizado_ve": "2026-12-23T14:00:01-04:00",
   "bcv": {
     "usd": 948.9664,
     "eur": 1015.76414489,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1082.74,
+    "referencia": 1085.4,
     "venta": {
-      "promedio": 1082.74,
-      "minimo": 1082.0,
-      "maximo": 1085.0,
+      "promedio": 1085.4,
+      "minimo": 1085.0,
+      "maximo": 1086.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1085.0,
-          "comerciante": "INVSP",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "5000.00"
+          "precio": 1086.0,
+          "comerciante": "User-9c642",
+          "min": "302000",
+          "max": "303000",
+          "disponible": "279.00"
         },
         {
-          "precio": 1082.3,
-          "comerciante": "DOCTOR_CAMBIO",
-          "min": "2000000",
+          "precio": 1085.5,
+          "comerciante": "BlackVaultt",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "1449.16"
+        },
+        {
+          "precio": 1085.5,
+          "comerciante": "_Vortex12_",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "11007.21"
+          "disponible": "62116.23"
         },
         {
-          "precio": 1082.2,
-          "comerciante": "Tortasuiza",
+          "precio": 1085.0,
+          "comerciante": "-JPMorgan-",
+          "min": "5000000",
+          "max": "36000000",
+          "disponible": "20000.00"
+        },
+        {
+          "precio": 1085.0,
+          "comerciante": "maisondorada",
           "min": "1000000",
-          "max": "30000000",
-          "disponible": "24427.27"
-        },
-        {
-          "precio": 1082.2,
-          "comerciante": "Lfr10",
-          "min": "200000",
-          "max": "4000000",
-          "disponible": "3033.17"
-        },
-        {
-          "precio": 1082.0,
-          "comerciante": "Eltoyo12",
-          "min": "160000",
-          "max": "432000",
-          "disponible": "152.65"
+          "max": "2000000",
+          "disponible": "3650.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1084.3196,
-      "minimo": 1083.9,
-      "maximo": 1084.799,
+      "promedio": 1081.8938,
+      "minimo": 1073.54,
+      "maximo": 1084.889,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1083.9,
-          "comerciante": "zoecambios_21",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "44716.65"
+          "precio": 1073.54,
+          "comerciante": "P2P-ElMejorCambio",
+          "min": "300",
+          "max": "301",
+          "disponible": "99.75"
         },
         {
-          "precio": 1084.0,
-          "comerciante": "WorldTradeinCripto",
-          "min": "8000000",
-          "max": "34000000",
-          "disponible": "25000.00"
+          "precio": 1082.24,
+          "comerciante": "inversionLm",
+          "min": "10000",
+          "max": "433000",
+          "disponible": "399.00"
         },
         {
-          "precio": 1084.399,
-          "comerciante": "Low1z",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "7151.99"
+          "precio": 1084.3,
+          "comerciante": "Vaneandreina7",
+          "min": "698000",
+          "max": "700000",
+          "disponible": "750.94"
         },
         {
           "precio": 1084.5,
-          "comerciante": "moiro22",
-          "min": "5000",
-          "max": "220000",
-          "disponible": "7.10"
+          "comerciante": "Carlos Haynes ",
+          "min": "3900000",
+          "max": "3905000",
+          "disponible": "3597.00"
         },
         {
-          "precio": 1084.799,
-          "comerciante": "Jcrypto95",
-          "min": "1000000",
-          "max": "7990033",
-          "disponible": "5134.82"
+          "precio": 1084.889,
+          "comerciante": "Sophia",
+          "min": "20000",
+          "max": "70000",
+          "disponible": "99.75"
         }
       ]
     }
   },
-  "brecha_pct": 14.1
+  "brecha_pct": 14.38
 }
