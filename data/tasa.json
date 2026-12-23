@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-22T23:54:59+00:00",
-  "actualizado_ve": "2026-12-22T19:54:59-04:00",
+  "actualizado_utc": "2026-12-23T03:49:53+00:00",
+  "actualizado_ve": "2026-12-22T23:49:53-04:00",
   "bcv": {
     "usd": 948.9664,
     "eur": 1015.76414489,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1088.601,
+    "referencia": 1085.04,
     "venta": {
-      "promedio": 1088.601,
-      "minimo": 1088.0,
-      "maximo": 1090.0,
-      "anuncios_usados": 5,
-      "anuncios": [
-        {
-          "precio": 1090.0,
-          "comerciante": "AriagnaAleman",
-          "min": "300000",
-          "max": "4000000",
-          "disponible": "400.00"
-        },
-        {
-          "precio": 1089.0,
-          "comerciante": "REDMIYA35",
-          "min": "650000",
-          "max": "4000000",
-          "disponible": "8329.25"
-        },
-        {
-          "precio": 1088.005,
-          "comerciante": "Trust-Broker",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "50000.00"
-        },
-        {
-          "precio": 1088.0,
-          "comerciante": "Brileo",
-          "min": "600000",
-          "max": "600500",
-          "disponible": "553.00"
-        },
-        {
-          "precio": 1088.0,
-          "comerciante": "Simbaybluy",
-          "min": "3500000",
-          "max": "4000000",
-          "disponible": "6000.00"
-        }
-      ]
-    },
-    "compra": {
-      "promedio": 1086.9594,
-      "minimo": 1086.0,
-      "maximo": 1087.797,
+      "promedio": 1085.04,
+      "minimo": 1084.0,
+      "maximo": 1086.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
           "precio": 1086.0,
-          "comerciante": "Alivergara7",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "3990.02"
+          "comerciante": "User-9c642",
+          "min": "159000",
+          "max": "160000",
+          "disponible": "148.00"
         },
         {
-          "precio": 1087.0,
-          "comerciante": "CambiosG7",
-          "min": "2800000",
-          "max": "4000000",
-          "disponible": "2674.06"
+          "precio": 1085.2,
+          "comerciante": "ElMuSa30",
+          "min": "500000",
+          "max": "12077400",
+          "disponible": "8787.99"
         },
         {
-          "precio": 1087.0,
+          "precio": 1085.0,
+          "comerciante": "Edu2015",
+          "min": "1085000",
+          "max": "1086000",
+          "disponible": "1000.00"
+        },
+        {
+          "precio": 1085.0,
+          "comerciante": "Hrp_Company",
+          "min": "70000",
+          "max": "120000",
+          "disponible": "5210.96"
+        },
+        {
+          "precio": 1084.0,
+          "comerciante": "TheOchoa",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "12819.19"
+        }
+      ]
+    },
+    "compra": {
+      "promedio": 1084.8862,
+      "minimo": 1084.0,
+      "maximo": 1085.4,
+      "anuncios_usados": 5,
+      "anuncios": [
+        {
+          "precio": 1084.0,
           "comerciante": "AdrianaCucchi",
           "min": "3000000",
           "max": "3000001",
-          "disponible": "5985.03"
+          "disponible": "4566.77"
         },
         {
-          "precio": 1087.0,
-          "comerciante": "LALunaCripto",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "17508.48"
+          "precio": 1085.0,
+          "comerciante": "Fast_54",
+          "min": "4000000",
+          "max": "36000000",
+          "disponible": "16730.18"
         },
         {
-          "precio": 1087.797,
-          "comerciante": "JDVR_05",
-          "min": "6000000",
+          "precio": 1085.0,
+          "comerciante": "etanav",
+          "min": "100000",
+          "max": "305000",
+          "disponible": "279.90"
+        },
+        {
+          "precio": 1085.031,
+          "comerciante": "Cesar_Salazar1",
+          "min": "108500",
+          "max": "400000",
+          "disponible": "292.26"
+        },
+        {
+          "precio": 1085.4,
+          "comerciante": "Gtrading18",
+          "min": "2000000",
           "max": "36450000",
-          "disponible": "40000.00"
+          "disponible": "4832.67"
         }
       ]
     }
   },
-  "brecha_pct": 14.71
+  "brecha_pct": 14.34
 }
