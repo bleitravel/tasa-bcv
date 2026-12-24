@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-24T16:54:05+00:00",
-  "actualizado_ve": "2026-12-24T12:54:05-04:00",
+  "actualizado_utc": "2026-12-24T21:42:48+00:00",
+  "actualizado_ve": "2026-12-24T17:42:48-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,76 +10,62 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1105.0,
+    "referencia": 1103.18,
     "venta": {
-      "promedio": 1105.0,
-      "minimo": 1104.5,
-      "maximo": 1105.5,
+      "promedio": 1103.18,
+      "minimo": 1103.0,
+      "maximo": 1103.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1105.5,
-          "comerciante": "VEYCOP茶",
-          "min": "4000000",
-          "max": "36000000",
-          "disponible": "45503.10"
+          "precio": 1103.5,
+          "comerciante": "six6seven7",
+          "min": "1000000",
+          "max": "5925000",
+          "disponible": "6600.00"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "_Vortex12_",
+          "precio": 1103.2,
+          "comerciante": "-Tyrion-Lannister-",
           "min": "3000000",
           "max": "36450000",
-          "disponible": "28931.91"
+          "disponible": "27752.64"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "IliaTopuria",
+          "precio": 1103.2,
+          "comerciante": "Aliimad23",
+          "min": "6000000",
+          "max": "13100000",
+          "disponible": "12085.00"
+        },
+        {
+          "precio": 1103.0,
+          "comerciante": "friday18",
+          "min": "1000000",
+          "max": "20016000",
+          "disponible": "957.55"
+        },
+        {
+          "precio": 1103.0,
+          "comerciante": "MentalStagnums",
           "min": "2000000",
-          "max": "27500000",
-          "disponible": "9117.12"
-        },
-        {
-          "precio": 1105.0,
-          "comerciante": "LopezInvestment",
-          "min": "11700",
-          "max": "11701",
-          "disponible": "100.00"
-        },
-        {
-          "precio": 1104.5,
-          "comerciante": "Kembatrader",
-          "min": "3000000",
-          "max": "10000000",
-          "disponible": "5553.93"
+          "max": "36450000",
+          "disponible": "37843.38"
         }
       ]
     },
     "compra": {
-      "promedio": 1058.2242,
-      "minimo": 945.28,
+      "promedio": 1094.0,
+      "minimo": 1070.0,
       "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 945.28,
-          "comerciante": "Kfezero-Enterprise",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "99.75"
-        },
         {
           "precio": 1070.0,
           "comerciante": "P2P-ElMejorCambio",
           "min": "300",
           "max": "301",
           "disponible": "99.75"
-        },
-        {
-          "precio": 1075.841,
-          "comerciante": "Rosaelen12",
-          "min": "300",
-          "max": "195400",
-          "disponible": "181.25"
         },
         {
           "precio": 1100.0,
@@ -90,13 +76,27 @@
         },
         {
           "precio": 1100.0,
-          "comerciante": "Raygv",
+          "comerciante": "Juancbravo",
+          "min": "1000",
+          "max": "238832",
+          "disponible": "1.58"
+        },
+        {
+          "precio": 1100.0,
+          "comerciante": "ElMuSa30",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "13072.09"
+        },
+        {
+          "precio": 1100.0,
+          "comerciante": "marenga",
           "min": "300",
-          "max": "4000000",
-          "disponible": "0.35"
+          "max": "110000",
+          "disponible": "0.66"
         }
       ]
     }
   },
-  "brecha_pct": 16.41
+  "brecha_pct": 16.22
 }
