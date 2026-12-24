@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-24T09:43:29+00:00",
-  "actualizado_ve": "2026-12-24T05:43:29-04:00",
+  "actualizado_utc": "2026-12-24T16:54:05+00:00",
+  "actualizado_ve": "2026-12-24T12:54:05-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1102.942,
+    "referencia": 1105.0,
     "venta": {
-      "promedio": 1102.942,
-      "minimo": 1101.0,
-      "maximo": 1105.01,
+      "promedio": 1105.0,
+      "minimo": 1104.5,
+      "maximo": 1105.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1105.01,
-          "comerciante": "camiorapido",
+          "precio": 1105.5,
+          "comerciante": "VEYCOP茶",
+          "min": "4000000",
+          "max": "36000000",
+          "disponible": "45503.10"
+        },
+        {
+          "precio": 1105.0,
+          "comerciante": "_Vortex12_",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "28931.91"
+        },
+        {
+          "precio": 1105.0,
+          "comerciante": "IliaTopuria",
           "min": "2000000",
-          "max": "4000000",
-          "disponible": "9730.00"
+          "max": "27500000",
+          "disponible": "9117.12"
         },
         {
-          "precio": 1103.2,
-          "comerciante": "hc-investings",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "6700.00"
+          "precio": 1105.0,
+          "comerciante": "LopezInvestment",
+          "min": "11700",
+          "max": "11701",
+          "disponible": "100.00"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "Secure_Payment",
-          "min": "400000",
-          "max": "3000000",
-          "disponible": "6440.06"
-        },
-        {
-          "precio": 1102.5,
-          "comerciante": "P2P-ed80e713",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.93"
-        },
-        {
-          "precio": 1101.0,
-          "comerciante": "RM-CAMBIOS",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "40000.00"
+          "precio": 1104.5,
+          "comerciante": "Kembatrader",
+          "min": "3000000",
+          "max": "10000000",
+          "disponible": "5553.93"
         }
       ]
     },
     "compra": {
-      "promedio": 1061.144,
+      "promedio": 1058.2242,
       "minimo": 945.28,
-      "maximo": 1105.75,
+      "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1075.0,
+          "precio": 1070.0,
           "comerciante": "P2P-ElMejorCambio",
           "min": "300",
           "max": "301",
           "disponible": "99.75"
         },
         {
-          "precio": 1075.69,
+          "precio": 1075.841,
           "comerciante": "Rosaelen12",
           "min": "300",
           "max": "195400",
           "disponible": "181.25"
         },
         {
-          "precio": 1104.0,
-          "comerciante": "JoseMuji",
-          "min": "300",
+          "precio": 1100.0,
+          "comerciante": "AsherBoy7",
+          "min": "100000",
           "max": "4000000",
-          "disponible": "0.40"
+          "disponible": "100.74"
         },
         {
-          "precio": 1105.75,
-          "comerciante": "尺-ROMA",
-          "min": "8000000",
-          "max": "36450000",
-          "disponible": "76347.72"
+          "precio": 1100.0,
+          "comerciante": "Raygv",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.35"
         }
       ]
     }
   },
-  "brecha_pct": 16.19
+  "brecha_pct": 16.41
 }
