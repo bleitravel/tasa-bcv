@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-23T22:38:09+00:00",
-  "actualizado_ve": "2026-12-23T18:38:09-04:00",
+  "actualizado_utc": "2026-12-24T02:57:18+00:00",
+  "actualizado_ve": "2026-12-23T22:57:18-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1093.0,
+    "referencia": 1105.694,
     "venta": {
-      "promedio": 1093.0,
-      "minimo": 1091.0,
-      "maximo": 1100.0,
+      "promedio": 1105.694,
+      "minimo": 1105.01,
+      "maximo": 1106.96,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1100.0,
-          "comerciante": "HALCONCITO",
-          "min": "1000",
+          "precio": 1106.96,
+          "comerciante": "GalaxyRose",
+          "min": "11100",
+          "max": "11200",
+          "disponible": "198.66"
+        },
+        {
+          "precio": 1105.5,
+          "comerciante": "FERLUF-TRADER",
+          "min": "300000",
+          "max": "36450000",
+          "disponible": "23265.38"
+        },
+        {
+          "precio": 1105.5,
+          "comerciante": "CAMBIOSULTRAA",
+          "min": "600000",
           "max": "4000000",
-          "disponible": "100.00"
+          "disponible": "2014.06"
         },
         {
-          "precio": 1091.5,
-          "comerciante": "_Vortex12_",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "50478.58"
-        },
-        {
-          "precio": 1091.5,
-          "comerciante": "OLDesk",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "5609.73"
-        },
-        {
-          "precio": 1091.0,
-          "comerciante": "TheOchoa",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "60486.12"
-        },
-        {
-          "precio": 1091.0,
-          "comerciante": "Valentinooo2026",
-          "min": "50000",
+          "precio": 1105.5,
+          "comerciante": "LaKusd",
+          "min": "600000",
           "max": "4000000",
-          "disponible": "68.16"
+          "disponible": "3614.00"
+        },
+        {
+          "precio": 1105.01,
+          "comerciante": "camiorapido",
+          "min": "2000000",
+          "max": "4000000",
+          "disponible": "9730.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1085.316,
+      "promedio": 1090.204,
       "minimo": 1075.0,
-      "maximo": 1088.58,
+      "maximo": 1101.989,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1087.0,
-          "comerciante": "Dianavzla",
-          "min": "3000",
-          "max": "20000",
-          "disponible": "162.89"
-        },
-        {
-          "precio": 1088.0,
-          "comerciante": "carlosmot1",
+          "precio": 1076.031,
+          "comerciante": "Rosaelen12",
           "min": "300",
-          "max": "1250000",
-          "disponible": "1.18"
+          "max": "195400",
+          "disponible": "181.25"
         },
         {
-          "precio": 1088.0,
-          "comerciante": "AryelisC",
-          "min": "159818",
-          "max": "159818",
-          "disponible": "146.89"
+          "precio": 1098.0,
+          "comerciante": "Nehsari31",
+          "min": "300",
+          "max": "261700",
+          "disponible": "0.31"
         },
         {
-          "precio": 1088.58,
-          "comerciante": "MrFrogs",
-          "min": "200000",
-          "max": "3000000",
-          "disponible": "1002.99"
+          "precio": 1100.0,
+          "comerciante": "AsherBoy7",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "100.74"
+        },
+        {
+          "precio": 1101.989,
+          "comerciante": "ROCU22_VE",
+          "min": "1000000",
+          "max": "20000000",
+          "disponible": "3077.26"
         }
       ]
     }
   },
-  "brecha_pct": 15.15
+  "brecha_pct": 16.48
 }
