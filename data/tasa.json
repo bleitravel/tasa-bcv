@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-24T21:42:48+00:00",
-  "actualizado_ve": "2026-12-24T17:42:48-04:00",
+  "actualizado_utc": "2026-12-25T01:57:32+00:00",
+  "actualizado_ve": "2026-12-24T21:57:32-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1103.18,
+    "referencia": 1105.8002,
     "venta": {
-      "promedio": 1103.18,
-      "minimo": 1103.0,
-      "maximo": 1103.5,
+      "promedio": 1105.8002,
+      "minimo": 1105.0,
+      "maximo": 1109.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1103.5,
-          "comerciante": "six6seven7",
-          "min": "1000000",
-          "max": "5925000",
-          "disponible": "6600.00"
+          "precio": 1109.0,
+          "comerciante": "Josuéortega444",
+          "min": "500000",
+          "max": "1600000",
+          "disponible": "1500.00"
         },
         {
-          "precio": 1103.2,
-          "comerciante": "-Tyrion-Lannister-",
-          "min": "3000000",
+          "precio": 1105.001,
+          "comerciante": "Capital_Carreno",
+          "min": "1500000",
           "max": "36450000",
-          "disponible": "27752.64"
+          "disponible": "17797.50"
         },
         {
-          "precio": 1103.2,
-          "comerciante": "Aliimad23",
-          "min": "6000000",
-          "max": "13100000",
-          "disponible": "12085.00"
+          "precio": 1105.0,
+          "comerciante": "Alondrita_Coin",
+          "min": "800000",
+          "max": "30000000",
+          "disponible": "48009.06"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "friday18",
-          "min": "1000000",
-          "max": "20016000",
-          "disponible": "957.55"
+          "precio": 1105.0,
+          "comerciante": "RemesasDani",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "1763.66"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "MentalStagnums",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "37843.38"
+          "precio": 1105.0,
+          "comerciante": "Oriente2025",
+          "min": "507000",
+          "max": "510000",
+          "disponible": "460.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1094.0,
+      "promedio": 1092.202,
       "minimo": 1070.0,
-      "maximo": 1100.0,
+      "maximo": 1101.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,6 +68,13 @@
           "disponible": "99.75"
         },
         {
+          "precio": 1089.01,
+          "comerciante": "JCarraz",
+          "min": "300",
+          "max": "100000",
+          "disponible": "8.53"
+        },
+        {
           "precio": 1100.0,
           "comerciante": "AsherBoy7",
           "min": "100000",
@@ -75,28 +82,21 @@
           "disponible": "100.74"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "Juancbravo",
-          "min": "1000",
-          "max": "238832",
-          "disponible": "1.58"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "ElMuSa30",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "13072.09"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "marenga",
+          "precio": 1101.0,
+          "comerciante": "User-e6b0d",
           "min": "300",
-          "max": "110000",
-          "disponible": "0.66"
+          "max": "4000000",
+          "disponible": "0.52"
+        },
+        {
+          "precio": 1101.0,
+          "comerciante": "kervinalvarez",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.54"
         }
       ]
     }
   },
-  "brecha_pct": 16.22
+  "brecha_pct": 16.5
 }
