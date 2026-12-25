@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-25T01:57:32+00:00",
-  "actualizado_ve": "2026-12-24T21:57:32-04:00",
+  "actualizado_utc": "2026-12-25T08:26:54+00:00",
+  "actualizado_ve": "2026-12-25T04:26:54-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1105.8002,
+    "referencia": 1103.7442,
     "venta": {
-      "promedio": 1105.8002,
-      "minimo": 1105.0,
-      "maximo": 1109.0,
+      "promedio": 1103.7442,
+      "minimo": 1103.5,
+      "maximo": 1104.01,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1109.0,
-          "comerciante": "Josuéortega444",
+          "precio": 1104.01,
+          "comerciante": "LARV14",
           "min": "500000",
-          "max": "1600000",
-          "disponible": "1500.00"
+          "max": "840000",
+          "disponible": "761.65"
         },
         {
-          "precio": 1105.001,
-          "comerciante": "Capital_Carreno",
-          "min": "1500000",
-          "max": "36450000",
-          "disponible": "17797.50"
+          "precio": 1104.0,
+          "comerciante": "人民币FERMICON人民币",
+          "min": "300000",
+          "max": "2588000",
+          "disponible": "2344.00"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "Alondrita_Coin",
-          "min": "800000",
-          "max": "30000000",
-          "disponible": "48009.06"
-        },
-        {
-          "precio": 1105.0,
-          "comerciante": "RemesasDani",
+          "precio": 1103.61,
+          "comerciante": "EverCryptoUSDT ",
           "min": "500000",
-          "max": "4000000",
-          "disponible": "1763.66"
+          "max": "21367381",
+          "disponible": "16243.26"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "Oriente2025",
-          "min": "507000",
-          "max": "510000",
-          "disponible": "460.00"
+          "precio": 1103.601,
+          "comerciante": "SEGUROS_LLC",
+          "min": "700000",
+          "max": "20621464",
+          "disponible": "1243.78"
+        },
+        {
+          "precio": 1103.5,
+          "comerciante": "InsazPro77",
+          "min": "100000",
+          "max": "1987124",
+          "disponible": "154.61"
         }
       ]
     },
     "compra": {
-      "promedio": 1092.202,
+      "promedio": 1096.626,
       "minimo": 1070.0,
-      "maximo": 1101.0,
+      "maximo": 1105.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1089.01,
-          "comerciante": "JCarraz",
+          "precio": 1102.0,
+          "comerciante": "CCsita",
           "min": "300",
-          "max": "100000",
-          "disponible": "8.53"
+          "max": "50000",
+          "disponible": "0.27"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "AsherBoy7",
-          "min": "100000",
-          "max": "4000000",
-          "disponible": "100.74"
+          "precio": 1102.13,
+          "comerciante": "Yil12",
+          "min": "300",
+          "max": "551065",
+          "disponible": "0.31"
         },
         {
-          "precio": 1101.0,
-          "comerciante": "User-e6b0d",
+          "precio": 1104.0,
+          "comerciante": "User-747016kw",
           "min": "300",
-          "max": "4000000",
-          "disponible": "0.52"
+          "max": "520432",
+          "disponible": "0.43"
         },
         {
-          "precio": 1101.0,
-          "comerciante": "kervinalvarez",
+          "precio": 1105.0,
+          "comerciante": "cambiosrrr111",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.54"
+          "disponible": "0.83"
         }
       ]
     }
   },
-  "brecha_pct": 16.5
+  "brecha_pct": 16.28
 }
