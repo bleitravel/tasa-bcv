@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-25T08:26:54+00:00",
-  "actualizado_ve": "2026-12-25T04:26:54-04:00",
+  "actualizado_utc": "2026-12-25T15:53:06+00:00",
+  "actualizado_ve": "2026-12-25T11:53:06-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1103.7442,
+    "referencia": 1119.1022,
     "venta": {
-      "promedio": 1103.7442,
-      "minimo": 1103.5,
-      "maximo": 1104.01,
+      "promedio": 1119.1022,
+      "minimo": 1119.0,
+      "maximo": 1119.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1104.01,
-          "comerciante": "LARV14",
+          "precio": 1119.5,
+          "comerciante": "SkollFloki",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "10400.12"
+        },
+        {
+          "precio": 1119.011,
+          "comerciante": "JDVR_05",
           "min": "500000",
-          "max": "840000",
-          "disponible": "761.65"
+          "max": "36450000",
+          "disponible": "17813.87"
         },
         {
-          "precio": 1104.0,
-          "comerciante": "人民币FERMICON人民币",
-          "min": "300000",
-          "max": "2588000",
-          "disponible": "2344.00"
+          "precio": 1119.0,
+          "comerciante": "TradeCampeon",
+          "min": "2000000",
+          "max": "4000000",
+          "disponible": "20634.00"
         },
         {
-          "precio": 1103.61,
-          "comerciante": "EverCryptoUSDT ",
-          "min": "500000",
-          "max": "21367381",
-          "disponible": "16243.26"
+          "precio": 1119.0,
+          "comerciante": "SangetsuTrader",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "5000.00"
         },
         {
-          "precio": 1103.601,
-          "comerciante": "SEGUROS_LLC",
-          "min": "700000",
-          "max": "20621464",
-          "disponible": "1243.78"
-        },
-        {
-          "precio": 1103.5,
-          "comerciante": "InsazPro77",
-          "min": "100000",
-          "max": "1987124",
-          "disponible": "154.61"
+          "precio": 1119.0,
+          "comerciante": "TuCambioSeguro2000",
+          "min": "200000",
+          "max": "16000000",
+          "disponible": "3085.88"
         }
       ]
     },
     "compra": {
-      "promedio": 1096.626,
+      "promedio": 1102.04,
       "minimo": 1070.0,
-      "maximo": 1105.0,
+      "maximo": 1112.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1102.0,
-          "comerciante": "CCsita",
-          "min": "300",
-          "max": "50000",
-          "disponible": "0.27"
-        },
-        {
-          "precio": 1102.13,
-          "comerciante": "Yil12",
-          "min": "300",
-          "max": "551065",
-          "disponible": "0.31"
-        },
-        {
-          "precio": 1104.0,
-          "comerciante": "User-747016kw",
-          "min": "300",
-          "max": "520432",
-          "disponible": "0.43"
-        },
-        {
-          "precio": 1105.0,
-          "comerciante": "cambiosrrr111",
+          "precio": 1107.0,
+          "comerciante": "cambiosramses",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.83"
+          "disponible": "0.46"
+        },
+        {
+          "precio": 1110.0,
+          "comerciante": "P2P-f48825b4",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.47"
+        },
+        {
+          "precio": 1111.2,
+          "comerciante": "elhassan",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.36"
+        },
+        {
+          "precio": 1112.0,
+          "comerciante": "Josebat23",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "13046.54"
         }
       ]
     }
   },
-  "brecha_pct": 16.28
+  "brecha_pct": 17.9
 }
