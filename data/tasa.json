@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-26T00:50:07+00:00",
-  "actualizado_ve": "2026-12-25T20:50:07-04:00",
+  "actualizado_utc": "2026-12-26T06:50:21+00:00",
+  "actualizado_ve": "2026-12-26T02:50:21-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1117.784,
+    "referencia": 1116.302,
     "venta": {
-      "promedio": 1117.784,
-      "minimo": 1117.0,
-      "maximo": 1120.92,
+      "promedio": 1116.302,
+      "minimo": 1115.5,
+      "maximo": 1117.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1120.92,
-          "comerciante": "REINALDOELGATO",
-          "min": "300",
-          "max": "400",
-          "disponible": "1000.00"
+          "precio": 1117.5,
+          "comerciante": "enmanuel1245",
+          "min": "350000",
+          "max": "4000000",
+          "disponible": "880.88"
         },
         {
           "precio": 1117.0,
-          "comerciante": "CHATGPTT",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "36525.58"
-        },
-        {
-          "precio": 1117.0,
-          "comerciante": "Alondrita_Coin",
+          "comerciante": "six6seven7",
           "min": "500000",
-          "max": "30000000",
-          "disponible": "34467.08"
+          "max": "3020000",
+          "disponible": "635.13"
         },
         {
-          "precio": 1117.0,
-          "comerciante": "ENVIO-COMPROBANTE",
+          "precio": 1116.0,
+          "comerciante": "User-656fe",
+          "min": "100000",
+          "max": "445000",
+          "disponible": "400.06"
+        },
+        {
+          "precio": 1115.51,
+          "comerciante": "Brawcoins",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "35666.03"
+        },
+        {
+          "precio": 1115.5,
+          "comerciante": "Quick Payment",
           "min": "1000000",
-          "max": "36450000",
-          "disponible": "31730.81"
-        },
-        {
-          "precio": 1117.0,
-          "comerciante": "TekaTrade",
-          "min": "1200000",
-          "max": "36450000",
-          "disponible": "23236.61"
+          "max": "5560000",
+          "disponible": "4984.31"
         }
       ]
     },
     "compra": {
-      "promedio": 1108.3998,
+      "promedio": 1110.7298,
       "minimo": 1070.0,
-      "maximo": 1118.599,
+      "maximo": 1120.99,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1117.0,
-          "comerciante": "MariiRodri08",
-          "min": "956000",
-          "max": "960000",
-          "disponible": "857.85"
+          "precio": 1120.88,
+          "comerciante": " Blessed ",
+          "min": "36450000",
+          "max": "1000000000",
+          "disponible": "60000.00"
         },
         {
-          "precio": 1118.0,
-          "comerciante": "LEOCASHFAST",
-          "min": "400000",
-          "max": "950000",
-          "disponible": "398.14"
+          "precio": 1120.889,
+          "comerciante": "ArepaConCafe",
+          "min": "37000000",
+          "max": "500000000",
+          "disponible": "163980.88"
         },
         {
-          "precio": 1118.4,
-          "comerciante": "Lucho_365",
-          "min": "446717",
-          "max": "446718",
-          "disponible": "400.00"
+          "precio": 1120.89,
+          "comerciante": "漢-Kapo",
+          "min": "36450000",
+          "max": "1400000000",
+          "disponible": "97103.79"
         },
         {
-          "precio": 1118.599,
-          "comerciante": "Kayred",
-          "min": "50000",
-          "max": "4000000",
-          "disponible": "491.28"
+          "precio": 1120.99,
+          "comerciante": "Jhonybass",
+          "min": "3000000",
+          "max": "18000000",
+          "disponible": "9886.79"
         }
       ]
     }
   },
-  "brecha_pct": 17.76
+  "brecha_pct": 17.6
 }
