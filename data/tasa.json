@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-26T18:30:08+00:00",
-  "actualizado_ve": "2026-12-26T14:30:08-04:00",
+  "actualizado_utc": "2026-12-26T22:15:38+00:00",
+  "actualizado_ve": "2026-12-26T18:15:38-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1121.224,
+    "referencia": 1119.62,
     "venta": {
-      "promedio": 1121.224,
-      "minimo": 1120.22,
-      "maximo": 1123.0,
+      "promedio": 1119.62,
+      "minimo": 1118.9,
+      "maximo": 1120.12,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1123.0,
-          "comerciante": "User-3ff4b",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "2560.06"
-        },
-        {
-          "precio": 1122.0,
-          "comerciante": "LeonBlanco11",
-          "min": "800000",
-          "max": "4000000",
-          "disponible": "5000.00"
-        },
-        {
-          "precio": 1120.6,
-          "comerciante": "安全与信任",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "61700.00"
-        },
-        {
-          "precio": 1120.3,
-          "comerciante": "All-inCrypto",
+          "precio": 1120.12,
+          "comerciante": "THE_BOSS_962",
           "min": "7000000",
           "max": "36450000",
-          "disponible": "50000.00"
+          "disponible": "80000.00"
         },
         {
-          "precio": 1120.22,
-          "comerciante": "彡ReinaPepiadaCoin彡",
-          "min": "4000000",
+          "precio": 1120.01,
+          "comerciante": "杰格尔",
+          "min": "3000000",
           "max": "36450000",
-          "disponible": "56775.26"
+          "disponible": "25000.00"
+        },
+        {
+          "precio": 1120.0,
+          "comerciante": "VEYCOP茶",
+          "min": "3000000",
+          "max": "36000000",
+          "disponible": "74108.67"
+        },
+        {
+          "precio": 1119.07,
+          "comerciante": "EL_INGENIER0",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "11248.08"
+        },
+        {
+          "precio": 1118.9,
+          "comerciante": "La-5ta-enmienda",
+          "min": "300000",
+          "max": "3955000",
+          "disponible": "1554.79"
         }
       ]
     },
     "compra": {
-      "promedio": 1109.9998,
+      "promedio": 1108.798,
       "minimo": 1070.0,
-      "maximo": 1120.5,
+      "maximo": 1119.99,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1119.0,
-          "comerciante": "jt rider",
-          "min": "300000",
-          "max": "550000",
-          "disponible": "349.12"
-        },
-        {
-          "precio": 1120.0,
-          "comerciante": "rolisp2p",
-          "min": "477000",
-          "max": "477001",
-          "disponible": "498.75"
-        },
-        {
-          "precio": 1120.499,
-          "comerciante": "_BRUCE_WAYNE_",
-          "min": "5000000",
+          "precio": 1118.0,
+          "comerciante": "gonzbrh",
+          "min": "6000000",
           "max": "36450000",
-          "disponible": "6895.83"
+          "disponible": "8730.81"
         },
         {
-          "precio": 1120.5,
-          "comerciante": "Dios es amor",
-          "min": "500",
-          "max": "45000",
-          "disponible": "108.95"
+          "precio": 1118.0,
+          "comerciante": "yenni_colombo",
+          "min": "5000",
+          "max": "224000",
+          "disponible": "15.69"
+        },
+        {
+          "precio": 1118.0,
+          "comerciante": "Cambios Silva",
+          "min": "10000",
+          "max": "4000000",
+          "disponible": "99.75"
+        },
+        {
+          "precio": 1119.99,
+          "comerciante": "MANONP2P",
+          "min": "122515",
+          "max": "2242376",
+          "disponible": "4990.01"
         }
       ]
     }
   },
-  "brecha_pct": 18.12
+  "brecha_pct": 17.95
 }
