@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-25T20:58:18+00:00",
-  "actualizado_ve": "2026-12-25T16:58:18-04:00",
+  "actualizado_utc": "2026-12-26T00:50:07+00:00",
+  "actualizado_ve": "2026-12-25T20:50:07-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1124.1318,
+    "referencia": 1117.784,
     "venta": {
-      "promedio": 1124.1318,
-      "minimo": 1123.509,
-      "maximo": 1125.0,
+      "promedio": 1117.784,
+      "minimo": 1117.0,
+      "maximo": 1120.92,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1125.0,
-          "comerciante": "MGT9",
-          "min": "189000",
-          "max": "189500",
-          "disponible": "168.44"
-        },
-        {
-          "precio": 1124.15,
-          "comerciante": "Pago_Seguro_y_Rapido",
-          "min": "50000",
-          "max": "8000000",
-          "disponible": "158.10"
-        },
-        {
-          "precio": 1124.0,
-          "comerciante": "-Ledger-",
-          "min": "100000",
-          "max": "36450000",
-          "disponible": "24500.42"
-        },
-        {
-          "precio": 1124.0,
-          "comerciante": "WILP2P-CAMBIO",
-          "min": "500000",
-          "max": "1500100",
-          "disponible": "834.06"
-        },
-        {
-          "precio": 1123.509,
-          "comerciante": "Moqueen_Farfan",
+          "precio": 1120.92,
+          "comerciante": "REINALDOELGATO",
           "min": "300",
-          "max": "4000000",
-          "disponible": "0.31"
+          "max": "400",
+          "disponible": "1000.00"
+        },
+        {
+          "precio": 1117.0,
+          "comerciante": "CHATGPTT",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "36525.58"
+        },
+        {
+          "precio": 1117.0,
+          "comerciante": "Alondrita_Coin",
+          "min": "500000",
+          "max": "30000000",
+          "disponible": "34467.08"
+        },
+        {
+          "precio": 1117.0,
+          "comerciante": "ENVIO-COMPROBANTE",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "31730.81"
+        },
+        {
+          "precio": 1117.0,
+          "comerciante": "TekaTrade",
+          "min": "1200000",
+          "max": "36450000",
+          "disponible": "23236.61"
         }
       ]
     },
     "compra": {
-      "promedio": 1110.7546,
+      "promedio": 1108.3998,
       "minimo": 1070.0,
-      "maximo": 1121.0,
+      "maximo": 1118.599,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1120.885,
-          "comerciante": "JDVR_05",
-          "min": "6000000",
-          "max": "36450000",
-          "disponible": "20000.00"
+          "precio": 1117.0,
+          "comerciante": "MariiRodri08",
+          "min": "956000",
+          "max": "960000",
+          "disponible": "857.85"
         },
         {
-          "precio": 1120.888,
-          "comerciante": "Jesus-SS",
-          "min": "3000000",
-          "max": "36000000",
-          "disponible": "13909.89"
+          "precio": 1118.0,
+          "comerciante": "LEOCASHFAST",
+          "min": "400000",
+          "max": "950000",
+          "disponible": "398.14"
         },
         {
-          "precio": 1121.0,
-          "comerciante": "Labubu_96",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "20555.41"
+          "precio": 1118.4,
+          "comerciante": "Lucho_365",
+          "min": "446717",
+          "max": "446718",
+          "disponible": "400.00"
         },
         {
-          "precio": 1121.0,
-          "comerciante": "_SWIFT_TRADER_",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "53584.17"
+          "precio": 1118.599,
+          "comerciante": "Kayred",
+          "min": "50000",
+          "max": "4000000",
+          "disponible": "491.28"
         }
       ]
     }
   },
-  "brecha_pct": 18.43
+  "brecha_pct": 17.76
 }
