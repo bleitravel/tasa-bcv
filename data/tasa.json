@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-27T14:55:10+00:00",
-  "actualizado_ve": "2026-12-27T10:55:10-04:00",
+  "actualizado_utc": "2026-12-27T19:16:01+00:00",
+  "actualizado_ve": "2026-12-27T15:16:01-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1116.76,
+    "referencia": 1108.84,
     "venta": {
-      "promedio": 1116.76,
-      "minimo": 1116.1,
-      "maximo": 1118.0,
+      "promedio": 1108.84,
+      "minimo": 1108.0,
+      "maximo": 1110.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1118.0,
-          "comerciante": "P2P-6e9696qv",
-          "min": "1654000",
+          "precio": 1110.0,
+          "comerciante": "Ericson",
+          "min": "500000",
           "max": "4000000",
-          "disponible": "1481.00"
+          "disponible": "579.50"
         },
         {
-          "precio": 1117.0,
-          "comerciante": "GAleja1011",
-          "min": "914000",
-          "max": "1914500",
-          "disponible": "820.75"
+          "precio": 1109.1,
+          "comerciante": "SantisimaLlC2026",
+          "min": "600000",
+          "max": "4000000",
+          "disponible": "14917.56"
         },
         {
-          "precio": 1116.5,
-          "comerciante": "c__s",
-          "min": "2000000",
+          "precio": 1108.6,
+          "comerciante": "wain",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "5474.42"
+        },
+        {
+          "precio": 1108.5,
+          "comerciante": "p2p__chino2701activo",
+          "min": "200000",
+          "max": "550000",
+          "disponible": "187.36"
+        },
+        {
+          "precio": 1108.0,
+          "comerciante": "王冠__你们的头",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "5891.06"
-        },
-        {
-          "precio": 1116.2,
-          "comerciante": "VEYCOP茶",
-          "min": "3000000",
-          "max": "3600000",
-          "disponible": "68774.78"
-        },
-        {
-          "precio": 1116.1,
-          "comerciante": "YenderFlashP2P",
-          "min": "1000000",
-          "max": "25000000",
-          "disponible": "6610.93"
+          "disponible": "45000.06"
         }
       ]
     },
     "compra": {
-      "promedio": 1117.6738,
-      "minimo": 1116.52,
-      "maximo": 1117.99,
+      "promedio": 1108.681,
+      "minimo": 1108.5,
+      "maximo": 1108.96,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1116.52,
-          "comerciante": "Devoutt",
-          "min": "477700",
-          "max": "478987",
-          "disponible": "427.93"
+          "precio": 1108.5,
+          "comerciante": "Dios es amor",
+          "min": "500",
+          "max": "45000",
+          "disponible": "0.68"
         },
         {
-          "precio": 1117.9,
-          "comerciante": "SsCompany8",
-          "min": "10000000",
+          "precio": 1108.5,
+          "comerciante": "SecurityMaster",
+          "min": "800000",
           "max": "36450000",
-          "disponible": "9796.66"
+          "disponible": "786.51"
         },
         {
-          "precio": 1117.979,
-          "comerciante": "Jossynt-Fast",
-          "min": "4000000",
-          "max": "36450000",
-          "disponible": "24968.78"
+          "precio": 1108.5,
+          "comerciante": "Edwardgt",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "363.96"
         },
         {
-          "precio": 1117.98,
-          "comerciante": "MERCADO ESTRATEGICO",
-          "min": "3000000",
-          "max": "36000000",
-          "disponible": "21393.15"
+          "precio": 1108.945,
+          "comerciante": "InverVictM",
+          "min": "400000",
+          "max": "20000000",
+          "disponible": "14981.27"
         },
         {
-          "precio": 1117.99,
-          "comerciante": "Herstellerin",
-          "min": "3000000",
-          "max": "36000000",
-          "disponible": "6115.54"
+          "precio": 1108.96,
+          "comerciante": "Mustangp2p",
+          "min": "400000",
+          "max": "20000000",
+          "disponible": "6723.24"
         }
       ]
     }
   },
-  "brecha_pct": 17.65
+  "brecha_pct": 16.82
 }
