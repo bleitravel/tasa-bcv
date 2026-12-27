@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-27T01:43:58+00:00",
-  "actualizado_ve": "2026-12-26T21:43:58-04:00",
+  "actualizado_utc": "2026-12-27T07:54:52+00:00",
+  "actualizado_ve": "2026-12-27T03:54:52-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1120.0752,
+    "referencia": 1114.5726,
     "venta": {
-      "promedio": 1120.0752,
-      "minimo": 1117.5,
-      "maximo": 1125.376,
+      "promedio": 1114.5726,
+      "minimo": 1110.3,
+      "maximo": 1125.463,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1125.376,
+          "precio": 1125.463,
           "comerciante": "User-029c6",
           "min": "300",
           "max": "4000000",
           "disponible": "100.00"
         },
         {
-          "precio": 1120.0,
-          "comerciante": "User-3ff4b",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "1572.63"
+          "precio": 1112.6,
+          "comerciante": "bulsae27",
+          "min": "309000",
+          "max": "310000",
+          "disponible": "400.00"
         },
         {
-          "precio": 1119.0,
-          "comerciante": "lams294",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "1.79"
-        },
-        {
-          "precio": 1118.5,
-          "comerciante": "Rgmrv",
-          "min": "28500",
-          "max": "28504",
-          "disponible": "100.00"
-        },
-        {
-          "precio": 1117.5,
-          "comerciante": "CHATGPTT",
-          "min": "1000000",
+          "precio": 1112.5,
+          "comerciante": "MIDAS14",
+          "min": "2000000",
           "max": "36450000",
-          "disponible": "1680.00"
+          "disponible": "36469.66"
+        },
+        {
+          "precio": 1112.0,
+          "comerciante": "jesusllizcano",
+          "min": "300",
+          "max": "543000",
+          "disponible": "0.34"
+        },
+        {
+          "precio": 1110.3,
+          "comerciante": "VamosPArriba_",
+          "min": "550000",
+          "max": "36450000",
+          "disponible": "4027.38"
         }
       ]
     },
     "compra": {
-      "promedio": 1108.3976,
+      "promedio": 1108.1596,
       "minimo": 1070.0,
-      "maximo": 1118.0,
+      "maximo": 1117.9,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "99.75"
         },
         {
-          "precio": 1117.99,
-          "comerciante": "圣父圣子圣灵-1",
+          "precio": 1117.499,
+          "comerciante": "蒙神祝福者",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "49064.14"
+        },
+        {
+          "precio": 1117.5,
+          "comerciante": "ALEXPROX25",
           "min": "1000000",
           "max": "36450000",
-          "disponible": "1191.25"
+          "disponible": "4132.23"
         },
         {
-          "precio": 1117.999,
-          "comerciante": "John_Marston11",
-          "min": "2000",
-          "max": "35000",
-          "disponible": "121.62"
+          "precio": 1117.899,
+          "comerciante": "不會不會他不會",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "4825.53"
         },
         {
-          "precio": 1117.999,
-          "comerciante": "RRRAPIDEZ",
-          "min": "111800",
-          "max": "471750",
-          "disponible": "421.11"
-        },
-        {
-          "precio": 1118.0,
-          "comerciante": "yenni_colombo",
-          "min": "5000",
-          "max": "224000",
-          "disponible": "23.31"
+          "precio": 1117.9,
+          "comerciante": "Gtrading18",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "19576.51"
         }
       ]
     }
   },
-  "brecha_pct": 18.0
+  "brecha_pct": 17.42
 }
