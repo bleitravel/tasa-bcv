@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-27T19:16:01+00:00",
-  "actualizado_ve": "2026-12-27T15:16:01-04:00",
+  "actualizado_utc": "2026-12-27T23:01:22+00:00",
+  "actualizado_ve": "2026-12-27T19:01:22-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1108.84,
+    "referencia": 1099.5,
     "venta": {
-      "promedio": 1108.84,
-      "minimo": 1108.0,
-      "maximo": 1110.0,
+      "promedio": 1099.5,
+      "minimo": 1097.0,
+      "maximo": 1103.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1110.0,
-          "comerciante": "Ericson",
+          "precio": 1103.0,
+          "comerciante": "P2P-a34c591d",
           "min": "500000",
-          "max": "4000000",
-          "disponible": "579.50"
+          "max": "600000",
+          "disponible": "870.24"
         },
         {
-          "precio": 1109.1,
-          "comerciante": "SantisimaLlC2026",
-          "min": "600000",
-          "max": "4000000",
-          "disponible": "14917.56"
+          "precio": 1100.0,
+          "comerciante": "CambiosElorzaVen",
+          "min": "126000",
+          "max": "126500",
+          "disponible": "115.00"
         },
         {
-          "precio": 1108.6,
-          "comerciante": "wain",
-          "min": "500000",
-          "max": "4000000",
-          "disponible": "5474.42"
+          "precio": 1100.0,
+          "comerciante": "User-d26488io",
+          "min": "10000",
+          "max": "30000",
+          "disponible": "300.00"
         },
         {
-          "precio": 1108.5,
-          "comerciante": "p2p__chino2701activo",
-          "min": "200000",
-          "max": "550000",
-          "disponible": "187.36"
-        },
-        {
-          "precio": 1108.0,
-          "comerciante": "王冠__你们的头",
-          "min": "5000000",
+          "precio": 1097.5,
+          "comerciante": "Comercializadora_MAC",
+          "min": "7000000",
           "max": "36450000",
-          "disponible": "45000.06"
+          "disponible": "8121.93"
+        },
+        {
+          "precio": 1097.0,
+          "comerciante": "FUERZA_ELITE",
+          "min": "1000000",
+          "max": "36000000",
+          "disponible": "54930.90"
         }
       ]
     },
     "compra": {
-      "promedio": 1108.681,
-      "minimo": 1108.5,
-      "maximo": 1108.96,
+      "promedio": 1097.4,
+      "minimo": 1097.0,
+      "maximo": 1097.8,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1108.5,
-          "comerciante": "Dios es amor",
-          "min": "500",
-          "max": "45000",
-          "disponible": "0.68"
-        },
-        {
-          "precio": 1108.5,
-          "comerciante": "SecurityMaster",
-          "min": "800000",
+          "precio": 1097.0,
+          "comerciante": "SsCompany8",
+          "min": "10000000",
           "max": "36450000",
-          "disponible": "786.51"
+          "disponible": "15114.72"
         },
         {
-          "precio": 1108.5,
-          "comerciante": "Edwardgt",
+          "precio": 1097.0,
+          "comerciante": "encomtrader",
+          "min": "10000",
+          "max": "4000000",
+          "disponible": "21.40"
+        },
+        {
+          "precio": 1097.5,
+          "comerciante": "WARRIORGOLDEXCHANGE",
           "min": "100000",
           "max": "4000000",
-          "disponible": "363.96"
+          "disponible": "215.75"
         },
         {
-          "precio": 1108.945,
-          "comerciante": "InverVictM",
-          "min": "400000",
-          "max": "20000000",
-          "disponible": "14981.27"
+          "precio": 1097.7,
+          "comerciante": "TAZ-P2P",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "4558.30"
         },
         {
-          "precio": 1108.96,
-          "comerciante": "Mustangp2p",
-          "min": "400000",
-          "max": "20000000",
-          "disponible": "6723.24"
+          "precio": 1097.8,
+          "comerciante": "CambiosYiva30",
+          "min": "80000",
+          "max": "4000000",
+          "disponible": "90.20"
         }
       ]
     }
   },
-  "brecha_pct": 16.82
+  "brecha_pct": 15.83
 }
