@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-27T07:54:52+00:00",
-  "actualizado_ve": "2026-12-27T03:54:52-04:00",
+  "actualizado_utc": "2026-12-27T14:55:10+00:00",
+  "actualizado_ve": "2026-12-27T10:55:10-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1114.5726,
+    "referencia": 1116.76,
     "venta": {
-      "promedio": 1114.5726,
-      "minimo": 1110.3,
-      "maximo": 1125.463,
+      "promedio": 1116.76,
+      "minimo": 1116.1,
+      "maximo": 1118.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1125.463,
-          "comerciante": "User-029c6",
-          "min": "300",
+          "precio": 1118.0,
+          "comerciante": "P2P-6e9696qv",
+          "min": "1654000",
           "max": "4000000",
-          "disponible": "100.00"
+          "disponible": "1481.00"
         },
         {
-          "precio": 1112.6,
-          "comerciante": "bulsae27",
-          "min": "309000",
-          "max": "310000",
-          "disponible": "400.00"
+          "precio": 1117.0,
+          "comerciante": "GAleja1011",
+          "min": "914000",
+          "max": "1914500",
+          "disponible": "820.75"
         },
         {
-          "precio": 1112.5,
-          "comerciante": "MIDAS14",
+          "precio": 1116.5,
+          "comerciante": "c__s",
           "min": "2000000",
           "max": "36450000",
-          "disponible": "36469.66"
+          "disponible": "5891.06"
         },
         {
-          "precio": 1112.0,
-          "comerciante": "jesusllizcano",
-          "min": "300",
-          "max": "543000",
-          "disponible": "0.34"
+          "precio": 1116.2,
+          "comerciante": "VEYCOP茶",
+          "min": "3000000",
+          "max": "3600000",
+          "disponible": "68774.78"
         },
         {
-          "precio": 1110.3,
-          "comerciante": "VamosPArriba_",
-          "min": "550000",
-          "max": "36450000",
-          "disponible": "4027.38"
+          "precio": 1116.1,
+          "comerciante": "YenderFlashP2P",
+          "min": "1000000",
+          "max": "25000000",
+          "disponible": "6610.93"
         }
       ]
     },
     "compra": {
-      "promedio": 1108.1596,
-      "minimo": 1070.0,
-      "maximo": 1117.9,
+      "promedio": 1117.6738,
+      "minimo": 1116.52,
+      "maximo": 1117.99,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1070.0,
-          "comerciante": "P2P-ElMejorCambio",
-          "min": "300",
-          "max": "301",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1117.499,
-          "comerciante": "蒙神祝福者",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "49064.14"
-        },
-        {
-          "precio": 1117.5,
-          "comerciante": "ALEXPROX25",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "4132.23"
-        },
-        {
-          "precio": 1117.899,
-          "comerciante": "不會不會他不會",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "4825.53"
+          "precio": 1116.52,
+          "comerciante": "Devoutt",
+          "min": "477700",
+          "max": "478987",
+          "disponible": "427.93"
         },
         {
           "precio": 1117.9,
-          "comerciante": "Gtrading18",
-          "min": "5000000",
+          "comerciante": "SsCompany8",
+          "min": "10000000",
           "max": "36450000",
-          "disponible": "19576.51"
+          "disponible": "9796.66"
+        },
+        {
+          "precio": 1117.979,
+          "comerciante": "Jossynt-Fast",
+          "min": "4000000",
+          "max": "36450000",
+          "disponible": "24968.78"
+        },
+        {
+          "precio": 1117.98,
+          "comerciante": "MERCADO ESTRATEGICO",
+          "min": "3000000",
+          "max": "36000000",
+          "disponible": "21393.15"
+        },
+        {
+          "precio": 1117.99,
+          "comerciante": "Herstellerin",
+          "min": "3000000",
+          "max": "36000000",
+          "disponible": "6115.54"
         }
       ]
     }
   },
-  "brecha_pct": 17.42
+  "brecha_pct": 17.65
 }
