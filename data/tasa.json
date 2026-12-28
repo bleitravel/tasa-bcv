@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-28T03:00:11+00:00",
-  "actualizado_ve": "2026-12-27T23:00:11-04:00",
+  "actualizado_utc": "2026-12-28T10:54:40+00:00",
+  "actualizado_ve": "2026-12-28T06:54:40-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1099.9,
+    "referencia": 1096.22,
     "venta": {
-      "promedio": 1099.9,
-      "minimo": 1099.5,
+      "promedio": 1096.22,
+      "minimo": 1095.0,
       "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,78 +25,78 @@
           "disponible": "115.00"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "User-d26488io",
-          "min": "10000",
-          "max": "30000",
-          "disponible": "300.00"
+          "precio": 1096.0,
+          "comerciante": "JoseFernandosanchez",
+          "min": "2000000",
+          "max": "3781200",
+          "disponible": "3450.00"
         },
         {
-          "precio": 1100.0,
-          "comerciante": "divisasgc",
-          "min": "22000",
-          "max": "23700",
+          "precio": 1095.1,
+          "comerciante": "诚信支付",
+          "min": "2000000",
+          "max": "10000000",
+          "disponible": "9132.00"
+        },
+        {
+          "precio": 1095.0,
+          "comerciante": "Diviscar",
+          "min": "150000",
+          "max": "759000",
+          "disponible": "232.15"
+        },
+        {
+          "precio": 1095.0,
+          "comerciante": "JPaez_Exchange",
+          "min": "37950",
+          "max": "38000",
           "disponible": "100.00"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "DJP2P",
-          "min": "8278000",
-          "max": "36450000",
-          "disponible": "7534.00"
-        },
-        {
-          "precio": 1099.5,
-          "comerciante": "P2P-a34c591d",
-          "min": "100000",
-          "max": "600000",
-          "disponible": "185.63"
         }
       ]
     },
     "compra": {
-      "promedio": 1100.1998,
-      "minimo": 1100.0,
-      "maximo": 1100.5,
+      "promedio": 1097.3172,
+      "minimo": 1096.999,
+      "maximo": 1097.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1100.0,
-          "comerciante": "BonnieDACM",
-          "min": "200000",
-          "max": "924184",
-          "disponible": "540.64"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "User-d7386",
-          "min": "1100",
-          "max": "11000",
-          "disponible": "94.69"
-        },
-        {
-          "precio": 1100.0,
-          "comerciante": "alvarezM2",
-          "min": "10000",
+          "precio": 1096.999,
+          "comerciante": "Melenudo",
+          "min": "100000",
           "max": "4000000",
-          "disponible": "111.67"
+          "disponible": "99.75"
         },
         {
-          "precio": 1100.499,
-          "comerciante": "Mauricioazu",
-          "min": "300",
-          "max": "1000000",
-          "disponible": "4.88"
+          "precio": 1097.299,
+          "comerciante": "Kamila",
+          "min": "10000",
+          "max": "510000",
+          "disponible": "229.00"
         },
         {
-          "precio": 1100.5,
-          "comerciante": "Meta_Yusda",
-          "min": "300",
-          "max": "5000",
-          "disponible": "109.72"
+          "precio": 1097.3,
+          "comerciante": "MyAngelHM",
+          "min": "800000",
+          "max": "9000000",
+          "disponible": "750.00"
+        },
+        {
+          "precio": 1097.488,
+          "comerciante": "我哋要求",
+          "min": "3000000",
+          "max": "20000000",
+          "disponible": "8605.26"
+        },
+        {
+          "precio": 1097.5,
+          "comerciante": "Cambios_Murp",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "3567.69"
         }
       ]
     }
   },
-  "brecha_pct": 15.87
+  "brecha_pct": 15.49
 }
