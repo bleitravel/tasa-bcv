@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-27T23:01:22+00:00",
-  "actualizado_ve": "2026-12-27T19:01:22-04:00",
+  "actualizado_utc": "2026-12-28T03:00:11+00:00",
+  "actualizado_ve": "2026-12-27T23:00:11-04:00",
   "bcv": {
     "usd": 949.2226,
     "eur": 1012.83000642,
@@ -10,20 +10,13 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1099.5,
+    "referencia": 1099.9,
     "venta": {
-      "promedio": 1099.5,
-      "minimo": 1097.0,
-      "maximo": 1103.0,
+      "promedio": 1099.9,
+      "minimo": 1099.5,
+      "maximo": 1100.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1103.0,
-          "comerciante": "P2P-a34c591d",
-          "min": "500000",
-          "max": "600000",
-          "disponible": "870.24"
-        },
         {
           "precio": 1100.0,
           "comerciante": "CambiosElorzaVen",
@@ -39,64 +32,71 @@
           "disponible": "300.00"
         },
         {
-          "precio": 1097.5,
-          "comerciante": "Comercializadora_MAC",
-          "min": "7000000",
-          "max": "36450000",
-          "disponible": "8121.93"
+          "precio": 1100.0,
+          "comerciante": "divisasgc",
+          "min": "22000",
+          "max": "23700",
+          "disponible": "100.00"
         },
         {
-          "precio": 1097.0,
-          "comerciante": "FUERZA_ELITE",
-          "min": "1000000",
-          "max": "36000000",
-          "disponible": "54930.90"
+          "precio": 1100.0,
+          "comerciante": "DJP2P",
+          "min": "8278000",
+          "max": "36450000",
+          "disponible": "7534.00"
+        },
+        {
+          "precio": 1099.5,
+          "comerciante": "P2P-a34c591d",
+          "min": "100000",
+          "max": "600000",
+          "disponible": "185.63"
         }
       ]
     },
     "compra": {
-      "promedio": 1097.4,
-      "minimo": 1097.0,
-      "maximo": 1097.8,
+      "promedio": 1100.1998,
+      "minimo": 1100.0,
+      "maximo": 1100.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1097.0,
-          "comerciante": "SsCompany8",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "15114.72"
+          "precio": 1100.0,
+          "comerciante": "BonnieDACM",
+          "min": "200000",
+          "max": "924184",
+          "disponible": "540.64"
         },
         {
-          "precio": 1097.0,
-          "comerciante": "encomtrader",
+          "precio": 1100.0,
+          "comerciante": "User-d7386",
+          "min": "1100",
+          "max": "11000",
+          "disponible": "94.69"
+        },
+        {
+          "precio": 1100.0,
+          "comerciante": "alvarezM2",
           "min": "10000",
           "max": "4000000",
-          "disponible": "21.40"
+          "disponible": "111.67"
         },
         {
-          "precio": 1097.5,
-          "comerciante": "WARRIORGOLDEXCHANGE",
-          "min": "100000",
-          "max": "4000000",
-          "disponible": "215.75"
+          "precio": 1100.499,
+          "comerciante": "Mauricioazu",
+          "min": "300",
+          "max": "1000000",
+          "disponible": "4.88"
         },
         {
-          "precio": 1097.7,
-          "comerciante": "TAZ-P2P",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "4558.30"
-        },
-        {
-          "precio": 1097.8,
-          "comerciante": "CambiosYiva30",
-          "min": "80000",
-          "max": "4000000",
-          "disponible": "90.20"
+          "precio": 1100.5,
+          "comerciante": "Meta_Yusda",
+          "min": "300",
+          "max": "5000",
+          "disponible": "109.72"
         }
       ]
     }
   },
-  "brecha_pct": 15.83
+  "brecha_pct": 15.87
 }
