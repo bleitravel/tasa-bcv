@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-28T10:54:40+00:00",
-  "actualizado_ve": "2026-12-28T06:54:40-04:00",
+  "actualizado_utc": "2026-12-28T21:14:14+00:00",
+  "actualizado_ve": "2026-12-28T17:14:14-04:00",
   "bcv": {
-    "usd": 949.2226,
-    "eur": 1012.83000642,
-    "fecha_valor": "2026-12-28T00:00:00-04:00"
+    "usd": 950.0484,
+    "eur": 1013.55913554,
+    "fecha_valor": "2026-12-29T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1096.22,
+    "referencia": 1104.6658,
     "venta": {
-      "promedio": 1096.22,
-      "minimo": 1095.0,
-      "maximo": 1100.0,
+      "promedio": 1104.6658,
+      "minimo": 1104.15,
+      "maximo": 1105.079,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1100.0,
-          "comerciante": "CambiosElorzaVen",
-          "min": "126000",
-          "max": "126500",
-          "disponible": "115.00"
+          "precio": 1105.079,
+          "comerciante": "Alca_Suplidores",
+          "min": "200000",
+          "max": "2060000",
+          "disponible": "1502.99"
         },
         {
-          "precio": 1096.0,
-          "comerciante": "JoseFernandosanchez",
-          "min": "2000000",
-          "max": "3781200",
-          "disponible": "3450.00"
+          "precio": 1105.0,
+          "comerciante": "被放逐的狐狸",
+          "min": "5000000",
+          "max": "34000000",
+          "disponible": "4963.81"
         },
         {
-          "precio": 1095.1,
-          "comerciante": "诚信支付",
-          "min": "2000000",
-          "max": "10000000",
-          "disponible": "9132.00"
+          "precio": 1104.6,
+          "comerciante": "yonkoP2p",
+          "min": "4000000",
+          "max": "36000000",
+          "disponible": "19340.03"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "Diviscar",
-          "min": "150000",
-          "max": "759000",
-          "disponible": "232.15"
+          "precio": 1104.5,
+          "comerciante": "VEYCOP茶",
+          "min": "1059000",
+          "max": "1060000",
+          "disponible": "2000.00"
         },
         {
-          "precio": 1095.0,
-          "comerciante": "JPaez_Exchange",
-          "min": "37950",
-          "max": "38000",
-          "disponible": "100.00"
+          "precio": 1104.15,
+          "comerciante": "Trust-Broker",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "50000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1097.3172,
-      "minimo": 1096.999,
-      "maximo": 1097.5,
+      "promedio": 1102.88,
+      "minimo": 1102.0,
+      "maximo": 1103.4,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1096.999,
-          "comerciante": "Melenudo",
-          "min": "100000",
-          "max": "4000000",
+          "precio": 1102.0,
+          "comerciante": "Divisaschanges21",
+          "min": "108000",
+          "max": "500000",
           "disponible": "99.75"
         },
         {
-          "precio": 1097.299,
-          "comerciante": "Kamila",
-          "min": "10000",
-          "max": "510000",
-          "disponible": "229.00"
+          "precio": 1103.0,
+          "comerciante": "intercash",
+          "min": "700",
+          "max": "50000",
+          "disponible": "253.03"
         },
         {
-          "precio": 1097.3,
-          "comerciante": "MyAngelHM",
-          "min": "800000",
-          "max": "9000000",
-          "disponible": "750.00"
+          "precio": 1103.0,
+          "comerciante": "JJBoss",
+          "min": "27200",
+          "max": "27250",
+          "disponible": "99.75"
         },
         {
-          "precio": 1097.488,
-          "comerciante": "我哋要求",
-          "min": "3000000",
-          "max": "20000000",
-          "disponible": "8605.26"
+          "precio": 1103.0,
+          "comerciante": "Alivergara7",
+          "min": "200000",
+          "max": "221000",
+          "disponible": "199.50"
         },
         {
-          "precio": 1097.5,
-          "comerciante": "Cambios_Murp",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "3567.69"
+          "precio": 1103.4,
+          "comerciante": "Cryptopepex",
+          "min": "12000",
+          "max": "120000",
+          "disponible": "26.16"
         }
       ]
     }
   },
-  "brecha_pct": 15.49
+  "brecha_pct": 16.27
 }
