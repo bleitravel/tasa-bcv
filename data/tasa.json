@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-29T11:47:44+00:00",
-  "actualizado_ve": "2026-12-29T07:47:44-04:00",
+  "actualizado_utc": "2026-12-29T19:18:06+00:00",
+  "actualizado_ve": "2026-12-29T15:18:06-04:00",
   "bcv": {
     "usd": 950.0484,
     "eur": 1013.55913554,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1099.6456,
+    "referencia": 1109.401,
     "venta": {
-      "promedio": 1099.6456,
-      "minimo": 1099.0,
-      "maximo": 1102.0,
+      "promedio": 1109.401,
+      "minimo": 1108.0,
+      "maximo": 1111.505,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1102.0,
-          "comerciante": "JACKSON HV",
+          "precio": 1111.505,
+          "comerciante": "TH3K1NGP2P",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "75000.06"
+        },
+        {
+          "precio": 1111.5,
+          "comerciante": "贝HarveySpecter贝",
+          "min": "5000000",
+          "max": "35000000",
+          "disponible": "65456.62"
+        },
+        {
+          "precio": 1108.0,
+          "comerciante": "Umbrella2503",
+          "min": "300000",
+          "max": "4000000",
+          "disponible": "5762.34"
+        },
+        {
+          "precio": 1108.0,
+          "comerciante": "Don-Cangrejo",
+          "min": "8000000",
+          "max": "36450000",
+          "disponible": "7900.06"
+        },
+        {
+          "precio": 1108.0,
+          "comerciante": "INVSP",
           "min": "400000",
           "max": "4000000",
-          "disponible": "7632.51"
-        },
-        {
-          "precio": 1099.126,
-          "comerciante": "SONIMAX_",
-          "min": "5000000",
-          "max": "34000000",
-          "disponible": "15500.00"
-        },
-        {
-          "precio": 1099.101,
-          "comerciante": "Heisenberg_OTC",
-          "min": "1000000",
-          "max": "20783000",
-          "disponible": "16910.06"
-        },
-        {
-          "precio": 1099.001,
-          "comerciante": "不會不會他不會",
-          "min": "1020000",
-          "max": "5000000",
-          "disponible": "13331.50"
-        },
-        {
-          "precio": 1099.0,
-          "comerciante": "Justcrip18",
-          "min": "2000000",
-          "max": "27000000",
-          "disponible": "22567.85"
+          "disponible": "9532.32"
         }
       ]
     },
     "compra": {
-      "promedio": 1098.461,
-      "minimo": 1097.805,
-      "maximo": 1099.0,
+      "promedio": 1106.9086,
+      "minimo": 1105.89,
+      "maximo": 1107.5,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1097.805,
-          "comerciante": "LG-EXCHANGE",
-          "min": "128000",
-          "max": "135000",
-          "disponible": "199.50"
+          "precio": 1105.89,
+          "comerciante": "gelittle1980",
+          "min": "10000",
+          "max": "30000",
+          "disponible": "99.75"
         },
         {
-          "precio": 1098.0,
-          "comerciante": "DariogonzaleZ",
+          "precio": 1107.0,
+          "comerciante": "CCsita",
           "min": "300",
-          "max": "4000000",
-          "disponible": "0.79"
+          "max": "50000",
+          "disponible": "3.87"
         },
         {
-          "precio": 1098.5,
-          "comerciante": "elhassan",
-          "min": "3000",
-          "max": "4000000",
-          "disponible": "305.33"
+          "precio": 1107.0,
+          "comerciante": "JOSE-ARAB",
+          "min": "50000",
+          "max": "1000000",
+          "disponible": "359.78"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "Rascabuch",
-          "min": "177300",
-          "max": "177400",
-          "disponible": "161.72"
+          "precio": 1107.153,
+          "comerciante": "MULTIMONEDAS_GYS",
+          "min": "100000",
+          "max": "400000",
+          "disponible": "287.87"
         },
         {
-          "precio": 1099.0,
-          "comerciante": "P2P-f88b03a2",
-          "min": "1015",
-          "max": "354560",
-          "disponible": "7.05"
+          "precio": 1107.5,
+          "comerciante": "JHOSEF36",
+          "min": "5000",
+          "max": "113970",
+          "disponible": "4.58"
         }
       ]
     }
   },
-  "brecha_pct": 15.75
+  "brecha_pct": 16.77
 }
