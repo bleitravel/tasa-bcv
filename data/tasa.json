@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-28T21:14:14+00:00",
-  "actualizado_ve": "2026-12-28T17:14:14-04:00",
+  "actualizado_utc": "2026-12-29T03:48:09+00:00",
+  "actualizado_ve": "2026-12-28T23:48:09-04:00",
   "bcv": {
     "usd": 950.0484,
     "eur": 1013.55913554,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1104.6658,
+    "referencia": 1103.0686,
     "venta": {
-      "promedio": 1104.6658,
-      "minimo": 1104.15,
-      "maximo": 1105.079,
+      "promedio": 1103.0686,
+      "minimo": 1102.1,
+      "maximo": 1104.12,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1105.079,
-          "comerciante": "Alca_Suplidores",
-          "min": "200000",
-          "max": "2060000",
-          "disponible": "1502.99"
+          "precio": 1104.12,
+          "comerciante": "jhosmer ",
+          "min": "599000",
+          "max": "4000000",
+          "disponible": "3223.06"
         },
         {
-          "precio": 1105.0,
-          "comerciante": "被放逐的狐狸",
-          "min": "5000000",
-          "max": "34000000",
-          "disponible": "4963.81"
+          "precio": 1104.0,
+          "comerciante": "胡须医生",
+          "min": "7580000",
+          "max": "7581000",
+          "disponible": "6866.00"
         },
         {
-          "precio": 1104.6,
-          "comerciante": "yonkoP2p",
-          "min": "4000000",
-          "max": "36000000",
-          "disponible": "19340.03"
-        },
-        {
-          "precio": 1104.5,
-          "comerciante": "VEYCOP茶",
-          "min": "1059000",
-          "max": "1060000",
-          "disponible": "2000.00"
-        },
-        {
-          "precio": 1104.15,
-          "comerciante": "Trust-Broker",
-          "min": "3000000",
+          "precio": 1103.003,
+          "comerciante": "EL_INGENIER0",
+          "min": "3150000",
           "max": "36450000",
-          "disponible": "50000.00"
+          "disponible": "2856.00"
+        },
+        {
+          "precio": 1102.12,
+          "comerciante": "caramedio",
+          "min": "2000000",
+          "max": "20000000",
+          "disponible": "9971.29"
+        },
+        {
+          "precio": 1102.1,
+          "comerciante": "Capital_Carreno",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "8729.76"
         }
       ]
     },
     "compra": {
-      "promedio": 1102.88,
-      "minimo": 1102.0,
-      "maximo": 1103.4,
+      "promedio": 1100.4698,
+      "minimo": 1100.0,
+      "maximo": 1101.999,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1102.0,
-          "comerciante": "Divisaschanges21",
-          "min": "108000",
-          "max": "500000",
+          "precio": 1100.0,
+          "comerciante": "Lmnr26",
+          "min": "109500",
+          "max": "1800000",
           "disponible": "99.75"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "intercash",
-          "min": "700",
-          "max": "50000",
-          "disponible": "253.03"
+          "precio": 1100.0,
+          "comerciante": "jmarquez534",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "208.16"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "JJBoss",
-          "min": "27200",
-          "max": "27250",
-          "disponible": "99.75"
+          "precio": 1100.0,
+          "comerciante": "User-dfbb2",
+          "min": "100000",
+          "max": "4000000",
+          "disponible": "697.25"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "Alivergara7",
-          "min": "200000",
-          "max": "221000",
-          "disponible": "199.50"
+          "precio": 1100.35,
+          "comerciante": "Juan E Viloria ",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "270.77"
         },
         {
-          "precio": 1103.4,
-          "comerciante": "Cryptopepex",
-          "min": "12000",
-          "max": "120000",
-          "disponible": "26.16"
+          "precio": 1101.999,
+          "comerciante": "Dios es amor",
+          "min": "500",
+          "max": "45000",
+          "disponible": "114.02"
         }
       ]
     }
   },
-  "brecha_pct": 16.27
+  "brecha_pct": 16.11
 }
