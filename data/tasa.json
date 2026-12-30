@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-30T15:23:30+00:00",
-  "actualizado_ve": "2026-12-30T11:23:30-04:00",
+  "actualizado_utc": "2026-12-30T21:30:01+00:00",
+  "actualizado_ve": "2026-12-30T17:30:01-04:00",
   "bcv": {
-    "usd": 950.6469,
-    "eur": 1014.42580052,
-    "fecha_valor": "2026-12-30T00:00:00-04:00"
+    "usd": 950.7704,
+    "eur": 1009.7181648,
+    "fecha_valor": "2027-01-04T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1110.988,
+    "referencia": 1143.9,
     "venta": {
-      "promedio": 1110.988,
-      "minimo": 1110.24,
-      "maximo": 1112.0,
+      "promedio": 1143.9,
+      "minimo": 1126.0,
+      "maximo": 1200.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1112.0,
+          "precio": 1200.0,
+          "comerciante": "User-761f5",
+          "min": "20000",
+          "max": "48000",
+          "disponible": "115.00"
+        },
+        {
+          "precio": 1132.0,
           "comerciante": "贝HarveySpecter贝",
-          "min": "10000000",
-          "max": "35000000",
-          "disponible": "80000.00"
+          "min": "2000000",
+          "max": "36000000",
+          "disponible": "11751.30"
         },
         {
-          "precio": 1111.2,
-          "comerciante": "IngCryptos",
-          "min": "22599999",
-          "max": "22600000",
-          "disponible": "20600.00"
-        },
-        {
-          "precio": 1111.0,
-          "comerciante": "Gatsby_24",
-          "min": "15000000",
+          "precio": 1131.5,
+          "comerciante": "-The_Dark_Knight-",
+          "min": "3000000",
           "max": "36450000",
-          "disponible": "45000.12"
+          "disponible": "53000.00"
         },
         {
-          "precio": 1110.5,
+          "precio": 1130.0,
+          "comerciante": "Rufus542",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "73617.30"
+        },
+        {
+          "precio": 1126.0,
           "comerciante": "TH3K1NGP2P",
           "min": "5000000",
           "max": "36450000",
           "disponible": "80000.00"
-        },
-        {
-          "precio": 1110.24,
-          "comerciante": "Lunamagic",
-          "min": "600000",
-          "max": "1900000",
-          "disponible": "566.85"
         }
       ]
     },
     "compra": {
-      "promedio": 1108.5898,
-      "minimo": 1107.999,
-      "maximo": 1109.6,
+      "promedio": 1121.2,
+      "minimo": 1120.0,
+      "maximo": 1123.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1107.999,
-          "comerciante": "Parce2001",
+          "precio": 1120.0,
+          "comerciante": "WMEN",
+          "min": "200000",
+          "max": "300001",
+          "disponible": "299.25"
+        },
+        {
+          "precio": 1121.0,
+          "comerciante": "judcor",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.30"
+          "disponible": "0.38"
         },
         {
-          "precio": 1108.0,
-          "comerciante": "Luis55cuartas",
+          "precio": 1121.0,
+          "comerciante": "cambiosya_",
           "min": "300",
-          "max": "432806",
-          "disponible": "0.31"
+          "max": "191130",
+          "disponible": "0.33"
         },
         {
-          "precio": 1108.35,
-          "comerciante": "XayahSama",
+          "precio": 1121.0,
+          "comerciante": "1980MANMEN",
           "min": "300",
-          "max": "119746",
-          "disponible": "0.54"
+          "max": "146757",
+          "disponible": "0.39"
         },
         {
-          "precio": 1109.0,
-          "comerciante": "caredu84",
+          "precio": 1123.0,
+          "comerciante": "zyavaricure",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.47"
-        },
-        {
-          "precio": 1109.6,
-          "comerciante": "CambiosJJ2-0",
-          "min": "300",
-          "max": "179299",
-          "disponible": "3.97"
+          "disponible": "0.42"
         }
       ]
     }
   },
-  "brecha_pct": 16.87
+  "brecha_pct": 20.31
 }
