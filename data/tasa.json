@@ -1,102 +1,102 @@
 {
-  "actualizado_utc": "2026-12-29T19:18:06+00:00",
-  "actualizado_ve": "2026-12-29T15:18:06-04:00",
+  "actualizado_utc": "2026-12-30T00:52:05+00:00",
+  "actualizado_ve": "2026-12-29T20:52:05-04:00",
   "bcv": {
-    "usd": 950.0484,
-    "eur": 1013.55913554,
-    "fecha_valor": "2026-12-29T00:00:00-04:00"
+    "usd": 950.6469,
+    "eur": 1014.42580052,
+    "fecha_valor": "2026-12-30T00:00:00-04:00"
   },
   "binance_p2p": {
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1109.401,
+    "referencia": 1105.9702,
     "venta": {
-      "promedio": 1109.401,
-      "minimo": 1108.0,
-      "maximo": 1111.505,
+      "promedio": 1105.9702,
+      "minimo": 1105.001,
+      "maximo": 1108.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1111.505,
+          "precio": 1108.0,
           "comerciante": "TH3K1NGP2P",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "75000.06"
-        },
-        {
-          "precio": 1111.5,
-          "comerciante": "贝HarveySpecter贝",
-          "min": "5000000",
-          "max": "35000000",
-          "disponible": "65456.62"
-        },
-        {
-          "precio": 1108.0,
-          "comerciante": "Umbrella2503",
-          "min": "300000",
-          "max": "4000000",
-          "disponible": "5762.34"
-        },
-        {
-          "precio": 1108.0,
-          "comerciante": "Don-Cangrejo",
           "min": "8000000",
           "max": "36450000",
-          "disponible": "7900.06"
+          "disponible": "80000.00"
         },
         {
-          "precio": 1108.0,
-          "comerciante": "INVSP",
-          "min": "400000",
-          "max": "4000000",
-          "disponible": "9532.32"
+          "precio": 1106.5,
+          "comerciante": "贝HarveySpecter贝",
+          "min": "4000000",
+          "max": "35000000",
+          "disponible": "56003.26"
+        },
+        {
+          "precio": 1105.25,
+          "comerciante": "Trust-Broker",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "16000.06"
+        },
+        {
+          "precio": 1105.1,
+          "comerciante": "Money77ves",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "1821.75"
+        },
+        {
+          "precio": 1105.001,
+          "comerciante": "P2P-Mundarain",
+          "min": "3500000",
+          "max": "36000000",
+          "disponible": "50000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1106.9086,
-      "minimo": 1105.89,
-      "maximo": 1107.5,
+      "promedio": 1103.518,
+      "minimo": 1100.0,
+      "maximo": 1106.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1105.89,
-          "comerciante": "gelittle1980",
-          "min": "10000",
-          "max": "30000",
-          "disponible": "99.75"
-        },
-        {
-          "precio": 1107.0,
-          "comerciante": "CCsita",
+          "precio": 1100.0,
+          "comerciante": "Jesugaitero",
           "min": "300",
-          "max": "50000",
-          "disponible": "3.87"
+          "max": "570000",
+          "disponible": "204.20"
         },
         {
-          "precio": 1107.0,
-          "comerciante": "JOSE-ARAB",
-          "min": "50000",
-          "max": "1000000",
-          "disponible": "359.78"
-        },
-        {
-          "precio": 1107.153,
-          "comerciante": "MULTIMONEDAS_GYS",
+          "precio": 1100.0,
+          "comerciante": "CaroraExchange",
           "min": "100000",
-          "max": "400000",
-          "disponible": "287.87"
+          "max": "500000",
+          "disponible": "299.40"
         },
         {
-          "precio": 1107.5,
-          "comerciante": "JHOSEF36",
-          "min": "5000",
-          "max": "113970",
-          "disponible": "4.58"
+          "precio": 1105.59,
+          "comerciante": "CAMBIOS-MyA",
+          "min": "1000",
+          "max": "50000",
+          "disponible": "70.87"
+        },
+        {
+          "precio": 1106.0,
+          "comerciante": "jhonnatan Ortiz ",
+          "min": "3324",
+          "max": "4000000",
+          "disponible": "3.73"
+        },
+        {
+          "precio": 1106.0,
+          "comerciante": "JJCoin07",
+          "min": "99000",
+          "max": "400000",
+          "disponible": "188.52"
         }
       ]
     }
   },
-  "brecha_pct": 16.77
+  "brecha_pct": 16.34
 }
