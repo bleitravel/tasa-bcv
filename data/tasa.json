@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-30T07:26:51+00:00",
-  "actualizado_ve": "2026-12-30T03:26:51-04:00",
+  "actualizado_utc": "2026-12-30T15:23:30+00:00",
+  "actualizado_ve": "2026-12-30T11:23:30-04:00",
   "bcv": {
     "usd": 950.6469,
     "eur": 1014.42580052,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1103.512,
+    "referencia": 1110.988,
     "venta": {
-      "promedio": 1103.512,
-      "minimo": 1103.0,
-      "maximo": 1104.1,
+      "promedio": 1110.988,
+      "minimo": 1110.24,
+      "maximo": 1112.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1104.1,
-          "comerciante": "EduardoPinto24",
-          "min": "300000",
-          "max": "2220000",
-          "disponible": "1728.29"
+          "precio": 1112.0,
+          "comerciante": "贝HarveySpecter贝",
+          "min": "10000000",
+          "max": "35000000",
+          "disponible": "80000.00"
         },
         {
-          "precio": 1104.0,
-          "comerciante": "Octalbullet",
-          "min": "300000",
-          "max": "306000",
-          "disponible": "300.00"
+          "precio": 1111.2,
+          "comerciante": "IngCryptos",
+          "min": "22599999",
+          "max": "22600000",
+          "disponible": "20600.00"
         },
         {
-          "precio": 1103.41,
-          "comerciante": "Wilfredo Medina 0112",
-          "min": "60000",
-          "max": "120000",
-          "disponible": "55.67"
+          "precio": 1111.0,
+          "comerciante": "Gatsby_24",
+          "min": "15000000",
+          "max": "36450000",
+          "disponible": "45000.12"
         },
         {
-          "precio": 1103.05,
-          "comerciante": "Anyelo",
-          "min": "351000",
-          "max": "351500",
-          "disponible": "350.00"
+          "precio": 1110.5,
+          "comerciante": "TH3K1NGP2P",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "80000.00"
         },
         {
-          "precio": 1103.0,
-          "comerciante": "User-0c065",
-          "min": "200000",
-          "max": "400000",
-          "disponible": "1068.65"
+          "precio": 1110.24,
+          "comerciante": "Lunamagic",
+          "min": "600000",
+          "max": "1900000",
+          "disponible": "566.85"
         }
       ]
     },
     "compra": {
-      "promedio": 1105.6326,
-      "minimo": 1105.18,
-      "maximo": 1106.3,
+      "promedio": 1108.5898,
+      "minimo": 1107.999,
+      "maximo": 1109.6,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1105.18,
-          "comerciante": "El_Inigualable_007",
-          "min": "150000",
-          "max": "10000000",
-          "disponible": "6113.40"
+          "precio": 1107.999,
+          "comerciante": "Parce2001",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.30"
         },
         {
-          "precio": 1105.195,
-          "comerciante": "KingTradeVzla",
-          "min": "300000",
-          "max": "20000000",
-          "disponible": "14981.27"
+          "precio": 1108.0,
+          "comerciante": "Luis55cuartas",
+          "min": "300",
+          "max": "432806",
+          "disponible": "0.31"
         },
         {
-          "precio": 1105.498,
-          "comerciante": "Ivonnexjz",
-          "min": "500000",
-          "max": "36450000",
-          "disponible": "3584.15"
+          "precio": 1108.35,
+          "comerciante": "XayahSama",
+          "min": "300",
+          "max": "119746",
+          "disponible": "0.54"
         },
         {
-          "precio": 1105.99,
-          "comerciante": "RevoderExchange",
-          "min": "300000",
-          "max": "36450000",
-          "disponible": "600.44"
+          "precio": 1109.0,
+          "comerciante": "caredu84",
+          "min": "300",
+          "max": "4000000",
+          "disponible": "0.47"
         },
         {
-          "precio": 1106.3,
-          "comerciante": "Daccambios",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "5972.23"
+          "precio": 1109.6,
+          "comerciante": "CambiosJJ2-0",
+          "min": "300",
+          "max": "179299",
+          "disponible": "3.97"
         }
       ]
     }
   },
-  "brecha_pct": 16.08
+  "brecha_pct": 16.87
 }
