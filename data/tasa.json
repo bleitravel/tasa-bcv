@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-31T16:50:52+00:00",
-  "actualizado_ve": "2026-12-31T12:50:52-04:00",
+  "actualizado_utc": "2026-12-31T22:22:13+00:00",
+  "actualizado_ve": "2026-12-31T18:22:13-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1118.8,
+    "referencia": 1121.2,
     "venta": {
-      "promedio": 1118.8,
-      "minimo": 1116.5,
-      "maximo": 1125.0,
+      "promedio": 1121.2,
+      "minimo": 1117.0,
+      "maximo": 1130.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1125.0,
+          "precio": 1130.0,
           "comerciante": "Trust-Broker",
           "min": "1000000",
           "max": "36450000",
-          "disponible": "46444.47"
+          "disponible": "28355.92"
         },
         {
-          "precio": 1118.0,
-          "comerciante": "Comercializadora_MAC",
-          "min": "3000000",
+          "precio": 1122.0,
+          "comerciante": "Trust-Broker",
+          "min": "2000000",
           "max": "36450000",
-          "disponible": "3900.12"
+          "disponible": "30000.00"
         },
         {
-          "precio": 1118.0,
+          "precio": 1120.0,
+          "comerciante": "sarc11",
+          "min": "3000000",
+          "max": "4000000",
+          "disponible": "20000.00"
+        },
+        {
+          "precio": 1117.0,
+          "comerciante": "Mariloviu",
+          "min": "400000",
+          "max": "2000000",
+          "disponible": "1500.06"
+        },
+        {
+          "precio": 1117.0,
           "comerciante": "TH3K1NGP2P",
           "min": "2000000",
           "max": "36450000",
-          "disponible": "78000.06"
-        },
-        {
-          "precio": 1116.5,
-          "comerciante": "Alejandr_Rapid",
-          "min": "5000000",
-          "max": "20000000",
-          "disponible": "22248.20"
-        },
-        {
-          "precio": 1116.5,
-          "comerciante": "Comercializadora_MAC",
-          "min": "500000",
-          "max": "36450000",
-          "disponible": "50000.00"
+          "disponible": "80000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1113.239,
-      "minimo": 1112.997,
-      "maximo": 1113.798,
+      "promedio": 1114.8534,
+      "minimo": 1114.499,
+      "maximo": 1115.311,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1112.997,
-          "comerciante": "现象",
-          "min": "1300000",
+          "precio": 1114.499,
+          "comerciante": "GlobalBusinessmx",
+          "min": "172040",
+          "max": "172041",
+          "disponible": "159.44"
+        },
+        {
+          "precio": 1114.5,
+          "comerciante": "Mag96",
+          "min": "5000",
+          "max": "55000",
+          "disponible": "12.76"
+        },
+        {
+          "precio": 1114.957,
+          "comerciante": "Cambio-Ideal",
+          "min": "5000",
+          "max": "250000",
+          "disponible": "178.99"
+        },
+        {
+          "precio": 1115.0,
+          "comerciante": "solucionesaguilarymu",
+          "min": "300",
           "max": "4000000",
-          "disponible": "6071.82"
+          "disponible": "0.54"
         },
         {
-          "precio": 1113.0,
-          "comerciante": "trader301",
-          "min": "1500000",
-          "max": "36450000",
-          "disponible": "1924.41"
-        },
-        {
-          "precio": 1113.0,
-          "comerciante": "LadyCapitalP2P",
-          "min": "1000000",
-          "max": "9054665",
-          "disponible": "3756.27"
-        },
-        {
-          "precio": 1113.4,
-          "comerciante": "MERCADO ESTRATEGICO",
-          "min": "1000000",
-          "max": "4000000",
-          "disponible": "5892.63"
-        },
-        {
-          "precio": 1113.798,
-          "comerciante": "_BRUCE_WAYNE_",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "6196.66"
+          "precio": 1115.311,
+          "comerciante": "AlltheServices",
+          "min": "50000",
+          "max": "112500",
+          "disponible": "49.69"
         }
       ]
     }
   },
-  "brecha_pct": 17.67
+  "brecha_pct": 17.93
 }
