@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-31T08:42:33+00:00",
-  "actualizado_ve": "2026-12-31T04:42:33-04:00",
+  "actualizado_utc": "2026-12-31T16:50:52+00:00",
+  "actualizado_ve": "2026-12-31T12:50:52-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1126.0804,
+    "referencia": 1118.8,
     "venta": {
-      "promedio": 1126.0804,
-      "minimo": 1125.202,
-      "maximo": 1127.0,
+      "promedio": 1118.8,
+      "minimo": 1116.5,
+      "maximo": 1125.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1127.0,
-          "comerciante": "User 5648",
-          "min": "120000",
-          "max": "130000",
-          "disponible": "120.00"
+          "precio": 1125.0,
+          "comerciante": "Trust-Broker",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "46444.47"
         },
         {
-          "precio": 1126.5,
-          "comerciante": "MarceciccaP2P",
-          "min": "2500",
-          "max": "2525",
-          "disponible": "112.26"
+          "precio": 1118.0,
+          "comerciante": "Comercializadora_MAC",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "3900.12"
         },
         {
-          "precio": 1126.0,
-          "comerciante": "P2P-e4d11evu",
-          "min": "200000",
-          "max": "3575250",
-          "disponible": "3178.00"
+          "precio": 1118.0,
+          "comerciante": "TH3K1NGP2P",
+          "min": "2000000",
+          "max": "36450000",
+          "disponible": "78000.06"
         },
         {
-          "precio": 1125.7,
-          "comerciante": "DogsonTrade2405",
-          "min": "300000",
-          "max": "3000000",
-          "disponible": "681.52"
+          "precio": 1116.5,
+          "comerciante": "Alejandr_Rapid",
+          "min": "5000000",
+          "max": "20000000",
+          "disponible": "22248.20"
         },
         {
-          "precio": 1125.202,
-          "comerciante": "NewtScamander",
-          "min": "50000",
-          "max": "36000000",
-          "disponible": "6872.58"
+          "precio": 1116.5,
+          "comerciante": "Comercializadora_MAC",
+          "min": "500000",
+          "max": "36450000",
+          "disponible": "50000.00"
         }
       ]
     },
     "compra": {
-      "promedio": 1124.298,
-      "minimo": 1111.0,
-      "maximo": 1130.49,
+      "promedio": 1113.239,
+      "minimo": 1112.997,
+      "maximo": 1113.798,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1111.0,
-          "comerciante": "HunterxTrade",
-          "min": "200000",
-          "max": "5000000",
-          "disponible": "392.86"
+          "precio": 1112.997,
+          "comerciante": "现象",
+          "min": "1300000",
+          "max": "4000000",
+          "disponible": "6071.82"
         },
         {
-          "precio": 1120.0,
-          "comerciante": "WMEN",
-          "min": "200000",
-          "max": "300001",
-          "disponible": "299.25"
-        },
-        {
-          "precio": 1130.0,
-          "comerciante": "gonzbrh",
-          "min": "7000000",
+          "precio": 1113.0,
+          "comerciante": "trader301",
+          "min": "1500000",
           "max": "36450000",
-          "disponible": "8009.80"
+          "disponible": "1924.41"
         },
         {
-          "precio": 1130.0,
-          "comerciante": "CaroraExchange",
-          "min": "50000",
-          "max": "500000",
-          "disponible": "258.71"
+          "precio": 1113.0,
+          "comerciante": "LadyCapitalP2P",
+          "min": "1000000",
+          "max": "9054665",
+          "disponible": "3756.27"
         },
         {
-          "precio": 1130.49,
-          "comerciante": "MonkeyCryptoSeguro",
-          "min": "3000000",
+          "precio": 1113.4,
+          "comerciante": "MERCADO ESTRATEGICO",
+          "min": "1000000",
+          "max": "4000000",
+          "disponible": "5892.63"
+        },
+        {
+          "precio": 1113.798,
+          "comerciante": "_BRUCE_WAYNE_",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "13558.45"
+          "disponible": "6196.66"
         }
       ]
     }
   },
-  "brecha_pct": 18.44
+  "brecha_pct": 17.67
 }
