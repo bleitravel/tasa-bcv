@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-30T21:30:01+00:00",
-  "actualizado_ve": "2026-12-30T17:30:01-04:00",
+  "actualizado_utc": "2026-12-31T01:50:28+00:00",
+  "actualizado_ve": "2026-12-30T21:50:28-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,54 +10,54 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1143.9,
+    "referencia": 1131.6,
     "venta": {
-      "promedio": 1143.9,
-      "minimo": 1126.0,
-      "maximo": 1200.0,
+      "promedio": 1131.6,
+      "minimo": 1129.0,
+      "maximo": 1135.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1200.0,
-          "comerciante": "User-761f5",
-          "min": "20000",
-          "max": "48000",
-          "disponible": "115.00"
-        },
-        {
-          "precio": 1132.0,
-          "comerciante": "贝HarveySpecter贝",
-          "min": "2000000",
-          "max": "36000000",
-          "disponible": "11751.30"
-        },
-        {
-          "precio": 1131.5,
-          "comerciante": "-The_Dark_Knight-",
-          "min": "3000000",
+          "precio": 1135.0,
+          "comerciante": "Trust-Broker",
+          "min": "1000000",
           "max": "36450000",
-          "disponible": "53000.00"
+          "disponible": "31496.34"
+        },
+        {
+          "precio": 1134.0,
+          "comerciante": "-Full-House-",
+          "min": "10000000",
+          "max": "36450000",
+          "disponible": "80000.00"
         },
         {
           "precio": 1130.0,
-          "comerciante": "Rufus542",
-          "min": "1000000",
+          "comerciante": "TH3K1NGP2P",
+          "min": "2000000",
           "max": "36450000",
-          "disponible": "73617.30"
+          "disponible": "75000.06"
         },
         {
-          "precio": 1126.0,
-          "comerciante": "TH3K1NGP2P",
-          "min": "5000000",
-          "max": "36450000",
-          "disponible": "80000.00"
+          "precio": 1130.0,
+          "comerciante": "Victorch29",
+          "min": "300",
+          "max": "1500",
+          "disponible": "100.00"
+        },
+        {
+          "precio": 1129.0,
+          "comerciante": "CriptoseguroAyM",
+          "min": "2000000",
+          "max": "9662600",
+          "disponible": "3248.61"
         }
       ]
     },
     "compra": {
-      "promedio": 1121.2,
+      "promedio": 1124.678,
       "minimo": 1120.0,
-      "maximo": 1123.0,
+      "maximo": 1127.89,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "299.25"
         },
         {
-          "precio": 1121.0,
-          "comerciante": "judcor",
+          "precio": 1123.5,
+          "comerciante": "Nanojesus97",
+          "min": "5000",
+          "max": "45000",
+          "disponible": "12.64"
+        },
+        {
+          "precio": 1125.0,
+          "comerciante": "El melao",
+          "min": "113500",
+          "max": "113505",
+          "disponible": "101.74"
+        },
+        {
+          "precio": 1127.0,
+          "comerciante": "MrBitkoin",
+          "min": "220000",
+          "max": "281750",
+          "disponible": "249.37"
+        },
+        {
+          "precio": 1127.89,
+          "comerciante": "edwuincrespo",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.38"
-        },
-        {
-          "precio": 1121.0,
-          "comerciante": "cambiosya_",
-          "min": "300",
-          "max": "191130",
-          "disponible": "0.33"
-        },
-        {
-          "precio": 1121.0,
-          "comerciante": "1980MANMEN",
-          "min": "300",
-          "max": "146757",
-          "disponible": "0.39"
-        },
-        {
-          "precio": 1123.0,
-          "comerciante": "zyavaricure",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.42"
+          "disponible": "0.54"
         }
       ]
     }
   },
-  "brecha_pct": 20.31
+  "brecha_pct": 19.02
 }
