@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2027-01-01T02:57:09+00:00",
-  "actualizado_ve": "2026-12-31T22:57:09-04:00",
+  "actualizado_utc": "2027-01-01T10:31:26+00:00",
+  "actualizado_ve": "2027-01-01T06:31:26-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,76 +10,62 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1123.1,
+    "referencia": 1118.739,
     "venta": {
-      "promedio": 1123.1,
-      "minimo": 1121.0,
-      "maximo": 1126.0,
+      "promedio": 1118.739,
+      "minimo": 1117.835,
+      "maximo": 1120.01,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1126.0,
-          "comerciante": "Trust-Broker",
-          "min": "3000000",
-          "max": "36450000",
-          "disponible": "17082.09"
+          "precio": 1120.01,
+          "comerciante": "Timmy_Exchange",
+          "min": "223000",
+          "max": "223600",
+          "disponible": "201.00"
         },
         {
-          "precio": 1125.0,
-          "comerciante": "TH3K1NGP2P",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "80000.00"
+          "precio": 1120.0,
+          "comerciante": "Jean21",
+          "min": "223000",
+          "max": "4000000",
+          "disponible": "200.00"
         },
         {
-          "precio": 1122.0,
-          "comerciante": "Maifee",
-          "min": "21975",
-          "max": "22435",
-          "disponible": "960.10"
-        },
-        {
-          "precio": 1121.5,
-          "comerciante": "Heisenberg_OTC",
-          "min": "1000000",
-          "max": "22552000",
-          "disponible": "12043.80"
-        },
-        {
-          "precio": 1121.0,
-          "comerciante": "godthisgoodoff ",
+          "precio": 1118.0,
+          "comerciante": "AdolfoManzanita",
           "min": "500000",
-          "max": "6286575",
-          "disponible": "1499.78"
+          "max": "2500000",
+          "disponible": "2226.18"
+        },
+        {
+          "precio": 1117.85,
+          "comerciante": "El_Inigualable_007",
+          "min": "50000",
+          "max": "7415135",
+          "disponible": "6704.45"
+        },
+        {
+          "precio": 1117.835,
+          "comerciante": "CriptoQueen27",
+          "min": "5000",
+          "max": "10000000",
+          "disponible": "207.57"
         }
       ]
     },
     "compra": {
-      "promedio": 1117.5982,
-      "minimo": 1116.0,
-      "maximo": 1120.0,
+      "promedio": 1119.1782,
+      "minimo": 1117.0,
+      "maximo": 1121.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1116.0,
-          "comerciante": "Sunnygreen",
-          "min": "20000",
-          "max": "20001",
-          "disponible": "99.75"
-        },
         {
           "precio": 1117.0,
           "comerciante": "JormanB",
           "min": "300",
           "max": "100000",
           "disponible": "0.31"
-        },
-        {
-          "precio": 1117.0,
-          "comerciante": "Andresxor_",
-          "min": "300",
-          "max": "110800",
-          "disponible": "0.36"
         },
         {
           "precio": 1117.991,
@@ -89,14 +75,28 @@
           "disponible": "0.26"
         },
         {
+          "precio": 1119.9,
+          "comerciante": "Activaturedexchange",
+          "min": "300",
+          "max": "60000",
+          "disponible": "112.76"
+        },
+        {
           "precio": 1120.0,
           "comerciante": "WMEN",
           "min": "200000",
           "max": "300001",
           "disponible": "299.25"
+        },
+        {
+          "precio": 1121.0,
+          "comerciante": "现在从这里开始",
+          "min": "3000000",
+          "max": "36000000",
+          "disponible": "10485.43"
         }
       ]
     }
   },
-  "brecha_pct": 18.13
+  "brecha_pct": 17.67
 }
