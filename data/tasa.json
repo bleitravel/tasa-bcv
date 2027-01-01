@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2027-01-01T10:31:26+00:00",
-  "actualizado_ve": "2027-01-01T06:31:26-04:00",
+  "actualizado_utc": "2027-01-01T18:37:08+00:00",
+  "actualizado_ve": "2027-01-01T14:37:08-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,77 +10,56 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1118.739,
+    "referencia": 1126.064,
     "venta": {
-      "promedio": 1118.739,
-      "minimo": 1117.835,
-      "maximo": 1120.01,
+      "promedio": 1126.064,
+      "minimo": 1125.3,
+      "maximo": 1126.52,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1120.01,
-          "comerciante": "Timmy_Exchange",
-          "min": "223000",
-          "max": "223600",
-          "disponible": "201.00"
-        },
-        {
-          "precio": 1120.0,
-          "comerciante": "Jean21",
-          "min": "223000",
+          "precio": 1126.52,
+          "comerciante": "FEUGENIAR23",
+          "min": "2000000",
           "max": "4000000",
-          "disponible": "200.00"
+          "disponible": "30000.00"
         },
         {
-          "precio": 1118.0,
-          "comerciante": "AdolfoManzanita",
-          "min": "500000",
-          "max": "2500000",
-          "disponible": "2226.18"
-        },
-        {
-          "precio": 1117.85,
-          "comerciante": "El_Inigualable_007",
+          "precio": 1126.5,
+          "comerciante": "User-1d51b",
           "min": "50000",
-          "max": "7415135",
-          "disponible": "6704.45"
+          "max": "1000000",
+          "disponible": "241.65"
         },
         {
-          "precio": 1117.835,
-          "comerciante": "CriptoQueen27",
-          "min": "5000",
-          "max": "10000000",
-          "disponible": "207.57"
+          "precio": 1126.0,
+          "comerciante": "Trust-Broker",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "20000.00"
+        },
+        {
+          "precio": 1126.0,
+          "comerciante": "PirotecnicaJP",
+          "min": "200000",
+          "max": "1000000",
+          "disponible": "300.12"
+        },
+        {
+          "precio": 1125.3,
+          "comerciante": "Pagos-rapidosQ",
+          "min": "1000000",
+          "max": "2442000",
+          "disponible": "970.06"
         }
       ]
     },
     "compra": {
-      "promedio": 1119.1782,
-      "minimo": 1117.0,
-      "maximo": 1121.0,
+      "promedio": 1123.4,
+      "minimo": 1120.0,
+      "maximo": 1127.0,
       "anuncios_usados": 5,
       "anuncios": [
-        {
-          "precio": 1117.0,
-          "comerciante": "JormanB",
-          "min": "300",
-          "max": "100000",
-          "disponible": "0.31"
-        },
-        {
-          "precio": 1117.991,
-          "comerciante": "SUPANATOR",
-          "min": "300",
-          "max": "4000000",
-          "disponible": "0.26"
-        },
-        {
-          "precio": 1119.9,
-          "comerciante": "Activaturedexchange",
-          "min": "300",
-          "max": "60000",
-          "disponible": "112.76"
-        },
         {
           "precio": 1120.0,
           "comerciante": "WMEN",
@@ -89,14 +68,35 @@
           "disponible": "299.25"
         },
         {
-          "precio": 1121.0,
-          "comerciante": "现在从这里开始",
-          "min": "3000000",
-          "max": "36000000",
-          "disponible": "10485.43"
+          "precio": 1120.0,
+          "comerciante": "edgard6828",
+          "min": "168000",
+          "max": "168001",
+          "disponible": "151.25"
+        },
+        {
+          "precio": 1124.0,
+          "comerciante": "好心你自己",
+          "min": "5000000",
+          "max": "30000000",
+          "disponible": "12084.89"
+        },
+        {
+          "precio": 1126.0,
+          "comerciante": "alvarezM2",
+          "min": "10000",
+          "max": "4000000",
+          "disponible": "102.99"
+        },
+        {
+          "precio": 1127.0,
+          "comerciante": "REY_SALOMON_CRIPTO",
+          "min": "2000000",
+          "max": "3378000",
+          "disponible": "2994.75"
         }
       ]
     }
   },
-  "brecha_pct": 17.67
+  "brecha_pct": 18.44
 }
