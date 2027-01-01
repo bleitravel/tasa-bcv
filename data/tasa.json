@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-31T22:22:13+00:00",
-  "actualizado_ve": "2026-12-31T18:22:13-04:00",
+  "actualizado_utc": "2027-01-01T02:57:09+00:00",
+  "actualizado_ve": "2026-12-31T22:57:09-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1121.2,
+    "referencia": 1123.1,
     "venta": {
-      "promedio": 1121.2,
-      "minimo": 1117.0,
-      "maximo": 1130.0,
+      "promedio": 1123.1,
+      "minimo": 1121.0,
+      "maximo": 1126.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1130.0,
+          "precio": 1126.0,
           "comerciante": "Trust-Broker",
-          "min": "1000000",
-          "max": "36450000",
-          "disponible": "28355.92"
-        },
-        {
-          "precio": 1122.0,
-          "comerciante": "Trust-Broker",
-          "min": "2000000",
-          "max": "36450000",
-          "disponible": "30000.00"
-        },
-        {
-          "precio": 1120.0,
-          "comerciante": "sarc11",
           "min": "3000000",
-          "max": "4000000",
-          "disponible": "20000.00"
+          "max": "36450000",
+          "disponible": "17082.09"
         },
         {
-          "precio": 1117.0,
-          "comerciante": "Mariloviu",
-          "min": "400000",
-          "max": "2000000",
-          "disponible": "1500.06"
-        },
-        {
-          "precio": 1117.0,
+          "precio": 1125.0,
           "comerciante": "TH3K1NGP2P",
           "min": "2000000",
           "max": "36450000",
           "disponible": "80000.00"
+        },
+        {
+          "precio": 1122.0,
+          "comerciante": "Maifee",
+          "min": "21975",
+          "max": "22435",
+          "disponible": "960.10"
+        },
+        {
+          "precio": 1121.5,
+          "comerciante": "Heisenberg_OTC",
+          "min": "1000000",
+          "max": "22552000",
+          "disponible": "12043.80"
+        },
+        {
+          "precio": 1121.0,
+          "comerciante": "godthisgoodoff ",
+          "min": "500000",
+          "max": "6286575",
+          "disponible": "1499.78"
         }
       ]
     },
     "compra": {
-      "promedio": 1114.8534,
-      "minimo": 1114.499,
-      "maximo": 1115.311,
+      "promedio": 1117.5982,
+      "minimo": 1116.0,
+      "maximo": 1120.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
-          "precio": 1114.499,
-          "comerciante": "GlobalBusinessmx",
-          "min": "172040",
-          "max": "172041",
-          "disponible": "159.44"
+          "precio": 1116.0,
+          "comerciante": "Sunnygreen",
+          "min": "20000",
+          "max": "20001",
+          "disponible": "99.75"
         },
         {
-          "precio": 1114.5,
-          "comerciante": "Mag96",
-          "min": "5000",
-          "max": "55000",
-          "disponible": "12.76"
+          "precio": 1117.0,
+          "comerciante": "JormanB",
+          "min": "300",
+          "max": "100000",
+          "disponible": "0.31"
         },
         {
-          "precio": 1114.957,
-          "comerciante": "Cambio-Ideal",
-          "min": "5000",
-          "max": "250000",
-          "disponible": "178.99"
+          "precio": 1117.0,
+          "comerciante": "Andresxor_",
+          "min": "300",
+          "max": "110800",
+          "disponible": "0.36"
         },
         {
-          "precio": 1115.0,
-          "comerciante": "solucionesaguilarymu",
+          "precio": 1117.991,
+          "comerciante": "SUPANATOR",
           "min": "300",
           "max": "4000000",
-          "disponible": "0.54"
+          "disponible": "0.26"
         },
         {
-          "precio": 1115.311,
-          "comerciante": "AlltheServices",
-          "min": "50000",
-          "max": "112500",
-          "disponible": "49.69"
+          "precio": 1120.0,
+          "comerciante": "WMEN",
+          "min": "200000",
+          "max": "300001",
+          "disponible": "299.25"
         }
       ]
     }
   },
-  "brecha_pct": 17.93
+  "brecha_pct": 18.13
 }
