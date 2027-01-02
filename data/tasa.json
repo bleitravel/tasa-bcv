@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2027-01-02T14:08:41+00:00",
-  "actualizado_ve": "2027-01-02T10:08:41-04:00",
+  "actualizado_utc": "2027-01-02T19:32:19+00:00",
+  "actualizado_ve": "2027-01-02T15:32:19-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,93 +10,93 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1183.716,
+    "referencia": 1116.92,
     "venta": {
-      "promedio": 1183.716,
-      "minimo": 1119.0,
-      "maximo": 1400.0,
-      "anuncios_usados": 5,
-      "anuncios": [
-        {
-          "precio": 1400.0,
-          "comerciante": "User-761f5",
-          "min": "5000",
-          "max": "24000",
-          "disponible": "140.00"
-        },
-        {
-          "precio": 1160.58,
-          "comerciante": "Sig_Sag-18",
-          "min": "300",
-          "max": "100000",
-          "disponible": "100.00"
-        },
-        {
-          "precio": 1119.5,
-          "comerciante": "GXcambiosx",
-          "min": "7000",
-          "max": "7100",
-          "disponible": "100.00"
-        },
-        {
-          "precio": 1119.5,
-          "comerciante": "CRIPTO_ALICE",
-          "min": "500000",
-          "max": "1500000",
-          "disponible": "9000.00"
-        },
-        {
-          "precio": 1119.0,
-          "comerciante": "User-3ff4b",
-          "min": "1000000",
-          "max": "3700000",
-          "disponible": "2300.06"
-        }
-      ]
-    },
-    "compra": {
-      "promedio": 1118.5798,
-      "minimo": 1118.0,
-      "maximo": 1118.999,
+      "promedio": 1116.92,
+      "minimo": 1116.0,
+      "maximo": 1118.0,
       "anuncios_usados": 5,
       "anuncios": [
         {
           "precio": 1118.0,
-          "comerciante": "gonzbrh",
+          "comerciante": "BlackVaultt",
+          "min": "500000",
+          "max": "4000000",
+          "disponible": "5073.89"
+        },
+        {
+          "precio": 1117.5,
+          "comerciante": "LMcambios-",
+          "min": "1000000",
+          "max": "14000000",
+          "disponible": "1842.90"
+        },
+        {
+          "precio": 1117.0,
+          "comerciante": "EXCELENTE-",
+          "min": "3000000",
+          "max": "36450000",
+          "disponible": "55509.63"
+        },
+        {
+          "precio": 1116.1,
+          "comerciante": "Qwer77",
+          "min": "1000000",
+          "max": "36450000",
+          "disponible": "19671.98"
+        },
+        {
+          "precio": 1116.0,
+          "comerciante": "InfinityMoney777",
+          "min": "500000",
+          "max": "36450000",
+          "disponible": "16176.05"
+        }
+      ]
+    },
+    "compra": {
+      "promedio": 1113.5,
+      "minimo": 1113.0,
+      "maximo": 1114.0,
+      "anuncios_usados": 5,
+      "anuncios": [
+        {
+          "precio": 1113.0,
+          "comerciante": "trejo93",
+          "min": "50000",
+          "max": "144690",
+          "disponible": "129.67"
+        },
+        {
+          "precio": 1113.0,
+          "comerciante": "UniversalCash",
           "min": "100000",
+          "max": "600000",
+          "disponible": "399.20"
+        },
+        {
+          "precio": 1113.5,
+          "comerciante": "Wil-Master",
+          "min": "500000",
+          "max": "600000",
+          "disponible": "1356.42"
+        },
+        {
+          "precio": 1114.0,
+          "comerciante": "Srexchanges",
+          "min": "5000000",
           "max": "36450000",
-          "disponible": "5268.49"
+          "disponible": "40080.97"
         },
         {
-          "precio": 1118.5,
-          "comerciante": "SsCompany8",
-          "min": "10000000",
-          "max": "36450000",
-          "disponible": "17028.62"
-        },
-        {
-          "precio": 1118.5,
-          "comerciante": "intercash",
-          "min": "700",
-          "max": "50000",
-          "disponible": "627.23"
-        },
-        {
-          "precio": 1118.9,
-          "comerciante": "JovaExpress",
-          "min": "25000",
-          "max": "259000",
-          "disponible": "31.62"
-        },
-        {
-          "precio": 1118.999,
-          "comerciante": "OikonomiaDigital",
-          "min": "400000",
-          "max": "36450000",
-          "disponible": "548.78"
+          "precio": 1114.0,
+          "comerciante": "CambioDeCuentaPropia",
+          "min": "110999",
+          "max": "111000",
+          "disponible": "99.75"
         }
       ]
     }
   },
-  "brecha_pct": 24.5
+  "brecha_pct": 17.48
 }
