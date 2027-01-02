@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2027-01-02T00:20:11+00:00",
-  "actualizado_ve": "2027-01-01T20:20:11-04:00",
+  "actualizado_utc": "2027-01-02T06:51:45+00:00",
+  "actualizado_ve": "2027-01-02T02:51:45-04:00",
   "bcv": {
     "usd": 950.7704,
     "eur": 1009.7181648,
@@ -10,10 +10,10 @@
     "asset": "USDT",
     "fiat": "VES",
     "top_n": 5,
-    "referencia": 1131.116,
+    "referencia": 1129.3998,
     "venta": {
-      "promedio": 1131.116,
-      "minimo": 1122.0,
+      "promedio": 1129.3998,
+      "minimo": 1121.6,
       "maximo": 1160.58,
       "anuncios_usados": 5,
       "anuncios": [
@@ -25,39 +25,39 @@
           "disponible": "100.00"
         },
         {
-          "precio": 1125.0,
-          "comerciante": "yunexpress",
-          "min": "300000",
-          "max": "4000000",
-          "disponible": "4146.58"
-        },
-        {
-          "precio": 1125.0,
-          "comerciante": "Trust-Broker",
-          "min": "3000000",
+          "precio": 1121.61,
+          "comerciante": "Kryptos",
+          "min": "100200",
           "max": "36450000",
-          "disponible": "20000.00"
+          "disponible": "11547.18"
         },
         {
-          "precio": 1123.0,
-          "comerciante": "Adbielvidal",
-          "min": "80000",
-          "max": "4000000",
-          "disponible": "3069.64"
+          "precio": 1121.609,
+          "comerciante": "Nichollep2p",
+          "min": "200000",
+          "max": "5826000",
+          "disponible": "405.81"
         },
         {
-          "precio": 1122.0,
-          "comerciante": "NexusPremiun",
-          "min": "700000",
-          "max": "36000000",
-          "disponible": "4100.00"
+          "precio": 1121.6,
+          "comerciante": "MisterBis",
+          "min": "70000",
+          "max": "184000",
+          "disponible": "1587.50"
+        },
+        {
+          "precio": 1121.6,
+          "comerciante": "VIPChanges",
+          "min": "100000",
+          "max": "36450000",
+          "disponible": "2698.96"
         }
       ]
     },
     "compra": {
-      "promedio": 1123.0146,
+      "promedio": 1124.0398,
       "minimo": 1120.0,
-      "maximo": 1123.887,
+      "maximo": 1125.399,
       "anuncios_usados": 5,
       "anuncios": [
         {
@@ -68,35 +68,35 @@
           "disponible": "299.25"
         },
         {
-          "precio": 1123.5,
-          "comerciante": "TOP_PR0",
-          "min": "1000000",
-          "max": "34000000",
-          "disponible": "2874.68"
+          "precio": 1124.8,
+          "comerciante": "NewtScamander",
+          "min": "5000000",
+          "max": "36000000",
+          "disponible": "20008.74"
         },
         {
-          "precio": 1123.8,
-          "comerciante": "Servicios-Criptos-27",
-          "min": "2000000",
+          "precio": 1125.0,
+          "comerciante": "胡须医生",
+          "min": "15000000",
           "max": "36450000",
-          "disponible": "2313.94"
+          "disponible": "33481.54"
         },
         {
-          "precio": 1123.886,
-          "comerciante": "LeoMessi07",
-          "min": "1000000",
-          "max": "7782421",
-          "disponible": "6923.33"
+          "precio": 1125.0,
+          "comerciante": "angeldoza25",
+          "min": "135000",
+          "max": "965000",
+          "disponible": "453.91"
         },
         {
-          "precio": 1123.887,
-          "comerciante": "kysanTeam",
-          "min": "1000000",
-          "max": "9000000",
-          "disponible": "1889.18"
+          "precio": 1125.399,
+          "comerciante": "JV_Cambio-Confiable",
+          "min": "5000000",
+          "max": "36450000",
+          "disponible": "44206.46"
         }
       ]
     }
   },
-  "brecha_pct": 18.97
+  "brecha_pct": 18.79
 }
